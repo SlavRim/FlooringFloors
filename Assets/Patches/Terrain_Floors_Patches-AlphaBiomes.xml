@@ -1,0 +1,2846 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <!-- ============= AB Exotic Stone Floor ============= -->   
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Alpha Biomes</li>
+    </mods>
+  <match Class="PatchOperationAdd">
+    <xpath>/Defs</xpath>
+    <value>
+
+  <!-- ================= Stone Slabs ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSlabsBase">
+       <defName>KS_StoneSlabsABRoseQuartz</defName>
+       <label>rose quartz slab</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>4</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneSlabsBase">
+       <defName>KS_StoneSlabsABMudstone</defName>
+       <label>mudstone slab</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>4</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneSlabsBase">
+       <defName>KS_StoneSlabsABCragstone</defName>
+       <label>cragstone slab</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>4</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneSlabsBase">
+       <defName>KS_StoneSlabsABObsidian</defName>
+       <label>onyxglass slab</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>4</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= Rough Slabs ================= -->      
+
+	    <TerrainDef ParentName="ksStoneSlabsRoughBase">
+       <defName>KS_StoneSlabsRoughABRoseQuartz</defName>
+       <label>rose quartz R slab</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>2</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneSlabsRoughBase">
+       <defName>KS_StoneSlabsRoughABMudstone</defName>
+       <label>mudstone R slab</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>2</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneSlabsRoughBase">
+       <defName>KS_StoneSlabsRoughABCragstone</defName>
+       <label>cragstone R slab</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>2</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneSlabsRoughBase">
+       <defName>KS_StoneSlabsRoughABObsidian</defName>
+       <label>onyxglass R slab</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>2</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+      <!-- =========== Textured Stone Slabs =========== -->
+
+      <TerrainDef ParentName="ksStoneSlabsTexBase">
+       <defName>KS_StoneSlabsTexturedABRoseQuartz</defName>
+       <label>rose quartz T slab</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>20</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneSlabsTexBase">
+       <defName>KS_StoneSlabsTexturedABMudstone</defName>
+       <label>mudstone T slab</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>20</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneSlabsTexBase">
+       <defName>KS_StoneSlabsTexturedABCragstone</defName>
+       <label>cragstone T slab</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>20</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneSlabsTexBase">
+       <defName>KS_StoneSlabsTexturedABObsidian</defName>
+       <label>onyxglass T slab</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>20</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomBase">
+       <defName>KS_StoneRandomABRoseQuartz</defName>
+       <label>rose quartz random tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>4</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneRandomBase">
+       <defName>KS_StoneRandomABMudstone</defName>
+       <label>mudstone random tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>4</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneRandomBase">
+       <defName>KS_StoneRandomABCragstone</defName>
+       <label>cragstone random tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>4</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneRandomBase">
+       <defName>KS_StoneRandomABObsidian</defName>
+       <label>onyxglass random tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>4</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomMixedBase">
+       <defName>KS_StoneRandomMMixedABRoseQuartz</defName>
+       <label>rose quartz random M tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>4</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneRandomMixedBase">
+       <defName>KS_StoneRandomMixedABMudstone</defName>
+       <label>mudstone random M tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>4</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneRandomMixedBase">
+       <defName>KS_StoneRandomMixedABCragstone</defName>
+       <label>cragstone random M tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>4</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneRandomMixedBase">
+       <defName>KS_StoneRandomMixedABObsidian</defName>
+       <label>onyxglass random M tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>4</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomRoughBase">
+       <defName>KS_StoneRandomRoughABRoseQuartz</defName>
+       <label>rose quartz random R tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>2</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneRandomRoughBase">
+       <defName>KS_StoneRandomRoughABMudstone</defName>
+       <label>mudstone random R tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>2</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneRandomRoughBase">
+       <defName>KS_StoneRandomRoughABCragstone</defName>
+       <label>cragstone random R tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>2</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneRandomRoughBase">
+       <defName>KS_StoneRandomRoughABObsidian</defName>
+       <label>onyxglass random R tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>2</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomRoughMixedBase">
+       <defName>KS_StoneRandomRoughMixedABRoseQuartz</defName>
+       <label>rose quartz random R M tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>2</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneRandomRoughBase">
+       <defName>KS_StoneRandomRoughMixedABMudstone</defName>
+       <label>mudstone random R M tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>2</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneRandomRoughBase">
+       <defName>KS_StoneRandomRoughMixedABCragstone</defName>
+       <label>cragstone random R M tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>2</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneRandomRoughBase">
+       <defName>KS_StoneRandomRoughMixedABObsidian</defName>
+       <label>onyxglass random R M tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>2</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random lengths tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsBase">
+       <defName>KS_StoneRandomLengthsABRoseQuartz</defName>
+       <label>rose quartz random lengths tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>4</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsBase">
+       <defName>KS_StoneRandomLengthsABMudstone</defName>
+       <label>mudstone random lengths tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>4</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneRandomLengthsBase">
+       <defName>KS_StoneRandomLengthsABCragstone</defName>
+       <label>cragstone random lengths tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>4</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsBase">
+       <defName>KS_StoneRandomLengthsABObsidian</defName>
+       <label>onyxglass random lengths tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>4</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random lengths mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsMixedBase">
+       <defName>KS_StoneRandomLengthsMixedABRoseQuartz</defName>
+       <label>rose quartz random lengths M tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>4</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsMixedBase">
+       <defName>KS_StoneRandomLengthsMixedABMudstone</defName>
+       <label>mudstone random lengths M tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>4</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneRandomLengthsMixedBase">
+       <defName>KS_StoneRandomLengthsMixedABCragstone</defName>
+       <label>cragstone random lengths M tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>4</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsMixedBase">
+       <defName>KS_StoneRandomLengthsMixedABObsidian</defName>
+       <label>onyxglass random lengths M tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>4</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ============== random lengths rough tile ============== -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsRoughBase">
+       <defName>KS_StoneRandomLengthsRoughABRoseQuartz</defName>
+       <label>rose quartz random lengths R tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>2</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsRoughBase">
+       <defName>KS_StoneRandomLengthsRoughABMudstone</defName>
+       <label>mudstone random lengths R tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>2</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneRandomLengthsRoughBase">
+       <defName>KS_StoneRandomLengthsRoughABCragstone</defName>
+       <label>cragstone random lengths R tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>2</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsRoughBase">
+       <defName>KS_StoneRandomLengthsRoughABObsidian</defName>
+       <label>onyxglass random lengths R tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>2</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ============== random lengths rough tile ============== -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsRoughMixedBase">
+       <defName>KS_StoneRandomLengthsRoughMixedABRoseQuartz</defName>
+       <label>rose quartz random lengths R M tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>2</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsRoughMixedBase">
+       <defName>KS_StoneRandomLengthsRoughMixedABMudstone</defName>
+       <label>mudstone random lengths R M tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>2</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneRandomLengthsRoughMixedBase">
+       <defName>KS_StoneRandomLengthsRoughMixedABCragstone</defName>
+       <label>cragstone random lengths R M tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>2</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsRoughMixedBase">
+       <defName>KS_StoneRandomLengthsRoughMixedABObsidian</defName>
+       <label>onyxglass random lengths R M tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>2</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+  
+  <!-- ================= herringbone tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHerringboneBase">
+       <defName>KS_StoneHerringboneABRoseQuartz</defName>
+       <label>rose quartz herringbone tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>4</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneHerringboneBase">
+       <defName>KS_StoneHerringboneABMudstone</defName>
+       <label>mudstone herringbone tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>4</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneHerringboneBase">
+       <defName>KS_StoneHerringboneABCragstone</defName>
+       <label>cragstone herringbone tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>4</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneHerringboneBase">
+       <defName>KS_StoneHerringboneABObsidian</defName>
+       <label>onyxglass herringbone tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>4</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+  
+  <!-- ================= pinwheel tile ================= -->  
+
+	    <TerrainDef ParentName="ksStonePinwheelBase">
+       <defName>KS_StonePinwheelABRoseQuartz</defName>
+       <label>rose quartz pinwheel tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>4</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStonePinwheelBase">
+       <defName>KS_StonePinwheelABMudstone</defName>
+       <label>mudstone pinwheel tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>4</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStonePinwheelBase">
+       <defName>KS_StonePinwheelABCragstone</defName>
+       <label>cragstone pinwheel tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>4</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStonePinwheelBase">
+       <defName>KS_StonePinwheelABObsidian</defName>
+       <label>onyxglass pinwheel tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>4</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+  
+  <!-- ================= hexagon tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonBase">
+       <defName>KS_StoneHexagonABRoseQuartz</defName>
+       <label>rose quartz hexagon tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>4</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneHexagonBase">
+       <defName>KS_StoneHexagonABMudstone</defName>
+       <label>mudstone hexagon tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>4</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneHexagonBase">
+       <defName>KS_StoneHexagonABCragstone</defName>
+       <label>cragstone hexagon tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>4</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneHexagonBase">
+       <defName>KS_StoneHexagonABObsidian</defName>
+       <label>onyxglass hexagon tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>4</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= hexagon mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonMixedBase">
+       <defName>KS_StoneHexagonMixedABRoseQuartz</defName>
+       <label>rose quartz hexagon M tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>4</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneHexagonBase">
+       <defName>KS_StoneHexagonMixedABMudstone</defName>
+       <label>mudstone hexagon M tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>4</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneHexagonBase">
+       <defName>KS_StoneHexagonMixedABCragstone</defName>
+       <label>cragstone hexagon M tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>4</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneHexagonBase">
+       <defName>KS_StoneHexagonMixedABObsidian</defName>
+       <label>onyxglass hexagon M tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>4</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= hexagon rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonRoughBase">
+       <defName>KS_StoneHexagonRoughABRoseQuartz</defName>
+       <label>rose quartz hexagon R tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>2</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneHexagonRoughBase">
+       <defName>KS_StoneHexagonRoughABMudstone</defName>
+       <label>mudstone hexagon R tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>2</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneHexagonRoughBase">
+       <defName>KS_StoneHexagonRoughABCragstone</defName>
+       <label>cragstone hexagon R tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>2</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneHexagonRoughBase">
+       <defName>KS_StoneHexagonRoughABObsidian</defName>
+       <label>onyxglass hexagon R tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>2</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= hexagon rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonRoughMixedBase">
+       <defName>KS_StoneHexagonRoughMixedABRoseQuartz</defName>
+       <label>rose quartz hexagon R M tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>2</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneHexagonRoughMixedBase">
+       <defName>KS_StoneHexagonRoughMixedABMudstone</defName>
+       <label>mudstone hexagon R M tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>2</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneHexagonRoughMixedBase">
+       <defName>KS_StoneHexagonRoughMixedABCragstone</defName>
+       <label>cragstone hexagon R M tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>2</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneHexagonRoughMixedBase">
+       <defName>KS_StoneHexagonRoughMixedABObsidian</defName>
+       <label>onyxglass hexagon R M tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>2</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+  
+  <!-- ================= braided octagon tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneBraidedOctagonBase">
+       <defName>KS_StoneBraidedOctagonABRoseQuartz</defName>
+       <label>rose quartz braided octagon tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>15</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneBraidedOctagonBase">
+       <defName>KS_StoneBraidedOctagonABMudstone</defName>
+       <label>mudstone braided octagon tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>15</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneBraidedOctagonBase">
+       <defName>KS_StoneBraidedOctagonABCragstone</defName>
+       <label>cragstone braided octagon tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>15</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneBraidedOctagonBase">
+       <defName>KS_StoneBraidedOctagonABObsidian</defName>
+       <label>onyxglass braided octagon tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>15</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+  
+  <!-- ================= braided tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_CStoneBraidedABRoseQuartz</defName>
+       <label>rose quartz C braided tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>10</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_IStoneBraidedABRoseQuartz</defName>
+       <label>rose quartz I braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidI</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidI</uiIconPath>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>10</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_HStoneBraidedABRoseQuartz</defName>
+       <label>rose quartz H braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidH</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidH</uiIconPath>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>10</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_VStoneBraidedABRoseQuartz</defName>
+       <label>rose quartz V braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidV</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidV</uiIconPath>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>10</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_CStoneBraidedABMudstone</defName>
+       <label>mudstone C braided tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>10</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_IStoneBraidedABMudstone</defName>
+       <label>mudstone I braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidI</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidI</uiIconPath>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>10</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_HStoneBraidedABMudstone</defName>
+       <label>mudstone H braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidH</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidH</uiIconPath>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>10</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_VStoneBraidedABMudstone</defName>
+       <label>mudstone V braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidV</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidV</uiIconPath>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>10</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_CStoneBraidedABCragstone</defName>
+       <label>cragstone C braided tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>10</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_IStoneBraidedABCragstone</defName>
+       <label>cragstone I braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidI</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidI</uiIconPath>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>10</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_HStoneBraidedABCragstone</defName>
+       <label>cragstone H braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidH</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidH</uiIconPath>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>10</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_VStoneBraidedABCragstone</defName>
+       <label>cragstone V braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidV</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidV</uiIconPath>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>10</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_CStoneBraidedABObsidian</defName>
+       <label>onyxglass C braided tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>10</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_IStoneBraidedABObsidian</defName>
+       <label>onyxglass I braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidI</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidI</uiIconPath>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>10</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_HStoneBraidedABObsidian</defName>
+       <label>onyxglass H braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidH</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidH</uiIconPath>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>10</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_VStoneBraidedABObsidian</defName>
+       <label>onyxglass V braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidV</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidV</uiIconPath>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>10</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+  
+  <!-- ================= basket weave tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneBasketWeaveBase">
+       <defName>KS_StoneBasketWeaveABRoseQuartz</defName>
+       <label>rose quartz basket weave tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>4</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneBasketWeaveBase">
+       <defName>KS_StoneBasketWeaveABMudstone</defName>
+       <label>mudstone basket weave tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>4</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneBasketWeaveBase">
+       <defName>KS_StoneBasketWeaveABCragstone</defName>
+       <label>cragstone basket weave tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>4</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneBasketWeaveBase">
+       <defName>KS_StoneBasketWeaveABObsidian</defName>
+       <label>onyxglass basket weave tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>4</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+  
+  <!-- ================= ribbon paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRibbonBase">
+       <defName>KS_StoneRibbonABRoseQuartz</defName>
+       <label>rose quartz ribbon paving</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>4</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneRibbonBase">
+       <defName>KS_StoneRibbonABMudstone</defName>
+       <label>mudstone ribbon paving</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>4</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneRibbonBase">
+       <defName>KS_StoneRibbonABCragstone</defName>
+       <label>cragstone ribbon paving</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>4</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneRibbonBase">
+       <defName>KS_StoneRibbonABObsidian</defName>
+       <label>onyxglass ribbon paving</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>4</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+  
+  <!-- ================= octasquare tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneOctasquareBase">
+       <defName>KS_StoneOctasquareABRoseQuartz</defName>
+       <label>rose quartz octasquare tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>4</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneOctasquareBase">
+       <defName>KS_StoneOctasquareABMudstone</defName>
+       <label>mudstone octasquare tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>4</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneOctasquareBase">
+       <defName>KS_StoneOctasquareABCragstone</defName>
+       <label>cragstone octasquare tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>4</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneOctasquareBase">
+       <defName>KS_StoneOctasquareABObsidian</defName>
+       <label>onyxglass octasquare tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>4</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+  
+  <!-- ================= windowpane tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneWindowpaneBase">
+       <defName>KS_StoneWindowpaneABRoseQuartz</defName>
+       <label>rose quartz windowpane tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>20</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneWindowpaneBase">
+       <defName>KS_StoneWindowpaneABMudstone</defName>
+       <label>mudstone windowpane tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>20</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneWindowpaneBase">
+       <defName>KS_StoneWindowpaneABCragstone</defName>
+       <label>cragstone windowpane tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>20</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneWindowpaneBase">
+       <defName>KS_StoneWindowpaneABObsidian</defName>
+       <label>onyxglass windowpane tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>20</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+  
+  <!-- ================= grid tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneGridSimpleBase">
+       <defName>KS_StoneGridSimpleABRoseQuartz</defName>
+       <label>rose quartz grid tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>4</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneGridSimpleBase">
+       <defName>KS_StoneGridSimpleABMudstone</defName>
+       <label>mudstone grid tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>4</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneGridSimpleBase">
+       <defName>KS_StoneGridSimpleABCragstone</defName>
+       <label>cragstone grid tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>4</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneGridSimpleBase">
+       <defName>KS_StoneGridSimpleABObsidian</defName>
+       <label>onyxglass grid tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>4</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= grid mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSimpleMosaicBase">
+       <defName>KS_StoneSimpleMosaicABRoseQuartz</defName>
+       <label>rose quartz grid M tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>4</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneSimpleMosaicBase">
+       <defName>KS_StoneSimpleMosaicABMudstone</defName>
+       <label>mudstone grid M tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>4</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneSimpleMosaicBase">
+       <defName>KS_StoneSimpleMosaicABCragstone</defName>
+       <label>cragstone grid M tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>4</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneSimpleMosaicBase">
+       <defName>KS_StoneSimpleMosaicABObsidian</defName>
+       <label>onyxglass grid M tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>4</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= tiny grid mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneTinySimpleMosaicBase">
+       <defName>KS_StoneTinySimpleMosaicABRoseQuartz</defName>
+       <label>rose quartz tiny grid M tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>4</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneTinySimpleMosaicBase">
+       <defName>KS_StoneTinySimpleMosaicABMudstone</defName>
+       <label>mudstone tiny grid M tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>4</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneTinySimpleMosaicBase">
+       <defName>KS_StoneTinySimpleMosaicABCragstone</defName>
+       <label>cragstone tiny grid M tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>4</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneTinySimpleMosaicBase">
+       <defName>KS_StoneTinySimpleMosaicABObsidian</defName>
+       <label>onyxglass tiny grid M tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>4</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= rough grid tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneGridRoughBase">
+       <defName>KS_StoneGridRoughABRoseQuartz</defName>
+       <label>rose quartz grid R tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>2</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneGridRoughBase">
+       <defName>KS_StoneGridRoughABMudstone</defName>
+       <label>mudstone grid R tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>2</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneGridRoughBase">
+       <defName>KS_StoneGridRoughABCragstone</defName>
+       <label>cragstone grid R tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>2</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneGridRoughBase">
+       <defName>KS_StoneGridRoughABObsidian</defName>
+       <label>onyxglass grid R tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>2</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchBase">
+       <defName>KS_StoneCrosshatchABRoseQuartz</defName>
+       <label>rose quartz crosshatch tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>4</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneCrosshatchBase">
+       <defName>KS_StoneCrosshatchABMudstone</defName>
+       <label>mudstone crosshatch tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>4</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneCrosshatchBase">
+       <defName>KS_StoneCrosshatchABCragstone</defName>
+       <label>cragstone crosshatch tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>4</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneCrosshatchBase">
+       <defName>KS_StoneCrosshatchABObsidian</defName>
+       <label>onyxglass crosshatch tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>4</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchMixedBase">
+       <defName>KS_StoneCrosshatchMixeABRoseQuartz</defName>
+       <label>rose quartz crosshatch M tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>4</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneCrosshatchMixedBase">
+       <defName>KS_StoneCrosshatchMixeABMudstone</defName>
+       <label>mudstone crosshatch M tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>4</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneCrosshatchMixedBase">
+       <defName>KS_StoneCrosshatchMixeABCragstone</defName>
+       <label>cragstone crosshatch M tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>4</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneCrosshatchMixedBase">
+       <defName>KS_StoneCrosshatchMixedABObsidian</defName>
+       <label>onyxglass crosshatch M tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>4</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchRoughBase">
+       <defName>KS_StoneCrosshatchRoughABRoseQuartz</defName>
+       <label>rose quartz crosshatch R tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>2</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneCrosshatchRoughBase">
+       <defName>KS_StoneCrosshatchRoughABMudstone</defName>
+       <label>mudstone crosshatch R tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>2</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneCrosshatchRoughBase">
+       <defName>KS_StoneCrosshatchRoughABCragstone</defName>
+       <label>cragstone crosshatch R tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>2</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneCrosshatchRoughBase">
+       <defName>KS_StoneCrosshatchRoughABObsidian</defName>
+       <label>onyxglass crosshatch R tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>2</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchRoughMixedBase">
+       <defName>KS_StoneCrosshatchRoughMixedABRoseQuartz</defName>
+       <label>rose quartz crosshatch R M tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>2</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneCrosshatchRoughMixedBase">
+       <defName>KS_StoneCrosshatchRoughMixedABMudstone</defName>
+       <label>mudstone crosshatch R M tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>2</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneCrosshatchRoughMixedBase">
+       <defName>KS_StoneCrosshatchRoughMixedABCragstone</defName>
+       <label>cragstone crosshatch R M tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>2</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneCrosshatchRoughMixedBase">
+       <defName>KS_StoneCrosshatchRoughMixedABObsidian</defName>
+       <label>onyxglass crosshatch R M tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>2</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= staggered tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredBase">
+       <defName>KS_StoneStaggeredABRoseQuartz</defName>
+       <label>rose quartz staggered tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>4</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneStaggeredBase">
+       <defName>KS_StoneStaggeredABMudstone</defName>
+       <label>mudstone staggered tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>4</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneStaggeredBase">
+       <defName>KS_StoneStaggeredABCragstone</defName>
+       <label>cragstone staggered tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>4</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneStaggeredBase">
+       <defName>KS_StoneStaggeredABObsidian</defName>
+       <label>onyxglass staggered tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>4</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= staggered mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredMixedBase">
+       <defName>KS_StoneStaggeredMixedABRoseQuartz</defName>
+       <label>rose quartz staggered M tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>4</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneStaggeredMixedBase">
+       <defName>KS_StoneStaggeredMixedABMudstone</defName>
+       <label>mudstone staggered M tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>4</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneStaggeredMixedBase">
+       <defName>KS_StoneStaggeredMixedABCragstone</defName>
+       <label>cragstone staggered M tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>4</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneStaggeredMixedBase">
+       <defName>KS_StoneStaggeredMixedABObsidian</defName>
+       <label>onyxglass staggered M tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>4</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= staggered rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredRoughBase">
+       <defName>KS_StoneStaggeredRoughABRoseQuartz</defName>
+       <label>rose quartz staggered R tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>2</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneStaggeredRoughBase">
+       <defName>KS_StoneStaggeredRoughABMudstone</defName>
+       <label>mudstone staggered R tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>2</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneStaggeredRoughBase">
+       <defName>KS_StoneStaggeredRoughABCragstone</defName>
+       <label>cragstone staggered R tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>2</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneStaggeredRoughBase">
+       <defName>KS_StoneStaggeredRoughABObsidian</defName>
+       <label>onyxglass staggered R tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>2</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= staggered rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredRoughMixedBase">
+       <defName>KS_StoneStaggeredRoughMixedABRoseQuartz</defName>
+       <label>rose quartz staggered R M tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>2</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneStaggeredRoughMixedBase">
+       <defName>KS_StoneStaggeredRoughMixedABMudstone</defName>
+       <label>mudstone staggered R M tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>2</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneStaggeredRoughMixedBase">
+       <defName>KS_StoneStaggeredRoughMixedABCragstone</defName>
+       <label>cragstone staggered R M tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>2</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneStaggeredRoughMixedBase">
+       <defName>KS_StoneStaggeredRoughMixedABObsidian</defName>
+       <label>onyxglass staggered R M tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>2</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= double diamond tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneDoubleDiamondBase">
+       <defName>KS_StoneDoubleDiamondABRoseQuartz</defName>
+       <label>rose quartz double diamond tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>20</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneDoubleDiamondBase">
+       <defName>KS_StoneDoubleDiamondABMudstone</defName>
+       <label>mudstone double diamond tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>20</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneDoubleDiamondBase">
+       <defName>KS_StoneDoubleDiamondABCragstone</defName>
+       <label>cragstone double diamond tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>20</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneDoubleDiamondBase">
+       <defName>KS_StoneDoubleDiamondABObsidian</defName>
+       <label>onyxglass double diamond tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>20</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= fishscale paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneFishScaleBase">
+       <defName>KS_StoneFishScaleABRoseQuartz</defName>
+       <label>rose quartz fishscale paving</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>4</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneFishScaleBase">
+       <defName>KS_StoneFishScaleABMudstone</defName>
+       <label>mudstone fishscale paving</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>4</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneFishScaleBase">
+       <defName>KS_StoneFishScaleABCragstone</defName>
+       <label>cragstone fishscale paving</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>4</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneFishScaleBase">
+       <defName>KS_StoneFishScaleABObsidian</defName>
+       <label>onyxglass fishscale paving</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>4</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= circular paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCircularRoughBase">
+       <defName>KS_StoneCircularRoughABRoseQuartz</defName>
+       <label>rose quartz circular paving</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>4</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneCircularRoughBase">
+       <defName>KS_StoneCircularRoughABMudstone</defName>
+       <label>mudstone circular paving</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>4</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneCircularRoughBase">
+       <defName>KS_StoneCircularRoughABCragstone</defName>
+       <label>cragstone circular paving</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>4</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneCircularRoughBase">
+       <defName>KS_StoneCircularRoughABObsidian</defName>
+       <label>onyxglass circular paving</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>4</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= gravel paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneGravelBase">
+       <defName>KS_StoneGravelABRoseQuartz</defName>
+       <label>rose quartz gravel paving</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>2</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneGravelBase">
+       <defName>KS_StoneGravelABMudstone</defName>
+       <label>mudstone gravel paving</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>2</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneGravelBase">
+       <defName>KS_StoneGravelABCragstone</defName>
+       <label>cragstone gravel paving</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>2</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneGravelBase">
+       <defName>KS_StoneGravelABObsidian</defName>
+       <label>onyxglass gravel paving</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>2</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= chequered tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneChequeredBase">
+       <defName>KS_StoneChequeredABRoseQuartz</defName>
+       <label>rose quartz checkered tile</label>
+       <color>(120,50,50)</color>
+       <uiIconColor>(120,50,50)</uiIconColor>
+       <costList>
+         <GU_BlocksRoseQuartz>20</GU_BlocksRoseQuartz>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneChequeredBase">
+       <defName>KS_StoneChequeredABMudstone</defName>
+       <label>mudstone checkered tile</label>
+       <color>(49,31,15)</color>
+       <uiIconColor>(49,31,15)</uiIconColor>
+       <costList>
+         <AB_BlocksMudstone>20</AB_BlocksMudstone>
+       </costList>
+	    </TerrainDef>
+  
+	    <TerrainDef ParentName="ksStoneChequeredBase">
+       <defName>KS_StoneChequeredABCragstone</defName>
+       <label>cragstone checkered tile</label>
+       <color>(36,35,40)</color>
+       <uiIconColor>(36,35,40)</uiIconColor>
+       <costList>
+         <AB_BlocksCragstone>20</AB_BlocksCragstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneChequeredBase">
+       <defName>KS_StoneChequeredABObsidian</defName>
+       <label>onyxglass checkered tile</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <AB_BlocksObsidian>20</AB_BlocksObsidian>
+       </costList>
+	    </TerrainDef>
+
+    </value>
+  </match>
+  </Operation>
+
+  <!-- ============= AB Exotic Wood Floor ============= -->   
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Alpha Biomes</li>
+    </mods>
+  <match Class="PatchOperationAdd">
+    <xpath>/Defs</xpath>
+    <value>
+
+  <!-- ================= Mushroom plank floor ================= -->     
+
+  <TerrainDef Name="ksWoodABMushPlankBase" ParentName="ksWoodBase" Abstract="True" >
+    <description>A pseudo-wooden floor using the material from mushroom stalks as planks. A bit slower to lay than a regular wooden floor but is also prettier.</description>
+    <color>(196,194,196)</color>
+    <uiIconColor>(196,194,196)</uiIconColor>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+      <Flammability>0.3</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <designatorDropdown>ksFloor_WoodPlank</designatorDropdown>
+    <costList>
+      <AB_MushroomWoodLog>6</AB_MushroomWoodLog>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushPlankH</defName>
+    <label>H mush plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushThinPlankH</defName>
+    <label>H mush plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushPlankMixedH</defName>
+    <label>H mush plank floor M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushThinPlankMixedH</defName>
+    <label>H mush plank floor M thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushStripH</defName>
+    <label>H mush strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushThinStripH</defName>
+    <label>H mush strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushThinplankRoughH</defName>
+    <label>H mush strip floor thin rough</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankRough</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankRough</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushStripMixedH</defName>
+    <label>H mush strip floor M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushThinStripMixedH</defName>
+    <label>H mush strip floor M thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushBrickBondH</defName>
+    <label>H mush brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushThinBrickBondH</defName>
+    <label>H mush brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushBrickBondMixedH</defName>
+    <label>H mush brick bond floor M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushThinBrickBondMixedH</defName>
+    <label>H mush brick bond floor M thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushPlankV</defName>
+    <label>V mush plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushThinPlankV</defName>
+    <label>V mush plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushPlankMixedV</defName>
+    <label>V mush plank floor M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushThinPlankMixedV</defName>
+    <label>V mush plank floor M thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushStripV</defName>
+    <label>V mush strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushThinStripV</defName>
+    <label>V mush strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushStripMixedV</defName>
+    <label>V mush strip floor M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushThinStripMixedV</defName>
+    <label>V mush strip floor M thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushBrickBondV</defName>
+    <label>V mush brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushThinBrickBondV</defName>
+    <label>V mush brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushBrickBondMixedV</defName>
+    <label>V mush brick bond floor M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushPlankBase">
+    <defName>KS_WoodABMushThinBrickBondMixedV</defName>
+    <label>V mush brick bond floor M thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= Mushroom Parquet Floor ================= -->      
+
+  <TerrainDef Name="ksWoodABMushParquetBase" ParentName="ksWoodABMushPlankBase" Abstract="True" >
+    <description>A pseudo-wooden floor using the material from mushroom stalks as planks laid in a stylish pattern, for expressing economic status.</description>
+    <designatorDropdown>ksFloor_WoodParquet</designatorDropdown>
+    <statBases>
+        <WorkToBuild>1100</WorkToBuild>
+        <Beauty>2</Beauty>
+    </statBases>
+    <costList>
+        <AB_MushroomWoodLog>12</AB_MushroomWoodLog>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>	
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushParquetBase">
+    <defName>KS_WoodABMushChevron</defName>
+    <label>mush chevron parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevron</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevron</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushParquetBase">
+    <defName>KS_WoodABMushChevronMixed</defName>
+    <label>mush chevron parquet M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevronMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevronMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushParquetBase">
+    <defName>KS_WoodABMushHerringbone</defName>
+    <label>mush herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringbone</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringbone</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushParquetBase">
+    <defName>KS_WoodABMushHerringboneMixed</defName>
+    <label>mush herringbone parquet M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushParquetBase">
+    <defName>KS_WoodABMushHerringboneDouble</defName>
+    <label>mush double herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushParquetBase">
+    <defName>KS_WoodABMushHerringboneDoubleMixed</defName>
+    <label>mush double herringbone parquet M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDoubleMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDoubleMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushParquetBase">
+    <defName>KS_WoodABMushBasketWeave</defName>
+    <label>mush basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeave</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeave</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushParquetBase">
+    <defName>KS_WoodABMushBasketWeaveDouble</defName>
+    <label>mush double basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeaveDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeaveDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushParquetBase">
+    <defName>KS_WoodABMushChateau</defName>
+    <label>mush chateau parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChateau</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChateau</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushParquetBase">
+    <defName>KS_WoodABMushChocolateBar</defName>
+    <label>mush chocolat parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChocolate</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChocolate</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushParquetBase">
+    <defName>KS_WoodABMushCrosshatch</defName>
+    <label>mush crosshatch parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodCrosshatch</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodCrosshatch</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushParquetBase">
+    <defName>KS_WoodABMushDiamond</defName>
+    <label>mush diamond parquet</label>
+    <description>A pseudo-wooden parquet floor laid in an exquisite diamond pattern, for expressing economic status. Takes a long time to lay but is very beautiful.</description>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodDiamond</uiIconPath>
+      <statBases>
+          <WorkToBuild>1800</WorkToBuild>
+          <Beauty>4</Beauty>
+      </statBases>
+      <costList>
+          <AB_MushroomWoodLog>15</AB_MushroomWoodLog>
+      </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushParquetBase">
+    <defName>KS_WoodABMushInterlockedDiamond</defName>
+    <label>mush interlocked diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodInterlockedDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodInterlockedDiamond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushParquetBase">
+    <defName>KS_WoodABMushEvora</defName>
+    <label>mush evora parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodEvora</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodEvora</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushParquetBase">
+    <defName>KS_WoodABMushMonticello</defName>
+    <label>mush monticello parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodMonticello</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodMonticello</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABMushParquetBase">
+    <defName>KS_WoodABMushVersailles</defName>
+    <label>mush versailles parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodVersailles</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodVersailles</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= red wood plank floor ================= -->     
+
+  <TerrainDef Name="ksWoodABRedPlankBase" ParentName="ksWoodBase" Abstract="True" >
+    <description>Red wood planks. A bit slower to lay than a regular wooden floor but is also prettier.</description>
+    <color>(189,94,66)</color>
+    <uiIconColor>(189,94,66)</uiIconColor>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+      <Flammability>0.3</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <designatorDropdown>ksFloor_WoodPlank</designatorDropdown>
+    <costList>
+      <GU_RedWood>6</GU_RedWood>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedPlankH</defName>
+    <label>H red plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedThinPlankH</defName>
+    <label>H red plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedPlankMixedH</defName>
+    <label>H red plank floor M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedThinPlankMixedH</defName>
+    <label>H red plank floor M thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedStripH</defName>
+    <label>H red strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedThinStripH</defName>
+    <label>H red strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedThinplankRoughH</defName>
+    <label>H red strip floor thin rough</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankRough</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankRough</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedStripMixedH</defName>
+    <label>H red strip floor M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedThinStripMixedH</defName>
+    <label>H red strip floor M thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedBrickBondH</defName>
+    <label>H red brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedThinBrickBondH</defName>
+    <label>H red brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedBrickBondMixedH</defName>
+    <label>H red brick bond floor M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedThinBrickBondMixedH</defName>
+    <label>H red brick bond floor M thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedPlankV</defName>
+    <label>V red plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedThinPlankV</defName>
+    <label>V red plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedPlankMixedV</defName>
+    <label>V red plank floor M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedThinPlankMixedV</defName>
+    <label>V red plank floor M thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedStripV</defName>
+    <label>V red strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedThinStripV</defName>
+    <label>V red strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedStripMixedV</defName>
+    <label>V red strip floor M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedThinStripMixedV</defName>
+    <label>V red strip floor M thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedBrickBondV</defName>
+    <label>V red brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedThinBrickBondV</defName>
+    <label>V red brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedBrickBondMixedV</defName>
+    <label>V red brick bond floor M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedPlankBase">
+    <defName>KS_WoodABRedThinBrickBondMixedV</defName>
+    <label>V red brick bond floor M thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= Red Wood Parquet Floor ================= -->   
+
+  <TerrainDef Name="ksWoodABRedParquetBase" ParentName="ksWoodABRedPlankBase" Abstract="True" >
+    <description>A red wood parquet floor laid in a stylish pattern, for expressing economic status.</description>
+    <designatorDropdown>ksFloor_WoodParquet</designatorDropdown>
+    <statBases>
+        <WorkToBuild>1100</WorkToBuild>
+        <Beauty>2</Beauty>
+    </statBases>
+    <costList>
+        <GU_RedWood>12</GU_RedWood>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>	
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedParquetBase">
+    <defName>KS_WoodABRedChevron</defName>
+    <label>red chevron parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevron</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevron</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedParquetBase">
+    <defName>KS_WoodABRedChevronMixed</defName>
+    <label>red chevron parquet M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevronMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevronMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedParquetBase">
+    <defName>KS_WoodABRedHerringbone</defName>
+    <label>red herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringbone</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringbone</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedParquetBase">
+    <defName>KS_WoodABRedHerringboneMixed</defName>
+    <label>red herringbone parquet M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedParquetBase">
+    <defName>KS_WoodABRedHerringboneDouble</defName>
+    <label>red double herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedParquetBase">
+    <defName>KS_WoodABRedHerringboneDoubleMixed</defName>
+    <label>red double herringbone parquet M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDoubleMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDoubleMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedParquetBase">
+    <defName>KS_WoodABRedBasketWeave</defName>
+    <label>red basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeave</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeave</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedParquetBase">
+    <defName>KS_WoodABRedBasketWeaveDouble</defName>
+    <label>red double basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeaveDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeaveDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedParquetBase">
+    <defName>KS_WoodABRedChateau</defName>
+    <label>red chateau parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChateau</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChateau</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedParquetBase">
+    <defName>KS_WoodABRedChocolateBar</defName>
+    <label>red chocolat parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChocolate</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChocolate</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedParquetBase">
+    <defName>KS_WoodABRedCrosshatch</defName>
+    <label>red crosshatch parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodCrosshatch</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodCrosshatch</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedParquetBase">
+    <defName>KS_WoodABRedDiamond</defName>
+    <label>red diamond parquet</label>
+    <description>A red wood parquet floor laid in an exquisite diamond pattern, for expressing economic status. Takes a long time to lay but is very beautiful.</description>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodDiamond</uiIconPath>
+      <statBases>
+          <WorkToBuild>1800</WorkToBuild>
+          <Beauty>4</Beauty>
+      </statBases>
+      <costList>
+          <GU_RedWood>15</GU_RedWood>
+      </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedParquetBase">
+    <defName>KS_WoodABRedInterlockedDiamond</defName>
+    <label>red interlocked diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodInterlockedDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodInterlockedDiamond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedParquetBase">
+    <defName>KS_WoodABRedEvora</defName>
+    <label>red evora parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodEvora</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodEvora</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedParquetBase">
+    <defName>KS_WoodABRedMonticello</defName>
+    <label>red monticello parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodMonticello</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodMonticello</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABRedParquetBase">
+    <defName>KS_WoodABRedVersailles</defName>
+    <label>red versailles parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodVersailles</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodVersailles</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= Crystallline plank floor ================= -->     
+
+  <TerrainDef Name="ksWoodABCrystalPlankBase" ParentName="ksWoodBase" Abstract="True" >
+    <description>A pseudo-wooden floor using the material from crystalline trees as planks. A bit slower to lay than a regular wooden floor but is also prettier.</description>
+    <color>(62,202,158)</color>
+    <uiIconColor>(62,202,158)</uiIconColor>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+      <Flammability>0.3</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <designatorDropdown>ksFloor_WoodPlank</designatorDropdown>
+    <costList>
+      <AB_CrystalWood>6</AB_CrystalWood>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalPlankH</defName>
+    <label>H crystal plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalThinPlankH</defName>
+    <label>H crystal plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalPlankMixedH</defName>
+    <label>H crystal plank floor M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalThinPlankMixedH</defName>
+    <label>H crystal plank floor M thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalStripH</defName>
+    <label>H crystal strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalThinStripH</defName>
+    <label>H crystal strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalThinplankRoughH</defName>
+    <label>H crystal strip floor thin rough</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankRough</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankRough</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalStripMixedH</defName>
+    <label>H crystal strip floor M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalThinStripMixedH</defName>
+    <label>H crystal strip floor M thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalBrickBondH</defName>
+    <label>H crystal brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalThinBrickBondH</defName>
+    <label>H crystal brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalBrickBondMixedH</defName>
+    <label>H crystal brick bond floor M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalThinBrickBondMixedH</defName>
+    <label>H crystal brick bond floor M thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalPlankV</defName>
+    <label>V crystal plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalThinPlankV</defName>
+    <label>V crystal plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalPlankMixedV</defName>
+    <label>V crystal plank floor M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalThinPlankMixedV</defName>
+    <label>V crystal plank floor M thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalStripV</defName>
+    <label>V crystal strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalThinStripV</defName>
+    <label>V crystal strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalStripMixedV</defName>
+    <label>V crystal strip floor M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalThinStripMixedV</defName>
+    <label>V crystal strip floor M thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalBrickBondV</defName>
+    <label>V crystal brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalThinBrickBondV</defName>
+    <label>V crystal brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalBrickBondMixedV</defName>
+    <label>V crystal brick bond floor M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalPlankBase">
+    <defName>KS_WoodABCrystalThinBrickBondMixedV</defName>
+    <label>V crystal brick bond floor M thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+    <!-- ================= Crystalline Parquet Floor ================= -->      
+
+  <TerrainDef Name="ksWoodABCrystalParquetBase" ParentName="ksWoodABCrystalPlankBase" Abstract="True" >
+    <description>Crystalline wood floor laid in a stylish pattern, for expressing economic status.</description>
+    <designatorDropdown>ksFloor_WoodParquet</designatorDropdown>
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>2</Beauty>
+    </statBases>
+    <costList>
+      <AB_CrystalWood>12</AB_CrystalWood>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>	
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalParquetBase">
+    <defName>KS_WoodABCrystalChevron</defName>
+    <label>crystalline chevron parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevron</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevron</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalParquetBase">
+    <defName>KS_WoodABCrystalChevronMixed</defName>
+    <label>crystalline chevron parquet M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevronMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevronMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalParquetBase">
+    <defName>KS_WoodABCrystalHerringbone</defName>
+    <label>crystalline herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringbone</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringbone</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalParquetBase">
+    <defName>KS_WoodABCrystalHerringboneMixed</defName>
+    <label>crystalline herringbone parquet M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalParquetBase">
+    <defName>KS_WoodABCrystalHerringboneDouble</defName>
+    <label>crystalline double Herringbone Parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalParquetBase">
+    <defName>KS_WoodABCrystalHerringboneDoubleMixed</defName>
+    <label>crystalline double herringbone parquet M</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDoubleMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDoubleMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalParquetBase">
+    <defName>KS_WoodABCrystalBasketWeave</defName>
+    <label>crystalline basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeave</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeave</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalParquetBase">
+    <defName>KS_WoodABCrystalBasketWeaveDouble</defName>
+    <label>crystalline double basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeaveDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeaveDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalParquetBase">
+    <defName>KS_WoodABCrystalChateau</defName>
+    <label>crystalline chateau parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChateau</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChateau</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalParquetBase">
+    <defName>KS_WoodABCrystalChocolateBar</defName>
+    <label>crystalline chocolat parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChocolate</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChocolate</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalParquetBase">
+    <defName>KS_WoodABCrystalCrosshatch</defName>
+    <label>crystalline crosshatch parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodCrosshatch</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodCrosshatch</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalParquetBase">
+    <defName>KS_WoodABCrystalDiamond</defName>
+    <label>crystalline diamond parquet</label>
+    <description>Crystalline parquet floor laid in an exquisite diamond pattern, for expressing economic status. Takes a long time to lay but is very beautiful.</description>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodDiamond</uiIconPath>
+      <statBases>
+          <WorkToBuild>1800</WorkToBuild>
+          <Beauty>4</Beauty>
+      </statBases>
+      <costList>
+          <AB_CrystalWood>15</AB_CrystalWood>
+      </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalParquetBase">
+    <defName>KS_WoodABCrystalInterlockedDiamond</defName>
+    <label>crystalline interlocked diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodInterlockedDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodInterlockedDiamond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalParquetBase">
+    <defName>KS_WoodABCrystalEvora</defName>
+    <label>crystalline evora parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodEvora</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodEvora</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalParquetBase">
+    <defName>KS_WoodABCrystalMonticello</defName>
+    <label>crystalline monticello parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodMonticello</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodMonticello</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodABCrystalParquetBase">
+    <defName>KS_WoodABCrystalVersailles</defName>
+    <label>crystalline versailles parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodVersailles</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodVersailles</uiIconPath>
+  </TerrainDef>
+
+    </value>
+  </match>
+  </Operation>
+
+</Patch>

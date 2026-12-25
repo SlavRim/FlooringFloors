@@ -1,0 +1,1511 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch> 
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Medieval Overhaul</li>
+    </mods>
+  <match Class="PatchOperationAdd">
+    <xpath>/Defs</xpath>
+    <value>
+
+  <!-- ==================== Stony ==================== -->  
+  <!-- ================= Stone Slabs ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSlabsBase">
+       <defName>KS_StoneSlabsClay</defName>
+       <label>clay slab</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>4</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= Rough Slabs ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSlabsRoughBase">
+       <defName>KS_StoneSlabsRoughClay</defName>
+       <label>clay R slab</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>2</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= textured Slabs ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSlabsTexBase">
+       <defName>KS_StoneSlabsTexClay</defName>
+       <label>clay T slab</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>20</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomBase">
+       <defName>KS_StoneRandomClay</defName>
+       <label>clay random tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>4</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomMixedBase">
+       <defName>KS_StoneRandomMixedClay</defName>
+       <label>clay random M tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>4</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomRoughBase">
+       <defName>KS_StoneRandomRoughClay</defName>
+       <label>clay random R tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>2</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomRoughMixedBase">
+       <defName>KS_StoneRandomRoughMixedClay</defName>
+       <label>clay random R M tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>2</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random lengths tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsBase">
+       <defName>KS_StoneRandomLengthsClay</defName>
+       <label>clay random lengths tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>4</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random lengths mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsMixedBase">
+       <defName>KS_StoneRandomLengthsMixedClay</defName>
+       <label>clay random lengths M tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>4</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random lengths rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsRoughBase">
+       <defName>KS_StoneRandomLengthsRoughClay</defName>
+       <label>clay random lengths R tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>2</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random lengths rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsRoughMixedBase">
+       <defName>KS_StoneRandomLengthsRoughMixedClay</defName>
+       <label>clay random lengths R M tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>2</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= herringbone tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHerringboneBase">
+       <defName>KS_StoneHerringboneClay</defName>
+       <label>clay herringbone tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>4</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= pinwheel tile ================= -->  
+
+	    <TerrainDef ParentName="ksStonePinwheelBase">
+       <defName>KS_StonePinwheelClay</defName>
+       <label>clay pinwheel tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>4</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= hexagon tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonBase">
+       <defName>KS_StoneHexagonClay</defName>
+       <label>clay hexagon tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>4</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= hexagon mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonMixedBase">
+       <defName>KS_StoneHexagonMixedClay</defName>
+       <label>clay hexagon M tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>4</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= hexagon Rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonRoughBase">
+       <defName>KS_StoneHexagonRoughClay</defName>
+       <label>clay hexagon R tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>2</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= hexagon Rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonRoughMixedBase">
+       <defName>KS_StoneHexagonRoughMixedClay</defName>
+       <label>clay hexagon R M tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>2</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= braided octagon tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneBraidedOctagonBase">
+       <defName>KS_StoneBraidedOctagonClay</defName>
+       <label>clay braided octagon tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>15</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= braided tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_CStoneBraidedClay</defName>
+       <label>clay C braided tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>10</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_IStoneBraidedClay</defName>
+       <label>clay I braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidI</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidI</uiIconPath>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>10</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_HStoneBraidedClay</defName>
+       <label>clay H braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidH</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidH</uiIconPath>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>10</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_VStoneBraidedClay</defName>
+       <label>clay V braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidV</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidV</uiIconPath>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>10</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= basket weave tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneBasketWeaveBase">
+       <defName>KS_StoneBasketWeaveClay</defName>
+       <label>clay basket weave tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>4</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= ribbon paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRibbonBase">
+       <defName>KS_StoneRibbonClay</defName>
+       <label>clay ribbon paving</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>4</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= octasquare tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneOctasquareBase">
+       <defName>KS_StoneOctasquareClay</defName>
+       <label>clay octasquare tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>4</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= windowpane tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneWindowpaneBase">
+       <defName>KS_StoneWindowpaneClay</defName>
+       <label>clay windowpane tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>20</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+  
+  <!-- ================= grid tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneGridSimpleBase">
+       <defName>KS_StoneGridSimpleClay</defName>
+       <label>clay grid tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>4</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= grid mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSimpleMosaicBase">
+       <defName>KS_StoneSimpleMosaicClay</defName>
+       <label>clay grid M tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>4</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= tiny grid mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneTinySimpleMosaicBase">
+       <defName>KS_StoneTinySimpleMosaicClay</defName>
+       <label>clay tiny grid M tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>4</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= rough grid tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneGridRoughBase">
+       <defName>KS_StoneGridRoughClay</defName>
+       <label>clay grid R tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>2</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchBase">
+       <defName>KS_StoneCrosshatchClay</defName>
+       <label>clay crosshatch tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>4</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchMixedBase">
+       <defName>KS_StoneCrosshatchMixedClay</defName>
+       <label>clay crosshatch M tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>4</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchRoughBase">
+       <defName>KS_StoneCrosshatchRoughClay</defName>
+       <label>clay crosshatch R tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>2</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchRoughMixedBase">
+       <defName>KS_StoneCrosshatchRoughMixedClay</defName>
+       <label>clay crosshatch R M tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>2</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= staggered tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredBase">
+       <defName>KS_StoneStaggeredClay</defName>
+       <label>clay staggered tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>4</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= staggered mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredMixedBase">
+       <defName>KS_StoneStaggeredMixedClay</defName>
+       <label>clay staggered M tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>4</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= staggered rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredRoughBase">
+       <defName>KS_StoneStaggeredRoughClay</defName>
+       <label>clay staggered R tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>2</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= staggered rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredRoughMixedBase">
+       <defName>KS_StoneStaggeredRoughMixedClay</defName>
+       <label>clay staggered R M tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>2</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= double diamond tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneDoubleDiamondBase">
+       <defName>KS_StoneDoubleDiamondClay</defName>
+       <label>clay double diamond tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>20</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= fishscale paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneFishScaleBase">
+       <defName>KS_StoneFishScaleClay</defName>
+       <label>clay fishscale paving</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>4</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= circular paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCircularRoughBase">
+       <defName>KS_StoneCircularRoughClay</defName>
+       <label>clay circular paving</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>4</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= gravel paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneGravelBase">
+       <defName>KS_StoneGravelClay</defName>
+       <label>clay gravel paving</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>2</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= checkered tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneChequeredBase">
+       <defName>KS_StoneChequeredClay</defName>
+       <label>clay checkered tile</label>
+       <color>(132, 99, 81)</color>
+       <uiIconColor>(132, 99, 81)</uiIconColor>
+       <costList>
+         <DankPyon_BlocksClay>20</DankPyon_BlocksClay>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ======================= Woody ======================= -->   
+  <!-- ================= Dark plank floor ================= -->    
+
+  <TerrainDef Name="ksWoodMODarkPlankBase" ParentName="ksWoodBase" Abstract="True" >
+    <description>Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier.</description>
+    <color>(112,91,76)</color>
+    <uiIconColor>(112,91,76)</uiIconColor>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+      <Flammability>0.22</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <designatorDropdown>ksFloor_WoodPlank</designatorDropdown>
+    <costList>
+      <DankPyon_DarkWood>6</DankPyon_DarkWood>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkPlankH</defName>
+    <label>H dark plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkThinPlankH</defName>
+    <label>H dark plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkPlankMixedH</defName>
+    <label>H dark plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkThinPlankMixedH</defName>
+    <label>H dark plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkStripH</defName>
+    <label>H dark strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkThinStripH</defName>
+    <label>H dark strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkThinplankRoughH</defName>
+    <label>H dark strip floor thin rough</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankRough</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankRough</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkStripMixedH</defName>
+    <label>H dark strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkThinStripMixedH</defName>
+    <label>H dark strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkBrickBondH</defName>
+    <label>H dark brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkThinBrickBondH</defName>
+    <label>H dark brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkBrickBondMixedH</defName>
+    <label>H dark brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkThinBrickBondMixedH</defName>
+    <label>H dark brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkPlankV</defName>
+    <label>V dark plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkThinPlankV</defName>
+    <label>V dark plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkPlankMixedV</defName>
+    <label>V dark plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkThinPlankMixedV</defName>
+    <label>V dark plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkStripV</defName>
+    <label>V dark strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkThinStripV</defName>
+    <label>V dark strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkStripMixedV</defName>
+    <label>V dark strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkThinStripMixedV</defName>
+    <label>V dark strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkBrickBondV</defName>
+    <label>V dark brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkThinBrickBondV</defName>
+    <label>V dark brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkBrickBondMixedV</defName>
+    <label>V dark brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkPlankBase">
+    <defName>KS_WoodMODarkThinBrickBondMixedV</defName>
+    <label>V dark brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= Dark Parquet Floor ================= -->      
+
+  <TerrainDef Name="ksWoodMODarkParquetBase" ParentName="ksWoodMODarkPlankBase" Abstract="True" >
+    <description>Dark parquet floor laid in a stylish pattern, for expressing economic status.</description>
+    <designatorDropdown>ksFloor_WoodParquet</designatorDropdown>
+    <statBases>
+        <WorkToBuild>1100</WorkToBuild>
+        <Beauty>2</Beauty>
+    </statBases>
+    <costList>
+        <DankPyon_DarkWood>12</DankPyon_DarkWood>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>	
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkParquetBase">
+    <defName>KS_WoodMODarkChevron</defName>
+    <label>dark chevron parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevron</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevron</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkParquetBase">
+    <defName>KS_WoodMODarkChevronMixed</defName>
+    <label>dark chevron parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevronMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevronMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkParquetBase">
+    <defName>KS_WoodMODarkHerringbone</defName>
+    <label>dark herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringbone</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringbone</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkParquetBase">
+    <defName>KS_WoodMODarkHerringboneMixed</defName>
+    <label>dark herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkParquetBase">
+    <defName>KS_WoodMODarkHerringboneDouble</defName>
+    <label>dark double herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkParquetBase">
+    <defName>KS_WoodMODarkHerringboneDoubleMixed</defName>
+    <label>dark double herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDoubleMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDoubleMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkParquetBase">
+    <defName>KS_WoodMODarkBasketWeave</defName>
+    <label>dark basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeave</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeave</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkParquetBase">
+    <defName>KS_WoodMODarkBasketWeaveDouble</defName>
+    <label>dark double basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeaveDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeaveDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkParquetBase">
+    <defName>KS_WoodMODarkChateau</defName>
+    <label>dark chateau parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChateau</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChateau</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkParquetBase">
+    <defName>KS_WoodMODarkChocolateBar</defName>
+    <label>dark chocolat parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChocolate</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChocolate</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkParquetBase">
+    <defName>KS_WoodMODarkCrosshatch</defName>
+    <label>dark crosshatch parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodCrosshatch</texturePath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkParquetBase">
+    <defName>KS_WoodMODarkDiamond</defName>
+    <label>dark diamond parquet</label>
+    <description>Dark parquet floor laid in an exquisite diamond pattern, for expressing economic status. Takes a long time to lay but is very beautiful.</description>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodDiamond</uiIconPath>
+      <statBases>
+          <WorkToBuild>1800</WorkToBuild>
+          <Beauty>4</Beauty>
+      </statBases>
+      <costList>
+          <DankPyon_DarkWood>15</DankPyon_DarkWood>
+      </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkParquetBase">
+    <defName>KS_WoodMODarkInterlockedDiamond</defName>
+    <label>dark interlocked diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodInterlockedDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodInterlockedDiamond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkParquetBase">
+    <defName>KS_WoodMODarkEvora</defName>
+    <label>dark evora parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodEvora</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodEvora</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkParquetBase">
+    <defName>KS_WoodMODarkMonticello</defName>
+    <label>dark monticello parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodMonticello</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodMonticello</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMODarkParquetBase">
+    <defName>KS_WoodMODarkVersailles</defName>
+    <label>dark versailles parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodVersailles</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodVersailles</uiIconPath>
+  </TerrainDef>
+
+    <!-- ================= bone plank floor ================= -->     
+
+  <TerrainDef Name="ksWoodMOBonePlankBase" ParentName="FloorBase" Abstract="True" >
+    <description>A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier.</description>
+    <color>(199,181,129)</color>
+    <uiIconColor>(199,181,129)</uiIconColor>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+      <Flammability>0.3</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <designatorDropdown>ksFloor_WoodPlank</designatorDropdown>
+    <costList>
+      <DankPyon_Bone>6</DankPyon_Bone>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBonePlankH</defName>
+    <label>H bone plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBoneThinPlankH</defName>
+    <label>H bone plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBonePlankMixedH</defName>
+    <label>H bone plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBoneThinPlankMixedH</defName>
+    <label>H bone plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBoneStripH</defName>
+    <label>H bone strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBoneThinStripH</defName>
+    <label>H bone strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBoneThinplankRoughH</defName>
+    <label>H bone strip floor thin rough</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankRough</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankRough</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBoneStripMixedH</defName>
+    <label>H bone strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBoneThinStripMixedH</defName>
+    <label>H bone strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBoneBrickBondH</defName>
+    <label>H bone brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBoneThinBrickBondH</defName>
+    <label>H bone brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBoneBrickBondMixedH</defName>
+    <label>H bone brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBoneThinBrickBondMixedH</defName>
+    <label>H bone brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBonePlankV</defName>
+    <label>V bone plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBoneThinPlankV</defName>
+    <label>V bone plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBonePlankMixedV</defName>
+    <label>V bone plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBoneThinPlankMixedV</defName>
+    <label>V bone plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBoneStripV</defName>
+    <label>V bone strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBoneThinStripV</defName>
+    <label>V bone strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBoneStripMixedV</defName>
+    <label>V bone strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBoneThinStripMixedV</defName>
+    <label>V bone strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBoneBrickBondV</defName>
+    <label>V bone brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBoneThinBrickBondV</defName>
+    <label>V bone brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBoneBrickBondMixedV</defName>
+    <label>V bone brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBonePlankBase">
+    <defName>KS_WoodMOBoneThinBrickBondMixedV</defName>
+    <label>V bone brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= Bone Parquet Floor ================= -->      
+
+  <TerrainDef Name="ksWoodMOBoneParquetBase" ParentName="ksWoodMOBonePlankBase" Abstract="True" >
+    <description>A pseudo-wooden floor made out of bones and laid in a stylish pattern, for expressing economic status.</description>
+    <designatorDropdown>ksFloor_WoodParquet</designatorDropdown>
+    <statBases>
+        <WorkToBuild>1100</WorkToBuild>
+        <Beauty>2</Beauty>
+    </statBases>
+    <costList>
+        <DankPyon_Bone>12</DankPyon_Bone>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>	
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBoneParquetBase">
+    <defName>KS_WoodMOBoneChevron</defName>
+    <label>bone chevron parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevron</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevron</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBoneParquetBase">
+    <defName>KS_WoodMOBoneChevronMixed</defName>
+    <label>bone chevron parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevronMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevronMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBoneParquetBase">
+    <defName>KS_WoodMOBoneHerringbone</defName>
+    <label>bone herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringbone</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringbone</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBoneParquetBase">
+    <defName>KS_WoodMOBoneHerringboneMixed</defName>
+    <label>bone herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBoneParquetBase">
+    <defName>KS_WoodMOBoneHerringboneDouble</defName>
+    <label>bone double herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBoneParquetBase">
+    <defName>KS_WoodMOBoneHerringboneDoubleMixed</defName>
+    <label>bone double herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDoubleMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDoubleMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBoneParquetBase">
+    <defName>KS_WoodMOBoneBasketWeave</defName>
+    <label>bone basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeave</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeave</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBoneParquetBase">
+    <defName>KS_WoodMOBoneBasketWeaveDouble</defName>
+    <label>bone double basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeaveDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeaveDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBoneParquetBase">
+    <defName>KS_WoodMOBoneChateau</defName>
+    <label>bone chateau parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChateau</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChateau</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBoneParquetBase">
+    <defName>KS_WoodMOBoneChocolateBar</defName>
+    <label>bone chocolat parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChocolate</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChocolate</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBoneParquetBase">
+    <defName>KS_WoodMOBoneCrosshatch</defName>
+    <label>bone crosshatch parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodCrosshatch</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodCrosshatch</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBoneParquetBase">
+    <defName>KS_WoodMOBoneDiamond</defName>
+    <label>bone diamond parquet</label>
+    <description>A pseudo-wooden floor made out of bones and laid in an exquisite diamond pattern, for expressing economic status. Takes a long time to lay but is very beautiful.</description>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodDiamond</uiIconPath>
+      <statBases>
+          <WorkToBuild>1800</WorkToBuild>
+          <Beauty>4</Beauty>
+      </statBases>
+      <costList>
+          <DankPyon_Bone>15</DankPyon_Bone>
+      </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBoneParquetBase">
+    <defName>KS_WoodMOBoneInterlockedDiamond</defName>
+    <label>bone interlocked diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodInterlockedDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodInterlockedDiamond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBoneParquetBase">
+    <defName>KS_WoodMOBoneEvora</defName>
+    <label>bone evora parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodEvora</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodEvora</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBoneParquetBase">
+    <defName>KS_WoodMOBoneMonticello</defName>
+    <label>bone monticello parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodMonticello</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodMonticello</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodMOBoneParquetBase">
+    <defName>KS_WoodMOBoneVersailles</defName>
+    <label>bone versailles parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodVersailles</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodVersailles</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= Metallic ================= -->   
+
+  <TerrainDef Name="ksMetalIndIronBase" ParentName="ksMetalIndBase" Abstract="True" >
+    <color>(112, 108, 101)</color>
+    <uiIconColor>(112, 108, 101)</uiIconColor>
+    <statBases>
+      <Beauty>0</Beauty>	 
+    </statBases>
+    <costList>
+      <DankPyon_IronIngot>7</DankPyon_IronIngot>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef Name="ksMetalSpacerIronBase" ParentName="ksMetalSpacerBase" Abstract="True" >
+    <color>(112, 108, 101)</color>
+    <uiIconColor>(112, 108, 101)</uiIconColor>
+    <statBases>
+      <Beauty>1</Beauty>	 
+    </statBases>
+    <costList>
+      <DankPyon_IronIngot>10</DankPyon_IronIngot>
+    </costList>
+  </TerrainDef>
+
+  <!-- =================== Industrial =================== -->
+  <!-- ================ metal plate ================ -->  
+
+  <TerrainDef ParentName="ksMetalIndIronBase">
+    <defName>KS_MetalIndustrialMOIron</defName>
+    <label>iron tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile2</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile2</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= polished plate ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndIronBase">
+    <defName>KS_MetalPolishedMOIron</defName>
+    <label>iron polished tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile13</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile13</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= grate ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndIronBase">
+    <defName>KS_MetalGrateMOIron</defName>
+    <label>iron grate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile11</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile11</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= grate plate ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndIronBase">
+    <defName>KS_MetalGratePlateMOIron</defName>
+    <label>iron grate tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile12</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile12</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= hexa grate plate ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndIronBase">
+    <defName>KS_MetalHexaGrateMOIron</defName>
+    <label>iron hexa grate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile3</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile3</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= vent plate ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndIronBase">
+    <defName>KS_MetalVentMOIron</defName>
+    <label>iron vent tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile14</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile14</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= tread sheet ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndIronBase">
+    <defName>KS_MetalTreadMOIron</defName>
+    <label>iron tread sheet</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile5</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile5</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= cross tread plate ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndIronBase">
+    <defName>KS_MetalCrossTreadMOIron</defName>
+    <label>iron cross tread tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile4</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile4</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= pad plate ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndIronBase">
+    <defName>KS_MetalPadMOIron</defName>
+    <label>iron pad tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile20</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile20</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= framed pad plate ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndIronBase">
+    <defName>KS_MetalFramedPadMOIron</defName>
+    <label>iron framed pad tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile8</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile8</uiIconPath>
+  </TerrainDef>
+
+  <!-- ==================== Spacer ==================== -->
+  <!-- ============== metal framed tile ============== -->   
+
+  <TerrainDef ParentName="ksMetalSpacerIronBase">
+    <defName>KS_MetalFramedMOIron</defName>
+    <label>iron framed tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= arx tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalSpacerIronBase">
+    <defName>KS_MetalArxMOIron</defName>
+    <label>iron arx tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile19</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile19</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= durus tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalSpacerIronBase">
+    <defName>KS_MetalDurusMOIron</defName>
+    <label>iron durus tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile7</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile7</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= digital tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalSpacerIronBase">
+    <defName>KS_MetalDigitalMOIron</defName>
+    <label>iron digital tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile16</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile16</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= exo tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalSpacerIronBase">
+    <defName>KS_MetalExoMOIron</defName>
+    <label>iron exo tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile10</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile10</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= modular tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalSpacerIronBase">
+    <defName>KS_MetalModularMOIron</defName>
+    <label>iron modular tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile6</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile6</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= novis tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalSpacerIronBase">
+    <defName>KS_MetalNovisMOIron</defName>
+    <label>iron novis tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile9</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile9</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= trigon tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalSpacerIronBase">
+    <defName>KS_MetalTrigonMOIron</defName>
+    <label>iron trigon tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile15</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile15</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= spatium tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalSpacerIronBase">
+    <defName>KS_MetalSpatiumMOIron</defName>
+    <label>iron spatium tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile17</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile17</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= locus tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalSpacerIronBase">
+    <defName>KS_MetalLocusMOIron</defName>
+    <label>iron locus tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile18</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile18</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= Precious ================= --> 
+
+  <TerrainDef Name="ksPrecMOCitrineBase" ParentName="ksPrecBase" Abstract="True" >
+    <color>(206,140,80)</color>
+    <uiIconColor>(206,140,80)</uiIconColor>
+    <costList>
+      <DankPyon_Citrine>100</DankPyon_Citrine>
+    </costList>
+    <researchPrerequisites>
+      <li>Stonecutting</li>
+    </researchPrerequisites>
+  </TerrainDef>
+
+  <TerrainDef Name="ksPrecMOAmberBase" ParentName="ksPrecBase" Abstract="True" >
+    <color>(184,108,64)</color>
+    <uiIconColor>(184,108,64)</uiIconColor>
+    <costList>
+      <DankPyon_Amber>100</DankPyon_Amber>
+    </costList>
+    <researchPrerequisites>
+      <li>Stonecutting</li>
+    </researchPrerequisites>
+  </TerrainDef>
+
+  <TerrainDef Name="ksPrecMOOnyxBase" ParentName="ksPrecBase" Abstract="True" >
+    <color>(43,43,43)</color>
+    <uiIconColor>(43,43,43)</uiIconColor>
+    <costList>
+      <DankPyon_Onyx>100</DankPyon_Onyx>
+    </costList>
+    <researchPrerequisites>
+      <li>Stonecutting</li>
+    </researchPrerequisites>
+  </TerrainDef>
+
+  <TerrainDef Name="ksPrecMOEmeraldBase" ParentName="ksPrecBase" Abstract="True" >
+    <color>(117,153,94)</color>
+    <uiIconColor>(117,153,94)</uiIconColor>
+    <costList>
+      <DankPyon_Emerald>100</DankPyon_Emerald>
+    </costList>
+    <researchPrerequisites>
+      <li>Stonecutting</li>
+    </researchPrerequisites>
+  </TerrainDef>
+
+  <TerrainDef Name="ksPrecMOSapphireBase" ParentName="ksPrecBase" Abstract="True" >
+    <color>(60,109,158)</color>
+    <uiIconColor>(60,109,158)</uiIconColor>
+    <costList>
+      <DankPyon_Sapphire>100</DankPyon_Sapphire>
+    </costList>
+    <researchPrerequisites>
+      <li>Stonecutting</li>
+    </researchPrerequisites>
+  </TerrainDef>
+
+  <TerrainDef Name="ksPrecMORubyBase" ParentName="ksPrecBase" Abstract="True" >
+    <color>(170,49,49)</color>
+    <uiIconColor>(170,49,49)</uiIconColor>
+    <costList>
+      <DankPyon_Ruby>100</DankPyon_Ruby>
+    </costList>
+    <researchPrerequisites>
+      <li>Stonecutting</li>
+    </researchPrerequisites>
+  </TerrainDef>
+
+  <!-- ================= Akri ================= -->
+
+  <TerrainDef ParentName="ksPrecMOCitrineBase">
+    <defName>KS_PreciousAkriCitrine</defName>
+    <label>citrine akri tile</label>
+    <texturePath>Terrain/Surfaces/Precious/ksPrecAkri</texturePath>
+    <uiIconPath>Icons/Precious/ksPrecAkri</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksPrecMOAmberBase">
+    <defName>KS_PreciousAkriAmber</defName>
+    <label>amber akri tile</label>
+    <texturePath>Terrain/Surfaces/Precious/ksPrecAkri</texturePath>
+    <uiIconPath>Icons/Precious/ksPrecAkri</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksPrecMOOnyxBase">
+    <defName>KS_PreciousAkriOnyx</defName>
+    <label>onyx akri tile</label>
+    <texturePath>Terrain/Surfaces/Precious/ksPrecAkri</texturePath>
+    <uiIconPath>Icons/Precious/ksPrecAkri</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksPrecMOEmeraldBase">
+    <defName>KS_PreciousAkriEmerald</defName>
+    <label>emerald akri tile</label>
+    <texturePath>Terrain/Surfaces/Precious/ksPrecAkri</texturePath>
+    <uiIconPath>Icons/Precious/ksPrecAkri</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksPrecMOSapphireBase">
+    <defName>KS_PreciousAkriSapphire</defName>
+    <label>sapphire akri tile</label>
+    <texturePath>Terrain/Surfaces/Precious/ksPrecAkri</texturePath>
+    <uiIconPath>Icons/Precious/ksPrecAkri</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksPrecMORubyBase">
+    <defName>KS_PreciousAkriRuby</defName>
+    <label>ruby akri tile</label>
+    <texturePath>Terrain/Surfaces/Precious/ksPrecAkri</texturePath>
+    <uiIconPath>Icons/Precious/ksPrecAkri</uiIconPath>
+  </TerrainDef>
+
+    </value>
+  </match>
+  </Operation>
+
+</Patch>

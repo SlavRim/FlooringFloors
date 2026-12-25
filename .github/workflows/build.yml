@@ -1,0 +1,83 @@
+name: build
+
+on:
+  push:
+    branches: [ "main", "dev" ]
+    tags: [ "v*" ]
+  pull_request:
+    branches: [ "main", "dev" ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build and verify
+    runs-on: ubuntu-latest
+    outputs:
+      mod-name: ${{ steps.mod.outputs.name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # The mod version comes from the nearest vX.Y.Z tag, so fetch history and tags.
+          fetch-depth: 0
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Restore local tool
+        run: dotnet tool restore
+
+      - name: Check generated version files
+        run: dotnet tool run rim-mod-tool -- sync --check
+
+      - name: Build and verify all versions
+        run: dotnet tool run rim-mod-tool -- verify
+
+      # ModName as MSBuild evaluates it, so renaming the mod needs no workflow changes.
+      - name: Resolve mod name
+        id: mod
+        run: |
+          shopt -s nullglob
+          projects=(src/*.csproj)
+          if [ "${#projects[@]}" -ne 1 ]; then
+            echo "::error::Expected exactly one .csproj in src/, found ${#projects[@]}."
+            exit 1
+          fi
+
+          name="$(dotnet msbuild "${projects[0]}" -nologo -getProperty:ModName)"
+          if [ -z "$name" ]; then
+            echo "::error::Could not evaluate ModName for ${projects[0]}."
+            exit 1
+          fi
+
+          echo "Mod name: $name"
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+
+      - name: Package universal mod zip
+        env:
+          MOD_NAME: ${{ steps.mod.outputs.name }}
+        run: dotnet tool run rim-mod-tool -- package --output "$MOD_NAME.zip"
+
+      - name: Upload mod zip
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.mod.outputs.name }}
+          path: ${{ steps.mod.outputs.name }}.zip
+          if-no-files-found: error
+
+  release:
+    name: Release
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: artifacts/${{ needs.build.outputs.mod-name }}/${{ needs.build.outputs.mod-name }}.zip

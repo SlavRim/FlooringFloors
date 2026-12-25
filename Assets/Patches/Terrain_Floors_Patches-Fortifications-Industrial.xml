@@ -1,0 +1,872 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Fortifications - Industrial</li>
+    </mods>
+    
+  <match Class="PatchOperationAdd">
+    <xpath>/Defs</xpath>
+    <value>
+
+  <!-- ==================== Woody ==================== -->   
+  <!-- ================= Fiber concrete floor ================= -->      
+
+  <TerrainDef Name="ksWoodFTFiberPlankBase" ParentName="ksWoodBase" Abstract="True" >
+    <description>Fiber concrete made to imitate natural wood. Not particularly beautiful, but quick to lay and non-flammable.</description>
+    <color>(120,120,120)</color>
+    <uiIconColor>(120,120,120)</uiIconColor>
+    <statBases>
+      <WorkToBuild>100</WorkToBuild>
+      <Flammability>0.0</Flammability>
+      <Beauty>0</Beauty>
+    </statBases>
+    <designatorDropdown>ksFloor_WoodPlank</designatorDropdown>
+    <costList>
+      <FT_WoodConcrete>3</FT_WoodConcrete>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberPlankH</defName>
+    <label>H plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberThinPlankH</defName>
+    <label>H plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberPlankMixedH</defName>
+    <label>H plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberThinPlankMixedH</defName>
+    <label>H plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberStripH</defName>
+    <label>H strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberThinStripH</defName>
+    <label>H strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberThinplankRoughH</defName>
+    <label>H strip floor thin ruined</label>
+    <description>Ruined concrete plank flooring. Ugly but quick to lay. Deconstruction yields no resources.</description>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankRough</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankRough</uiIconPath>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <statBases>
+      <WorkToBuild>10</WorkToBuild>
+      <Beauty>-1</Beauty>
+    </statBases>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberStripMixedH</defName>
+    <label>H strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberThinStripMixedH</defName>
+    <label>H strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberBrickBondH</defName>
+    <label>H brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberThinBrickBondH</defName>
+    <label>H brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberBrickBondMixedH</defName>
+    <label>H brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberThinBrickBondMixedH</defName>
+    <label>H brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberPlankV</defName>
+    <label>V plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberThinPlankV</defName>
+    <label>V plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberPlankMixedV</defName>
+    <label>V plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberThinPlankMixedV</defName>
+    <label>V plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberStripV</defName>
+    <label>V strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberThinStripV</defName>
+    <label>V strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberStripMixedV</defName>
+    <label>V strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberThinStripMixedV</defName>
+    <label>V strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberBrickBondV</defName>
+    <label>V brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberThinBrickBondV</defName>
+    <label>V brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberBrickBondMixedV</defName>
+    <label>V brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberPlankBase">
+    <defName>KS_WoodFTFiberThinBrickBondMixedV</defName>
+    <label>V brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+    <!-- ================= Parquet Floor ================= -->      
+
+  <TerrainDef Name="ksWoodFTFiberParquetBase" ParentName="ksWoodFTFiberPlankBase" Abstract="True" >
+      <description>Fiber concrete made to imitate natural wood and laid in a stylish pattern. Prettier and somehow considered fine.</description>
+      <burnedDef>KS_BurnedWoodFloor</burnedDef>
+      <designatorDropdown>ksFloor_WoodParquet</designatorDropdown>
+      <statBases>
+          <WorkToBuild>400</WorkToBuild>
+          <Beauty>1</Beauty>
+      </statBases>
+      <costList>
+          <FT_WoodConcrete>10</FT_WoodConcrete>
+      </costList>
+      <tags>
+          <li>FineFloor</li>
+      </tags>
+  <constructionSkillPrerequisite>5</constructionSkillPrerequisite>	
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberParquetBase">
+    <defName>KS_WoodFTFiberChevron</defName>
+    <label>chevron parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevron</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevron</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberParquetBase">
+    <defName>KS_WoodFTFiberChevronMixed</defName>
+    <label>chevron parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevronMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevronMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberParquetBase">
+    <defName>KS_WoodFTFiberHerringbone</defName>
+    <label>herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringbone</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringbone</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberParquetBase">
+    <defName>KS_WoodFTFiberHerringboneMixed</defName>
+    <label>herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberParquetBase">
+    <defName>KS_WoodFTFiberHerringboneDouble</defName>
+    <label>double herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberParquetBase">
+    <defName>KS_WoodFTFiberHerringboneDoubleMixed</defName>
+    <label>double herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDoubleMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDoubleMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberParquetBase">
+    <defName>KS_WoodFTFiberBasketWeave</defName>
+    <label>basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeave</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeave</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberParquetBase">
+    <defName>KS_WoodFTFiberBasketWeaveDouble</defName>
+    <label>double basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeaveDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeaveDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberParquetBase">
+    <defName>KS_WoodFTFiberChateau</defName>
+    <label>chateau parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChateau</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChateau</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberParquetBase">
+    <defName>KS_WoodFTFiberChocolateBar</defName>
+    <label>chocolat parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChocolate</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChocolate</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberParquetBase">
+    <defName>KS_WoodFTFiberCrosshatch</defName>
+    <label>crosshatch parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodCrosshatch</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodCrosshatch</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberParquetBase">
+    <defName>KS_WoodFTFiberDiamond</defName>
+    <label>diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodDiamond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberParquetBase">
+    <defName>KS_WoodFTFiberInterlockedDiamond</defName>
+    <label>interlocked diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodInterlockedDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodInterlockedDiamond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberParquetBase">
+    <defName>KS_WoodFTFiberEvora</defName>
+    <label>evora oarquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodEvora</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodEvora</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberParquetBase">
+    <defName>KS_WoodFTFiberMonticello</defName>
+    <label>monticello parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodMonticello</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodMonticello</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodFTFiberParquetBase">
+    <defName>KS_WoodFTFiberVersailles</defName>
+    <label>versailles parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodVersailles</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodVersailles</uiIconPath>
+  </TerrainDef>
+
+    </value>
+  </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+  <xpath>Defs/ThingDef[defName="FT_BlocksConcrete"]</xpath>
+  <match Class="PatchOperationAdd">
+    <xpath>/Defs</xpath>
+    <value>
+      
+  <!-- ==================== Stony ==================== -->  
+  <!-- ================= Stone Slabs ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSlabsBase">
+       <defName>KS_StoneSlabsFTConcrete</defName>
+       <label>concrete slab</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>4</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= Rough Slabs ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSlabsRoughBase">
+       <defName>KS_StoneSlabsRoughFTConcrete</defName>
+       <label>concrete R slab</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>2</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================ textured Slabs ================ -->  
+
+	    <TerrainDef ParentName="ksStoneSlabsTexBase">
+       <defName>KS_StoneSlabsTexFTConcrete</defName>
+       <label>concrete T slab</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>20</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomBase">
+       <defName>KS_StoneRandomFTConcrete</defName>
+       <label>concrete random tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>4</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomMixedBase">
+       <defName>KS_StoneRandomMixedFTConcrete</defName>
+       <label>concrete random M tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>4</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomRoughBase">
+       <defName>KS_StoneRandomRoughFTConcrete</defName>
+       <label>concrete random R tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>2</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomRoughMixedBase">
+       <defName>KS_StoneRandomRoughMixedFTConcrete</defName>
+       <label>concrete random R M tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>2</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random lengths tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsBase">
+       <defName>KS_StoneRandomLengthsFTConcrete</defName>
+       <label>concrete random lengths tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>4</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random lengths mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsMixedBase">
+       <defName>KS_StoneRandomLengthsMixedFTConcrete</defName>
+       <label>concrete random lengths M tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>4</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random lengths rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsRoughBase">
+       <defName>KS_StoneRandomLengthsRoughFTConcrete</defName>
+       <label>concrete random lengths R tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>2</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- =============== random lengths rough mixed tile =============== -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsRoughMixedBase">
+       <defName>KS_StoneRandomLengthsRoughMixedFTConcrete</defName>
+       <label>concrete random lengths R M tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>2</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= herringbone tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHerringboneBase">
+       <defName>KS_StoneHerringboneFTConcrete</defName>
+       <label>concrete herringbone tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>4</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= pinwheel tile ================= -->  
+
+	    <TerrainDef ParentName="ksStonePinwheelBase">
+       <defName>KS_StonePinwheelFTConcrete</defName>
+       <label>concrete pinwheel tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>4</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= hexagon tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonBase">
+       <defName>KS_StoneHexagonFTConcrete</defName>
+       <label>concrete hexagon tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>4</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= hexagon mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonMixedBase">
+       <defName>KS_StoneHexagonMIxedFTConcrete</defName>
+       <label>concrete hexagon M tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>4</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= hexagon rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonRoughBase">
+       <defName>KS_StoneHexagonRoughFTConcrete</defName>
+       <label>concrete hexagon R tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>2</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= hexagon rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonRoughMixedBase">
+       <defName>KS_StoneHexagonRoughMixedFTConcrete</defName>
+       <label>concrete hexagon R M tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>2</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= braided octagon tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneBraidedOctagonBase">
+       <defName>KS_StoneBraidedOctagonFTConcrete</defName>
+       <label>concrete braided octagon tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>15</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= braided tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_CStoneBraidedFTConcrete</defName>
+       <label>concrete C braided tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>10</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_IStoneBraidedFTConcrete</defName>
+       <label>concrete I braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidI</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidI</uiIconPath>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>10</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_HStoneBraidedFTConcrete</defName>
+       <label>concrete H braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidH</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidH</uiIconPath>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>10</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_VStoneBraidedFTConcrete</defName>
+       <label>concrete V braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidV</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidV</uiIconPath>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>10</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= basket weave tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneBasketWeaveBase">
+       <defName>KS_StoneBasketWeaveFTConcrete</defName>
+       <label>concrete basket weave tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>4</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= ribbon paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRibbonBase">
+       <defName>KS_StoneRibbonFTConcrete</defName>
+       <label>concrete ribbon paving</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>4</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= octasquare tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneOctasquareBase">
+       <defName>KS_StoneOctasquareFTConcrete</defName>
+       <label>concrete octasquare tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>4</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= windowpane tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneWindowpaneBase">
+       <defName>KS_StoneWindowpaneFTConcrete</defName>
+       <label>concrete windowpane tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>20</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+  
+  <!-- ================= grid tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneGridSimpleBase">
+       <defName>KS_StoneGridSimpleFTConcrete</defName>
+       <label>concrete grid tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>4</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= grid mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSimpleMosaicBase">
+       <defName>KS_StoneSimpleMosaicFTConcrete</defName>
+       <label>concrete grid M tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>4</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= tiny grid mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneTinySimpleMosaicBase">
+       <defName>KS_StoneTinySimpleMosaicFTConcrete</defName>
+       <label>concrete tiny grid M tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>4</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= rough grid tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneGridRoughBase">
+       <defName>KS_StoneGridRoughFTConcrete</defName>
+       <label>concrete grid R tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>2</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchBase">
+       <defName>KS_StoneCrosshatchFTConcrete</defName>
+       <label>concrete crosshatch tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>4</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchMixedBase">
+       <defName>KS_StoneCrosshatchMixedFTConcrete</defName>
+       <label>concrete crosshatch M tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>4</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchRoughBase">
+       <defName>KS_StoneCrosshatchRoughFTConcrete</defName>
+       <label>concrete crosshatch R tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>2</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchRoughMixedBase">
+       <defName>KS_StoneCrosshatchRoughMixedFTConcrete</defName>
+       <label>concrete crosshatch R M tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>2</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= staggered tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredBase">
+       <defName>KS_StoneStaggeredFTConcrete</defName>
+       <label>concrete staggered tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>4</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= staggered mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredMixedBase">
+       <defName>KS_StoneStaggeredMixedFTConcrete</defName>
+       <label>concrete staggered M tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>4</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= staggered rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredRoughBase">
+       <defName>KS_StoneStaggeredRoughFTConcrete</defName>
+       <label>concrete staggered R tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>2</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= staggered rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredRoughMixedBase">
+       <defName>KS_StoneStaggeredRoughMixedFTConcrete</defName>
+       <label>concrete staggered R M tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>2</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= double diamond tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneDoubleDiamondBase">
+       <defName>KS_StoneDoubleDiamondFTConcrete</defName>
+       <label>concrete double diamond tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>20</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= fishscale paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneFishScaleBase">
+       <defName>KS_StoneFishScaleFTConcrete</defName>
+       <label>concrete fishscale paving</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>4</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= circular paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCircularRoughBase">
+       <defName>KS_StoneCircularRoughFTConcrete</defName>
+       <label>concrete circular paving</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>4</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= gravel paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneGravelBase">
+       <defName>KS_StoneGravelFTConcrete</defName>
+       <label>concrete gravel paving</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>2</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= checkered tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneChequeredBase">
+       <defName>KS_StoneChequeredFTConcrete</defName>
+       <label>concrete checkered tile</label>
+       <color>(150,150,150)</color>
+       <uiIconColor>(150,150,150)</uiIconColor>
+       <costList>
+         <FT_BlocksConcrete>20</FT_BlocksConcrete>
+       </costList>
+	    </TerrainDef>
+	  </value>
+	</match>
+	</Operation>
+</Patch>

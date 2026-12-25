@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+	<!-- =========== Checkered pattern ============= -->
+
+	<ThingDef Name="CheqPatternBase" ParentName="BuildingBase" Abstract="True">
+		<description>Checkered pattern for your fancy floors.</description>
+		<thingClass>Building</thingClass>
+		<noRightClickDraftAttack>true</noRightClickDraftAttack>
+		<graphicData>
+			<texPath>Building/ksCheqPattern</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<building>
+			<isEdifice>false</isEdifice>
+			<paintable>true</paintable>
+			<ai_chillDestination>false</ai_chillDestination>
+			<ai_neverTrashThis>true</ai_neverTrashThis>
+			<artificialForMeditationPurposes>false</artificialForMeditationPurposes>
+			<canLandGravshipOn>true</canLandGravshipOn>
+		</building>
+		<costStuffCount>4</costStuffCount>
+		<statBases>
+			<WorkToBuild>500</WorkToBuild>
+			<Flammability>0</Flammability>
+			<Beauty>1</Beauty>
+		</statBases>
+		<stuffCategories>
+			<li>Stony</li>
+		</stuffCategories>
+		<selectable>false</selectable>
+		<rotatable>false</rotatable>
+		<altitudeLayer>TerrainScatter</altitudeLayer>
+		<passability>Standable</passability>
+		<soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
+		<destroyable>true</destroyable>
+		<clearBuildingArea>false</clearBuildingArea>
+		<canOverlapZones>true</canOverlapZones>
+		<tradeability>None</tradeability>
+		<leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+		<resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+		<terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+		<researchPrerequisites>
+			<li>Stonecutting</li>
+		</researchPrerequisites>	
+		<designationCategory>Floors</designationCategory>
+		<constructionSkillPrerequisite>2</constructionSkillPrerequisite>	
+	</ThingDef>
+
+	<ThingDef ParentName="CheqPatternBase">
+		<defName>KS_CheqPattern</defName>
+		<label>checkered pattern</label>
+		<drawStyleCategory>Floors</drawStyleCategory>
+	</ThingDef>
+
+	<!-- =========== Dark border ============= -->
+
+	<ThingDef Name="ksFFBorderBase" ParentName="BuildingBase" Abstract="True">
+		<thingClass>Building</thingClass>
+		<description>A floor border for braided tiles which allows you to make corners and more.</description>
+		<noRightClickDraftAttack>true</noRightClickDraftAttack>
+		<graphicData>
+			<graphicClass>Graphic_Multi</graphicClass>
+		</graphicData>
+		<building>
+			<isEdifice>false</isEdifice>
+			<paintable>true</paintable>
+			<ai_chillDestination>false</ai_chillDestination>
+			<ai_neverTrashThis>true</ai_neverTrashThis>
+			<artificialForMeditationPurposes>false</artificialForMeditationPurposes>
+			<canLandGravshipOn>true</canLandGravshipOn>
+		</building>
+		<costStuffCount>2</costStuffCount>
+		<statBases>
+			<WorkToBuild>50</WorkToBuild>
+			<Beauty>1</Beauty>
+		</statBases>
+		<stuffCategories>
+			<li>Stony</li>
+		</stuffCategories>
+		<researchPrerequisites>
+			<li>Stonecutting</li>
+		</researchPrerequisites>
+		<selectable>true</selectable>
+		<defaultPlacingRot>South</defaultPlacingRot>
+		<drawStyleCategory>Defenses</drawStyleCategory>
+		<rotatable>true</rotatable>
+		<altitudeLayer>Terrain</altitudeLayer>
+		<passability>Standable</passability>
+		<soundImpactDefault>BulletImpact_Ground</soundImpactDefault>
+		<destroyable>true</destroyable>
+		<clearBuildingArea>false</clearBuildingArea>
+		<canOverlapZones>true</canOverlapZones>
+		<tradeability>None</tradeability>
+		<leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+		<resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+		<designationCategory>Floors</designationCategory>
+		<constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+	</ThingDef>
+
+	<ThingDef ParentName="ksFFBorderBase">
+		<defName>KS_StoneBorderDark</defName>
+		<label>dark border</label>
+		<graphicData>
+		<texPath>Building/ksStoneBorderB</texPath>
+		</graphicData>
+	</ThingDef>
+
+</Defs>

@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <!-- ================= Stony ================= -->   
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Gulden Biome (Continued)</li>
+    </mods>
+  <match Class="PatchOperationAdd">
+    <xpath>/Defs</xpath>
+    <value>
+
+  <!-- ================= Stone Slabs ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSlabsBase">
+       <defName>KS_StoneSlabsAurelian</defName>
+       <label>aurelian slab</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>4</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= Rough Slabs ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSlabsRoughBase">
+       <defName>KS_StoneSlabsRoughAurelian</defName>
+       <label>aurelian R slab</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>2</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= textured Slabs ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSlabsTexBase">
+       <defName>KS_StoneSlabsTexAurelian</defName>
+       <label>aurelian T slab</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>20</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomBase">
+       <defName>KS_StoneRandomAurelian</defName>
+       <label>aurelian random tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>4</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomMixedBase">
+       <defName>KS_StoneRandomMixedAurelian</defName>
+       <label>aurelian random M tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>4</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomRoughBase">
+       <defName>KS_StoneRandomRoughAurelian</defName>
+       <label>aurelian random R tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>2</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomRoughMixedBase">
+       <defName>KS_StoneRandomRoughMixedAurelian</defName>
+       <label>aurelian random R M tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>2</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random lengths tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsBase">
+       <defName>KS_StoneRandomLengthsAurelian</defName>
+       <label>aurelian random lengths tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>4</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random lengths mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsMixedBase">
+       <defName>KS_StoneRandomLengthsMixedAurelian</defName>
+       <label>aurelian random lengths M tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>4</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random lengths rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsRoughBase">
+       <defName>KS_StoneRandomLengthsRoughAurelian</defName>
+       <label>aurelian random lengths R tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>2</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random lengths rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsRoughMixedBase">
+       <defName>KS_StoneRandomLengthsRoughMixedAurelian</defName>
+       <label>aurelian random lengths R M tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>2</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= herringbone tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHerringboneBase">
+       <defName>KS_StoneHerringboneAurelian</defName>
+       <label>aurelian herringbone tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>4</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= pinwheel tile ================= -->  
+
+	    <TerrainDef ParentName="ksStonePinwheelBase">
+       <defName>KS_StonePinwheelAurelian</defName>
+       <label>aurelian pinwheel tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>4</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= hexagon tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonBase">
+       <defName>KS_StoneHexagonAurelian</defName>
+       <label>aurelian hexagon tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>4</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= hexagon mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonMixedBase">
+       <defName>KS_StoneHexagonMixedAurelian</defName>
+       <label>aurelian hexagon M tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>4</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= hexagon rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonRoughBase">
+       <defName>KS_StoneHexagonRoughAurelian</defName>
+       <label>aurelian hexagon R tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>2</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= hexagon rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonRoughMixedBase">
+       <defName>KS_StoneHexagonRoughMixedAurelian</defName>
+       <label>aurelian hexagon R M tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>2</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= braided octagon tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneBraidedOctagonBase">
+       <defName>KS_StoneBraidedOctagonAurelian</defName>
+       <label>aurelian braided octagon tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>15</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= braided tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_CStoneBraidedAurelian</defName>
+       <label>aurelian C braided tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>10</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_IStoneBraidedAurelian</defName>
+       <label>aurelian I braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidI</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidI</uiIconPath>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>10</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_HStoneBraidedAurelian</defName>
+       <label>aurelian H braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidH</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidH</uiIconPath>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>10</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_VStoneBraidedAurelian</defName>
+       <label>aurelian V braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidV</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidV</uiIconPath>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>10</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= basket weave tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneBasketWeaveBase">
+       <defName>KS_StoneBasketWeaveAurelian</defName>
+       <label>aurelian basket weave tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>4</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= ribbon paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRibbonBase">
+       <defName>KS_StoneRibbonAurelian</defName>
+       <label>aurelian ribbon paving</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>4</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= octasquare tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneOctasquareBase">
+       <defName>KS_StoneOctasquareAurelian</defName>
+       <label>aurelian octasquare tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>4</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= windowpane tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneWindowpaneBase">
+       <defName>KS_StoneWindowpaneAurelian</defName>
+       <label>aurelian windowpane tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>20</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+  
+  <!-- ================= grid tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneGridSimpleBase">
+       <defName>KS_StoneGridSimpleAurelian</defName>
+       <label>aurelian grid tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>4</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= grid mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSimpleMosaicBase">
+       <defName>KS_StoneSimpleMosaicAurelian</defName>
+       <label>aurelian grid M tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>4</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= tiny grid mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneTinySimpleMosaicBase">
+       <defName>KS_StoneTinySimpleMosaicAurelian</defName>
+       <label>aurelian tiny grid M tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>4</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= rough grid tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneGridRoughBase">
+       <defName>KS_StoneGridRoughAurelian</defName>
+       <label>aurelian grid R tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>2</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+  <!-- ================= crosshatch tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchBase">
+       <defName>KS_StoneCrosshatchAurelian</defName>
+       <label>aurelian crosshatch tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>4</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchMixedBase">
+       <defName>KS_StoneCrosshatchMixedAurelian</defName>
+       <label>aurelian crosshatch M tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>4</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchRoughBase">
+       <defName>KS_StoneCrosshatchRoughAurelian</defName>
+       <label>aurelian crosshatch R tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>2</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchRoughMixedBase">
+       <defName>KS_StoneCrosshatchRoughMixedAurelian</defName>
+       <label>aurelian crosshatch R M tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>2</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= staggered tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredBase">
+       <defName>KS_StoneStaggeredAurelian</defName>
+       <label>aurelian staggered tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>4</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= staggered mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredMixedBase">
+       <defName>KS_StoneStaggeredMixedAurelian</defName>
+       <label>aurelian staggered M tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>4</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= staggered rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredRoughBase">
+       <defName>KS_StoneStaggeredRoughAurelian</defName>
+       <label>aurelian staggered R tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>2</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= staggered rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredRoughMixedBase">
+       <defName>KS_StoneStaggeredRoughMixedAurelian</defName>
+       <label>aurelian staggered R M tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>2</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= double diamond tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneDoubleDiamondBase">
+       <defName>KS_StoneDoubleDiamondAurelian</defName>
+       <label>aurelian double diamond tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>20</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= fishscale paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneFishScaleBase">
+       <defName>KS_StoneFishScaleAurelian</defName>
+       <label>aurelian fishscale paving</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>4</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= circular paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCircularRoughBase">
+       <defName>KS_StoneCircularRoughAurelian</defName>
+       <label>aurelian circular paving</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>4</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= gravel paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneGravelBase">
+       <defName>KS_StoneGravelAurelian</defName>
+       <label>aurelian gravel paving</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>2</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= checkered tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneChequeredBase">
+       <defName>KS_StoneChequeredAurelian</defName>
+       <label>aurelian checkered tile</label>
+       <color>(174,154,118)</color>
+       <uiIconColor>(174,154,118)</uiIconColor>
+       <statBases>
+         <Beauty>4</Beauty>
+       </statBases>
+       <costList>
+         <BlocksAurelianStone>20</BlocksAurelianStone>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= Precious ================= -->
+
+  <TerrainDef Name="ksPrecAurelianBase" ParentName="ksPrecBase" Abstract="True" >
+    <color>(174,154,118)</color>
+    <uiIconColor>(174,154,118)</uiIconColor>
+    <costList>
+      <BlocksAurelianStone>100</BlocksAurelianStone>
+    </costList>
+    <researchPrerequisites>
+      <li>Stonecutting</li>
+    </researchPrerequisites>
+  </TerrainDef>
+
+  <!-- ================= Akri ================= -->      
+
+  <TerrainDef ParentName="ksPrecAurelianBase">
+    <defName>KS_PreciousAkriAurelian</defName>
+    <label>aurelian akri tile</label>
+    <texturePath>Terrain/Surfaces/Precious/ksPrecAkri</texturePath>
+    <uiIconPath>Icons/Precious/ksPrecAkri</uiIconPath>
+  </TerrainDef>
+
+    </value>
+  </match>
+  </Operation>
+
+</Patch>

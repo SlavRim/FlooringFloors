@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+	Copied to LocalPaths.props (git-ignored) by rim-mod-tool setup, or edit by hand.
+
+	Set one GameDir per game version you keep installed. GameDir is the install builds
+	deploy to and, when versions.json allows it, compile against. The condition picks the
+	install for the version being built.
+
+	Building always works without this file: references then come from NuGet, and the
+	SDK deploys only to a Steam install it detects with the matching Version.txt.
+-->
+
+<Project>
+
+	<PropertyGroup>
+		<GameDir Condition="'$(GameVersion)' == '1.7'">C:\Program Files (x86)\Steam\steamapps\common\RimWorld\</GameDir>
+
+		<!-- Add more installs as needed:
+		<GameDir Condition="'$(GameVersion)' == '1.6'">C:\Games\RimWorld 1.6\</GameDir>
+		<GameDir Condition="'$(GameVersion)' == '1.5'">C:\Games\RimWorld 1.5\</GameDir>
+		-->
+	</PropertyGroup>
+
+	<!-- Optional overrides:
+	<PropertyGroup>
+		<Deploy>false</Deploy>                                  never copy builds into the game
+		<UseLocalGameAssemblies>false</UseLocalGameAssemblies>  always compile against NuGet references
+	</PropertyGroup>
+	-->
+
+</Project>

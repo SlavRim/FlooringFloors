@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+ <!-- ============================ Carpet =========================== -->
+ <Operation Class="XmlExtensions.OptionalPatch">
+    <modId>ks.flooringfloors</modId>
+    <key>GroupCarpet</key>
+    <defaultValue>false</defaultValue>
+	<caseTrue>
+		<Operation Class="PatchOperationSequence">
+            <operations>
+                <li Class="PatchOperationAttributeAdd">
+					<xpath>Defs/TerrainTemplateDef[defName="KS_CarpetAlea" or
+						defName="KS_CarpetAlmos" or
+						defName="KS_CarpetAngyle" or
+						defName="KS_CarpetAsper" or
+						defName="KS_CarpetCheqDiamond" or
+						defName="KS_CarpetChevron" or
+						defName="KS_CarpetDiagonal" or
+						defName="KS_CarpetDignitas" or
+						defName="KS_CarpetFlora" or
+						defName="KS_CarpetFoli" or
+						defName="KS_CarpetFragmented" or
+						defName="KS_CarpetHarmony" or
+						defName="KS_CarpetHexaweave" or
+						defName="KS_CarpetHishi" or
+						defName="KS_CarpetHoneycomb" or
+						defName="KS_CarpetPure" or
+						defName="KS_CarpetSeigaiha" or
+						defName="KS_CarpetStarry" or
+						defName="KS_CarpetSunstar" or
+						defName="KS_CarpetWavery"]</xpath>
+					<attribute>Abstract</attribute>
+					<value>True</value>
+                </li>
+				<li Class="PatchOperationAdd">
+            		<xpath>/Defs</xpath>
+            		<value>
+	<!-- ==================== Carpet bases ==================== -->
+                  <TerrainDef Name="ksCarpetBase" ParentName="FloorBase" Abstract="True" >
+                    <renderPrecedence>200</renderPrecedence>
+                    <description>Soft carpet made from fibers dyed a single color. It's welcoming, cozy, and boosts the beauty of the room it's in. It's also quite flammable, and cleaning it is a laborious process.</description>
+                    <color>(118, 49, 57)</color>
+                    <uiIconColor>(118, 49, 57)</uiIconColor>
+                    <isPaintable>true</isPaintable>
+                    <statBases>
+                      <Beauty>3</Beauty>
+                      <Flammability>0.32</Flammability>
+                      <WorkToBuild>800</WorkToBuild>
+                      <CleaningTimeFactor>2</CleaningTimeFactor>
+                      </statBases>
+                    <costList>
+                      <Cloth>10</Cloth>
+                    </costList>
+                    <tags>
+                      <li>Floor</li>
+                    </tags>
+                    <burnedDef>BurnedCarpet</burnedDef>
+                    <researchPrerequisites>
+                      <li>CarpetMaking</li>
+                    </researchPrerequisites>
+                  </TerrainDef>   
+                  <TerrainDef Name="ksCarpetFineBase" ParentName="ksCarpetBase" Abstract="True" >
+                    <description>Luxurious, ornately-patterned carpet made from fibers dyed a single color. Beautiful to look at, but cleaning it is a labor-intensive process.</description>
+                    <statBases>
+                      <Beauty>4</Beauty>
+                      <WorkToBuild>4000</WorkToBuild>
+                    </statBases>
+                    <costList>
+                      <Cloth>20</Cloth>
+                    </costList>
+                    <tags>
+                      <li>FineFloor</li>
+                    </tags>
+                    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>	
+                    <designatorDropdown>ksFloor_Carpet</designatorDropdown>
+                  </TerrainDef>
+
+  <!-- ==================== Carpet ==================== -->
+  <!-- ===================== Fine ===================== -->
+
+                  <TerrainDef ParentName="ksCarpetFineBase">
+                    <defName>KS_CarpetAlea</defName>
+                    <label>alea carpet </label>
+                    <texturePath>Terrain/Surfaces/Carpet/ksCarpetAlea</texturePath>
+                    <uiIconPath>Icons/Carpet/ksCarpetAlea</uiIconPath>
+                  </TerrainDef>
+
+                  <TerrainDef ParentName="ksCarpetFineBase">
+                    <defName>KS_CarpetAlmos</defName>
+                    <label>almos carpet </label>
+                    <texturePath>Terrain/Surfaces/Carpet/ksCarpetAlmos</texturePath>
+                    <uiIconPath>Icons/Carpet/ksCarpetAlmos</uiIconPath>
+                  </TerrainDef>
+
+                  <TerrainDef ParentName="ksCarpetFineBase">
+                    <defName>KS_CarpetAngyle</defName>
+                    <label>angyle carpet </label>
+                    <texturePath>Terrain/Surfaces/Carpet/ksCarpetAngyle</texturePath>
+                    <uiIconPath>Icons/Carpet/ksCarpetAngyle</uiIconPath>
+                  </TerrainDef>
+
+                  <TerrainDef ParentName="ksCarpetFineBase">
+                    <defName>KS_CarpetAsper</defName>
+                    <label>asper carpet </label>
+                    <texturePath>Terrain/Surfaces/Carpet/ksCarpetAsper</texturePath>
+                    <uiIconPath>Icons/Carpet/ksCarpetAsper</uiIconPath>
+                  </TerrainDef>
+
+                  <TerrainDef ParentName="ksCarpetFineBase">
+                    <defName>KS_CarpetCheqDiamond</defName>
+                    <label>check diamond carpet </label>
+                    <texturePath>Terrain/Surfaces/Carpet/ksCarpetCheqDiamond</texturePath>
+                    <uiIconPath>Icons/Carpet/ksCarpetCheqDiamond</uiIconPath>
+                  </TerrainDef>
+
+                  <TerrainDef ParentName="ksCarpetFineBase">
+                    <defName>KS_CarpetChevron</defName>
+                    <label>chevron carpet </label>
+                    <texturePath>Terrain/Surfaces/Carpet/ksCarpetChevron</texturePath>
+                    <uiIconPath>Icons/Carpet/ksCarpetChevron</uiIconPath>
+                  </TerrainDef>
+
+                  <TerrainDef ParentName="ksCarpetFineBase">
+                    <defName>KS_CarpetDiagonal</defName>
+                    <label>diagonal carpet </label>
+                    <texturePath>Terrain/Surfaces/Carpet/ksCarpetDiagonal</texturePath>
+                    <uiIconPath>Icons/Carpet/ksCarpetDiagonal</uiIconPath>
+                  </TerrainDef>
+
+                  <TerrainDef ParentName="ksCarpetFineBase">
+                    <defName>KS_CarpetDignitas</defName>
+                    <label>dignity carpet </label>
+                    <texturePath>Terrain/Surfaces/Carpet/ksCarpetDignity</texturePath>
+                    <uiIconPath>Icons/Carpet/ksCarpetDignity</uiIconPath>
+                  </TerrainDef>
+
+                  <TerrainDef ParentName="ksCarpetFineBase">
+                    <defName>KS_CarpetFlora</defName>
+                    <label>flora carpet </label>
+                    <texturePath>Terrain/Surfaces/Carpet/ksCarpetFlora</texturePath>
+                    <uiIconPath>Icons/Carpet/ksCarpetFlora</uiIconPath>
+                  </TerrainDef>
+
+                  <TerrainDef ParentName="ksCarpetFineBase">
+                    <defName>KS_CarpetFoli</defName>
+                    <label>folius carpet </label>
+                    <texturePath>Terrain/Surfaces/Carpet/ksCarpetLeafy</texturePath>
+                    <uiIconPath>Icons/Carpet/ksCarpetLeafy</uiIconPath>
+                  </TerrainDef>
+
+                  <TerrainDef ParentName="ksCarpetFineBase">
+                    <defName>KS_CarpetFragmented</defName>
+                    <label>fragmented carpet </label>
+                    <texturePath>Terrain/Surfaces/Carpet/ksCarpetFragmented</texturePath>
+                    <uiIconPath>Icons/Carpet/ksCarpetFragmented</uiIconPath>
+                  </TerrainDef>
+
+                  <TerrainDef ParentName="ksCarpetFineBase">
+                    <defName>KS_CarpetHarmony</defName>
+                    <label>harmony carpet </label>
+                    <texturePath>Terrain/Surfaces/Carpet/ksCarpetHarmony</texturePath>
+                    <uiIconPath>Icons/Carpet/ksCarpetHarmony</uiIconPath>
+                  </TerrainDef>
+
+                  <TerrainDef ParentName="ksCarpetFineBase">
+                    <defName>KS_CarpetHexaweave</defName>
+                    <label>hexaweave carpet </label>
+                    <texturePath>Terrain/Surfaces/Carpet/ksCarpetHexaweave</texturePath>
+                    <uiIconPath>Icons/Carpet/ksCarpetHexaweave</uiIconPath>
+                  </TerrainDef>
+
+                  <TerrainDef ParentName="ksCarpetFineBase">
+                    <defName>KS_CarpetHishi</defName>
+                    <label>hishi carpet </label>
+                    <texturePath>Terrain/Surfaces/Carpet/ksCarpetHishi</texturePath>
+                    <uiIconPath>Icons/Carpet/ksCarpetHishi</uiIconPath>
+                  </TerrainDef>
+
+                  <TerrainDef ParentName="ksCarpetFineBase">
+                    <defName>KS_CarpetHoneycomb</defName>
+                    <label>honeycomb carpet </label>
+                    <texturePath>Terrain/Surfaces/Carpet/ksCarpetHoneycomb</texturePath>
+                    <uiIconPath>Icons/Carpet/ksCarpetHoneycomb</uiIconPath>
+                  </TerrainDef>
+
+                  <TerrainDef ParentName="ksCarpetFineBase">
+                    <defName>KS_CarpetPure</defName>
+                    <label>pure carpet </label>
+                    <texturePath>Terrain/Surfaces/Carpet/ksCarpetPure</texturePath>
+                    <uiIconPath>Icons/Carpet/ksCarpetPure</uiIconPath>
+                  </TerrainDef>
+
+                  <TerrainDef ParentName="ksCarpetFineBase">
+                    <defName>KS_CarpetSeigaiha</defName>
+                    <label>seigaiha carpet </label>
+                    <texturePath>Terrain/Surfaces/Carpet/ksCarpetSeigaiha</texturePath>
+                    <uiIconPath>Icons/Carpet/ksCarpetSeigaiha</uiIconPath>
+                  </TerrainDef>
+
+                  <TerrainDef ParentName="ksCarpetFineBase">
+                    <defName>KS_CarpetStarry</defName>
+                    <label>starry carpet </label>
+                    <texturePath>Terrain/Surfaces/Carpet/ksCarpetStarry</texturePath>
+                    <uiIconPath>Icons/Carpet/ksCarpetStarry</uiIconPath>
+                  </TerrainDef>
+
+                  <TerrainDef ParentName="ksCarpetFineBase">
+                    <defName>KS_CarpetSunstar</defName>
+                    <label>sunstar carpet </label>
+                    <texturePath>Terrain/Surfaces/Carpet/ksCarpetSunstar</texturePath>
+                    <uiIconPath>Icons/Carpet/ksCarpetSunstar</uiIconPath>
+                  </TerrainDef>
+
+                  <TerrainDef ParentName="ksCarpetFineBase">
+                    <defName>KS_CarpetWavery</defName>
+                    <label>wavery carpet </label>
+                    <texturePath>Terrain/Surfaces/Carpet/ksCarpetWavery</texturePath>
+                    <uiIconPath>Icons/Carpet/ksCarpetWavery</uiIconPath>
+                  </TerrainDef>
+            		</value>
+                </li>
+        	</operations>
+		</Operation>
+    </caseTrue>
+ </Operation>
+
+ <!-- ============================ Stone =========================== -->
+ <Operation Class="XmlExtensions.OptionalPatch">
+    <modId>ks.flooringfloors</modId>
+    <key>GroupStoneSlabs</key>
+    <defaultValue>true</defaultValue>
+	<caseTrue>
+		<Operation Class="PatchOperationSequence">
+            <operations>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneSlabsRoughBase" or
+						@Name="ksStoneSlabsTexBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneSlabs</designatorDropdown>
+					</value>
+                </li>
+            </operations>
+		</Operation>
+    </caseTrue>
+	<caseFalse>
+		<Operation Class="PatchOperationSequence">
+            <operations>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneSlabsRoughBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneSlabsRough</designatorDropdown>
+					</value>
+                </li>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneSlabsTexBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneSlabsTex</designatorDropdown>
+					</value>
+                </li>
+            </operations>
+		</Operation>
+    </caseFalse>
+ </Operation>
+
+ <Operation Class="XmlExtensions.OptionalPatch">
+    <modId>ks.flooringfloors</modId>
+    <key>GroupStoneRandom</key>
+    <defaultValue>true</defaultValue>
+	<caseTrue>
+		<Operation Class="PatchOperationSequence">
+            <operations>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneRandomMixedBase" or
+						@Name="ksStoneRandomRoughBase" or
+						@Name="ksStoneRandomRoughMixedBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneRandom</designatorDropdown>
+					</value>
+                </li>
+            </operations>
+		</Operation>
+    </caseTrue>
+	<caseFalse>
+		<Operation Class="PatchOperationSequence">
+            <operations>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneRandomMixedBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneRandomMixed</designatorDropdown>
+					</value>
+                </li>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneRandomRoughBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneRandomRough</designatorDropdown>
+					</value>
+                </li>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneRandomRoughMixedBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneRandomRoughMixed</designatorDropdown>
+					</value>
+                </li>
+            </operations>
+		</Operation>
+    </caseFalse>
+ </Operation>
+
+ <Operation Class="XmlExtensions.OptionalPatch">
+    <modId>ks.flooringfloors</modId>
+    <key>GroupStoneRandomLengths</key>
+    <defaultValue>true</defaultValue>
+	<caseTrue>
+		<Operation Class="PatchOperationSequence">
+            <operations>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneRandomLengthsMixedBase" or
+						@Name="ksStoneRandomLengthsRoughBase" or
+						@Name="ksStoneRandomLengthsRoughMixedBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneRandomLengths</designatorDropdown>
+					</value>
+                </li>
+            </operations>
+		</Operation>
+    </caseTrue>
+	<caseFalse>
+		<Operation Class="PatchOperationSequence">
+            <operations>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneRandomLengthsMixedBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneRandomLengthsMixed</designatorDropdown>
+					</value>
+                </li>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneRandomLengthsRoughBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneRandomLengthsRough</designatorDropdown>
+					</value>
+                </li>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneRandomLengthsRoughMixedBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneRandomLengthsRoughMixed</designatorDropdown>
+					</value>
+                </li>
+            </operations>
+		</Operation>
+    </caseFalse>
+ </Operation>
+
+ <Operation Class="XmlExtensions.OptionalPatch">
+    <modId>ks.flooringfloors</modId>
+    <key>GroupStoneHexagon</key>
+    <defaultValue>true</defaultValue>
+	<caseTrue>
+		<Operation Class="PatchOperationSequence">
+            <operations>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneHexagonMixedBase" or
+						@Name="ksStoneHexagonRoughBase" or
+						@Name="ksStoneHexagonRoughMixedBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneHexagon</designatorDropdown>
+					</value>
+                </li>
+            </operations>
+		</Operation>
+    </caseTrue>
+	<caseFalse>
+		<Operation Class="PatchOperationSequence">
+            <operations>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneHexagonMixedBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneHexagonMixed</designatorDropdown>
+					</value>
+                </li>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneHexagonRoughBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneHexagonRough</designatorDropdown>
+					</value>
+                </li>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneHexagonRoughMixedBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneHexagonRoughMixed</designatorDropdown>
+					</value>
+                </li>
+            </operations>
+		</Operation>
+    </caseFalse>
+ </Operation>
+
+  <Operation Class="XmlExtensions.OptionalPatch">
+    <modId>ks.flooringfloors</modId>
+    <key>GroupStoneGrid</key>
+    <defaultValue>true</defaultValue>
+	<caseTrue>
+		<Operation Class="PatchOperationSequence">
+            <operations>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneGridRoughBase" or
+						@Name="ksStoneSimpleMosaicBase" or
+						@Name="ksStoneTinySimpleMosaicBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneGridSimple</designatorDropdown>
+					</value>
+                </li>
+            </operations>
+		</Operation>
+    </caseTrue>
+	<caseFalse>
+		<Operation Class="PatchOperationSequence">
+            <operations>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneGridRoughBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneGridRough</designatorDropdown>
+					</value>
+                </li>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneSimpleMosaicBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneSimpleMosaic</designatorDropdown>
+					</value>
+                </li>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneTinySimpleMosaicBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneTinySimpleMosaic</designatorDropdown>
+					</value>
+                </li>
+            </operations>
+		</Operation>
+    </caseFalse>
+ </Operation>
+
+ <Operation Class="XmlExtensions.OptionalPatch">
+    <modId>ks.flooringfloors</modId>
+    <key>GroupStoneCrosshatch</key>
+    <defaultValue>true</defaultValue>
+	<caseTrue>
+		<Operation Class="PatchOperationSequence">
+            <operations>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneCrosshatchMixedBase" or
+						@Name="ksStoneCrosshatchRoughBase" or
+						@Name="ksStoneCrosshatchRoughMixedBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneCrosshatch</designatorDropdown>
+					</value>
+                </li>
+            </operations>
+		</Operation>
+    </caseTrue>
+	<caseFalse>
+		<Operation Class="PatchOperationSequence">
+            <operations>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneCrosshatchMixedBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneCrosshatchMixed</designatorDropdown>
+					</value>
+                </li>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneCrosshatchRoughBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneCrosshatchRough</designatorDropdown>
+					</value>
+                </li>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneCrosshatchRoughMixedBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneCrosshatchRoughMixed</designatorDropdown>
+					</value>
+                </li>
+            </operations>
+		</Operation>
+    </caseFalse>
+ </Operation>
+
+ <Operation Class="XmlExtensions.OptionalPatch">
+    <modId>ks.flooringfloors</modId>
+    <key>GroupStoneStaggered</key>
+    <defaultValue>true</defaultValue>
+	<caseTrue>
+		<Operation Class="PatchOperationSequence">
+            <operations>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneStaggeredMixedBase" or
+						@Name="ksStoneStaggeredRoughBase" or
+						@Name="ksStoneStaggeredRoughMixedBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneStaggered</designatorDropdown>
+					</value>
+                </li>
+            </operations>
+		</Operation>
+    </caseTrue>
+	<caseFalse>
+		<Operation Class="PatchOperationSequence">
+            <operations>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneStaggeredMixedBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneStaggeredMixed</designatorDropdown>
+					</value>
+                </li>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneStaggeredRoughBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneStaggeredRough</designatorDropdown>
+					</value>
+                </li>
+                <li Class="PatchOperationReplace">
+					<xpath>Defs/TerrainDef[@Name="ksStoneStaggeredRoughMixedBase"]/designatorDropdown</xpath>
+					<value>
+						<designatorDropdown>ksFloor_StoneStaggeredRoughMixed</designatorDropdown>
+					</value>
+                </li>
+            </operations>
+		</Operation>
+    </caseFalse>
+ </Operation>
+
+</Patch>

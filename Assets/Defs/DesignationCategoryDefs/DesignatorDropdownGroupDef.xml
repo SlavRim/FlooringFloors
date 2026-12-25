@@ -1,0 +1,621 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- ======= Stone ======= -->   
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneSlabs</defName>
+    <label>Stone slabs</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneSlabsRough</defName>
+    <label>Rough slabs</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneSlabsTex</defName>
+    <label>Textured slabs</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneRandom</defName>
+    <label>Random tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneRandomMixed</defName>
+    <label>Random mixed tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneRandomRough</defName>
+    <label>Random rough tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneRandomRoughMixed</defName>
+    <label>Random rough mixed tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneRandomLengths</defName>
+    <label>Random lengths tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneRandomLengthsMixed</defName>
+    <label>Random lengths mixed tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneRandomLengthsRough</defName>
+    <label>Random lengths rough tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneRandomLengthsRoughMixed</defName>
+    <label>Random lengths rough mixed tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneHerringbone</defName>
+    <label>Herringbone tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StonePinwheel</defName>
+    <label>Pinwheel tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneHexagon</defName>
+    <label>Hexagon sile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneHexagonMixed</defName>
+    <label>Hexagon mixed sile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneHexagonRough</defName>
+    <label>Hexagon rough sile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneHexagonRoughMixed</defName>
+    <label>Hexagon rough mixed sile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneBraidedOctagon</defName>
+    <label>Braided octagon tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneBraided</defName>
+    <label>Braided tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneBasketWeave</defName>
+    <label>Basket weave tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneRibbon</defName>
+    <label>Ribbon tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneOctasquare</defName>
+    <label>Octasquare tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneWindowpane</defName>
+    <label>Windowpane tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneGridSimple</defName>
+    <label>Simple grid tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneGridRough</defName>
+    <label>Rough grid tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneSimpleMosaic</defName>
+    <label>Simple mixed tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneTinySimpleMosaic</defName>
+    <label>Tiny simple mixed tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneCrosshatch</defName>
+    <label>Crosshatch tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneCrosshatchMixed</defName>
+    <label>Crosshatch mixed tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneCrosshatchRough</defName>
+    <label>Crosshatch rough tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneCrosshatchRoughMixed</defName>
+    <label>Crosshatch rough mixed tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneStaggered</defName>
+    <label>Staggered tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneStaggeredMixed</defName>
+    <label>Staggered mixed tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneStaggeredRough</defName>
+    <label>Staggered rough tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneStaggeredRoughMixed</defName>
+    <label>Staggered rough mixed tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneDoubleDiamond</defName>
+    <label>Double diamond tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneFishScale</defName>
+    <label>Fishscale tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneCircularRough</defName>
+    <label>Rough circular tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneGravel</defName>
+    <label>Gravel paving</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_StoneChequered</defName>
+    <label>Checkered tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <!-- ======= Wood ======= -->
+  <!-- ====== Grouped ===== -->
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodPlank</defName>
+    <label>Wood plank floor</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodParquet</defName>
+    <label>Wood parquet</label>
+  </DesignatorDropdownGroupDef>
+
+  <!-- ====== Ungrouped ==== -->
+  <!-- ======= Plank ======= -->
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodPlankH</defName>
+    <label>H plank floor</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodThinPlankH</defName>
+    <label>H plank floor thin</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodPlankMixedH</defName>
+    <label>H plank floor M</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodThinPlankMixedH</defName>
+    <label>H plank floor M thin</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodStripH</defName>
+    <label>H strip floor</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodThinStripH</defName>
+    <label>H strip floor thin</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodThinplankRoughH</defName>
+    <label>H strip floor thin ruined</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodStripMixedH</defName>
+    <label>H strip floor M</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodThinStripMixedH</defName>
+    <label>H strip floor M thin</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodBrickBondH</defName>
+    <label>H brick bond floor</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodThinBrickBondH</defName>
+    <label>H brick bond floor thin</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodBrickBondMixedH</defName>
+    <label>H brick bond floor M</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodThinBrickBondMixedH</defName>
+    <label>H brick bond floor M thin</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodPlankV</defName>
+    <label>V plank floor</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodThinPlankV</defName>
+    <label>V plank floor thin</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodPlankMixedV</defName>
+    <label>V plank floor M thin</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodStripV</defName>
+    <label>V strip floor</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodThinStripV</defName>
+    <label>V strip floor thin</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodStripMixedV</defName>
+    <label>V strip floor M</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodThinStripMixedV</defName>
+    <label>V strip floor M thin</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodBrickBondV</defName>
+    <label>V brick bond floor</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodThinBrickBondV</defName>
+    <label>V brick bond floor thin</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodBrickBondMixedV</defName>
+    <label>V brick bond floor mixed</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodThinBrickBondMixedV</defName>
+    <label>V brick bond floor M thin</label>
+  </DesignatorDropdownGroupDef>
+
+  <!-- ====== Parquet ====== -->
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodChevron</defName>
+    <label>chevron parquet</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodChevronMixed</defName>
+    <label>chevron parquet M</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodHerringbone</defName>
+    <label>herringbone parquet</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodHerringboneMixed</defName>
+    <label>herringbone parquet M</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodHerringboneDouble</defName>
+    <label>double herringbone parquet</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodHerringboneDoubleMixed</defName>
+    <label>double herringbone parquet M</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodBasketWeave</defName>
+    <label>basket weave parquet</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodBasketWeaveDouble</defName>
+    <label>double basket weave parquet</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodChateau</defName>
+    <label>chateau parquet</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodChocolateBar</defName>
+    <label>chocolate bar parquet</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodCrosshatch</defName>
+    <label>crosshatch parquet</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodDiamond</defName>
+    <label>diamond parquet</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodInterlockedDiamond</defName>
+    <label>interlocked diamond parquet</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodEvora</defName>
+    <label>evora parquet</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodNAME</defName>
+    <label>monticello parquet</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_WoodVersailles</defName>
+    <label>versailles parquet</label>
+  </DesignatorDropdownGroupDef>
+  
+  <!-- ======= Metal ======= -->
+   <!-- ====== Grouped ===== -->
+  
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_MetalSpacer</defName>
+    <label>Metal spacer tile</label>
+  </DesignatorDropdownGroupDef>
+  
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_MetalInd</defName>
+    <label>Metal tile</label>
+  </DesignatorDropdownGroupDef>
+
+  <!-- ====== Ungrouped ==== -->
+  
+  <!-- ======= Carpet ======= -->
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_Carpet</defName>
+    <label>Carpets</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_CarpetAlea</defName>
+    <label>Alea carpet</label>
+    <iconSource>Placed</iconSource>
+    <useGridMenu>true</useGridMenu>
+    <includeEyeDropperTool>true</includeEyeDropperTool>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_CarpetAlmos</defName>
+    <label>Almos carpet</label>
+    <iconSource>Placed</iconSource>
+    <useGridMenu>true</useGridMenu>
+    <includeEyeDropperTool>true</includeEyeDropperTool>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_CarpetAngyle</defName>
+    <label>Angyle carpet</label>
+    <iconSource>Placed</iconSource>
+    <useGridMenu>true</useGridMenu>
+    <includeEyeDropperTool>true</includeEyeDropperTool>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_CarpetAsper</defName>
+    <label>Asper carpet</label>
+    <iconSource>Placed</iconSource>
+    <useGridMenu>true</useGridMenu>
+    <includeEyeDropperTool>true</includeEyeDropperTool>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_CarpetChaos</defName>
+    <label>Chaos carpet</label>
+    <iconSource>Placed</iconSource>
+    <useGridMenu>true</useGridMenu>
+    <includeEyeDropperTool>true</includeEyeDropperTool>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_CarpetCheqDiamond</defName>
+    <label>Checkered diamond carpet</label>
+    <iconSource>Placed</iconSource>
+    <useGridMenu>true</useGridMenu>
+    <includeEyeDropperTool>true</includeEyeDropperTool>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_CarpetChevron</defName>
+    <label>Chevron carpet</label>
+    <iconSource>Placed</iconSource>
+    <useGridMenu>true</useGridMenu>
+    <includeEyeDropperTool>true</includeEyeDropperTool>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_CarpetDiagonal</defName>
+    <label>Diagonal carpet</label>
+    <iconSource>Placed</iconSource>
+    <useGridMenu>true</useGridMenu>
+    <includeEyeDropperTool>true</includeEyeDropperTool>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_CarpetDignity</defName>
+    <label>Dignity carpet</label>
+    <iconSource>Placed</iconSource>
+    <useGridMenu>true</useGridMenu>
+    <includeEyeDropperTool>true</includeEyeDropperTool>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_CarpetHarmony</defName>
+    <label>Harmony carpet</label>
+    <iconSource>Placed</iconSource>
+    <useGridMenu>true</useGridMenu>
+    <includeEyeDropperTool>true</includeEyeDropperTool>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_CarpetHexaweave</defName>
+    <label>Hexaweave carpet</label>
+    <iconSource>Placed</iconSource>
+    <useGridMenu>true</useGridMenu>
+    <includeEyeDropperTool>true</includeEyeDropperTool>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_CarpetHishi</defName>
+    <label>Hishi carpet</label>
+    <iconSource>Placed</iconSource>
+    <useGridMenu>true</useGridMenu>
+    <includeEyeDropperTool>true</includeEyeDropperTool>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_CarpetHoneycomb</defName>
+    <label>Honeycomb carpet</label>
+    <iconSource>Placed</iconSource>
+    <useGridMenu>true</useGridMenu>
+    <includeEyeDropperTool>true</includeEyeDropperTool>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_CarpetFolius</defName>
+    <label>Folius carpet</label>
+    <iconSource>Placed</iconSource>
+    <useGridMenu>true</useGridMenu>
+    <includeEyeDropperTool>true</includeEyeDropperTool>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_CarpetFlora</defName>
+    <label>Flora carpet</label>
+    <iconSource>Placed</iconSource>
+    <useGridMenu>true</useGridMenu>
+    <includeEyeDropperTool>true</includeEyeDropperTool>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_CarpetFragmented</defName>
+    <label>Fragmented carpet</label>
+    <iconSource>Placed</iconSource>
+    <useGridMenu>true</useGridMenu>
+    <includeEyeDropperTool>true</includeEyeDropperTool>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_CarpetPure</defName>
+    <label>Pure carpet</label>
+    <iconSource>Placed</iconSource>
+    <useGridMenu>true</useGridMenu>
+    <includeEyeDropperTool>true</includeEyeDropperTool>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_CarpetSeigaiha</defName>
+    <label>Seigaiha carpet</label>
+    <iconSource>Placed</iconSource>
+    <useGridMenu>true</useGridMenu>
+    <includeEyeDropperTool>true</includeEyeDropperTool>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_CarpetStarry</defName>
+    <label>Starry carpet</label>
+    <iconSource>Placed</iconSource>
+    <useGridMenu>true</useGridMenu>
+    <includeEyeDropperTool>true</includeEyeDropperTool>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_CarpetSunstar</defName>
+    <label>Sunstar carpet</label>
+    <iconSource>Placed</iconSource>
+    <useGridMenu>true</useGridMenu>
+    <includeEyeDropperTool>true</includeEyeDropperTool>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_CarpetWavery</defName>
+    <label>Wavery carpet</label>
+    <iconSource>Placed</iconSource>
+    <useGridMenu>true</useGridMenu>
+    <includeEyeDropperTool>true</includeEyeDropperTool>
+  </DesignatorDropdownGroupDef>
+
+  <!-- ======= Precious ======= --> 
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_Precious</defName>
+    <label>Precious tiles</label>
+  </DesignatorDropdownGroupDef>
+
+</Defs>

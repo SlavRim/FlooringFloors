@@ -1,0 +1,3637 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <!-- ============= Extended Woodworking wood floors ============= -->   
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Extended Woodworking</li>
+    </mods>
+  <match Class="PatchOperationAdd">
+    <xpath>/Defs</xpath>
+    <value>
+
+  <!-- ================= Birch plank floor ================= -->     
+
+  <TerrainDef Name="ksWoodEWBirchPlankBase" ParentName="ksWoodBase" Abstract="True" >
+    <description>Birch plank flooring. A bit slower to lay than a regular wooden floor but is also prettier.</description>
+    <color>(235,228,216)</color>
+    <uiIconColor>(235,228,216)</uiIconColor>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+      <Flammability>0.22</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <designatorDropdown>ksFloor_WoodPlank</designatorDropdown>
+    <costList>
+      <WoodLog_Birch>6</WoodLog_Birch>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchPlankH</defName>
+    <label>H birch plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchThinPlankH</defName>
+    <label>H birch plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchPlankMixedH</defName>
+    <label>H birch plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchThinPlankMixedH</defName>
+    <label>H birch plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchStripH</defName>
+    <label>H birch strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchThinStripH</defName>
+    <label>H birch strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchThinplankRoughH</defName>
+    <label>H birch strip floor thin rough</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankRough</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankRough</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchStripMixedH</defName>
+    <label>H birch strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchThinStripMixedH</defName>
+    <label>H birch strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchBrickBondH</defName>
+    <label>H birch brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchThinBrickBondH</defName>
+    <label>H birch brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchBrickBondMixedH</defName>
+    <label>H birch brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchThinBrickBondMixedH</defName>
+    <label>H birch brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchPlankV</defName>
+    <label>V birch plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchThinPlankV</defName>
+    <label>V birch plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchPlankMixedV</defName>
+    <label>V birch plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchThinPlankMixedV</defName>
+    <label>V birch plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchStripV</defName>
+    <label>V birch strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchThinStripV</defName>
+    <label>V birch strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchStripMixedV</defName>
+    <label>V birch strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchThinStripMixedV</defName>
+    <label>V birch strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchBrickBondV</defName>
+    <label>V birch brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchThinBrickBondV</defName>
+    <label>V birch brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchBrickBondMixedV</defName>
+    <label>V birch brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchPlankBase">
+    <defName>KS_WoodEWBirchThinBrickBondMixedV</defName>
+    <label>V birch brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= Birch Parquet Floor ================= -->      
+
+  <TerrainDef Name="ksWoodEWBirchParquetBase" ParentName="ksWoodEWBirchPlankBase" Abstract="True" >
+    <description>Birch parquet floor laid in a stylish pattern, for expressing economic status.</description>
+    <designatorDropdown>ksFloor_WoodParquet</designatorDropdown>
+    <statBases>
+        <WorkToBuild>1100</WorkToBuild>
+        <Beauty>2</Beauty>
+    </statBases>
+    <costList>
+        <WoodLog_Birch>12</WoodLog_Birch>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>	
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchParquetBase">
+    <defName>KS_WoodEWBirchChevron</defName>
+    <label>birch chevron parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevron</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevron</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchParquetBase">
+    <defName>KS_WoodEWBirchChevronMixed</defName>
+    <label>birch chevron parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevronMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevronMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchParquetBase">
+    <defName>KS_WoodEWBirchHerringbone</defName>
+    <label>birch herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringbone</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringbone</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchParquetBase">
+    <defName>KS_WoodEWBirchHerringboneMixed</defName>
+    <label>birch herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchParquetBase">
+    <defName>KS_WoodEWBirchHerringboneDouble</defName>
+    <label>birch double herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchParquetBase">
+    <defName>KS_WoodEWBirchHerringboneDoubleMixed</defName>
+    <label>birch double herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDoubleMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDoubleMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchParquetBase">
+    <defName>KS_WoodEWBirchBasketWeave</defName>
+    <label>birch basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeave</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeave</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchParquetBase">
+    <defName>KS_WoodEWBirchBasketWeaveDouble</defName>
+    <label>birch double basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeaveDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeaveDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchParquetBase">
+    <defName>KS_WoodEWBirchChateau</defName>
+    <label>birch chateau parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChateau</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChateau</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchParquetBase">
+    <defName>KS_WoodEWBirchChocolateBar</defName>
+    <label>birch chocolat parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChocolate</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChocolate</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchParquetBase">
+    <defName>KS_WoodEWBirchCrosshatch</defName>
+    <label>birch crosshatch parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodCrosshatch</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodCrosshatch</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchParquetBase">
+    <defName>KS_WoodEWBirchDiamond</defName>
+    <label>birch diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodDiamond</uiIconPath>
+      <statBases>
+          <WorkToBuild>1800</WorkToBuild>
+          <Beauty>4</Beauty>
+      </statBases>
+      <costList>
+          <WoodLog_Birch>15</WoodLog_Birch>
+      </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchParquetBase">
+    <defName>KS_WoodEWBirchInterlockedDiamond</defName>
+    <label>birch interlocked diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodInterlockedDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodInterlockedDiamond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchParquetBase">
+    <defName>KS_WoodEWBirchEvora</defName>
+    <label>birch evora parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodEvora</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodEvora</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchParquetBase">
+    <defName>KS_WoodEWBirchMonticello</defName>
+    <label>birch monticello parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodMonticello</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodMonticello</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWBirchParquetBase">
+    <defName>KS_WoodEWBirchVersailles</defName>
+    <label>birch versailles parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodVersailles</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodVersailles</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= Cecropia plank floor ================= -->     
+
+  <TerrainDef Name="ksWoodEWCecropiaPlankBase" ParentName="ksWoodBase" Abstract="True" >
+    <description>Cecropia plank flooring. A bit slower to lay than a regular wooden floor but is also prettier.</description>
+    <color>(126,74,63)</color>
+    <uiIconColor>(126,74,63)</uiIconColor>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+      <Flammability>0.22</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <designatorDropdown>ksFloor_WoodPlank</designatorDropdown>
+    <costList>
+      <WoodLog_Cecropia>6</WoodLog_Cecropia>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaPlankH</defName>
+    <label>H cecropia plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaThinPlankH</defName>
+    <label>H cecropia plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaPlankMixedH</defName>
+    <label>H cecropia plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaThinPlankMixedH</defName>
+    <label>H cecropia plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaStripH</defName>
+    <label>H cecropia strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaThinStripH</defName>
+    <label>H cecropia strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaThinplankRoughH</defName>
+    <label>H cecropia strip floor thin rough</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankRough</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankRough</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaStripMixedH</defName>
+    <label>H cecropia strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaThinStripMixedH</defName>
+    <label>H cecropia strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaBrickBondH</defName>
+    <label>H cecropia brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaThinBrickBondH</defName>
+    <label>H cecropia brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaBrickBondMixedH</defName>
+    <label>H cecropia brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaThinBrickBondMixedH</defName>
+    <label>H cecropia brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaPlankV</defName>
+    <label>V cecropia plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaThinPlankV</defName>
+    <label>V cecropia plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaPlankMixedV</defName>
+    <label>V cecropia plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaThinPlankMixedV</defName>
+    <label>V cecropia plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaStripV</defName>
+    <label>V cecropia strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaThinStripV</defName>
+    <label>V cecropia strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaStripMixedV</defName>
+    <label>V cecropia strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaThinStripMixedV</defName>
+    <label>V cecropia strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaBrickBondV</defName>
+    <label>V cecropia brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaThinBrickBondV</defName>
+    <label>V cecropia brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaBrickBondMixedV</defName>
+    <label>V cecropia brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaPlankBase">
+    <defName>KS_WoodEWCecropiaThinBrickBondMixedV</defName>
+    <label>V cecropia brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+    <!-- ================= Cecropia Parquet Floor ================= -->      
+
+  <TerrainDef Name="ksWoodEWCecropiaParquetBase" ParentName="ksWoodEWCecropiaPlankBase" Abstract="True" >
+    <description>Cecropia parquet floor laid in a stylish pattern, for expressing economic status.</description>
+    <designatorDropdown>ksFloor_WoodParquet</designatorDropdown>
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>2</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog_Cecropia>12</WoodLog_Cecropia>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>	
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaParquetBase">
+    <defName>KS_WoodEWCecropiaChevron</defName>
+    <label>cecropia chevron parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevron</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevron</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaParquetBase">
+    <defName>KS_WoodEWCecropiaChevronMixed</defName>
+    <label>cecropia chevron parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevronMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevronMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaParquetBase">
+    <defName>KS_WoodEWCecropiaHerringbone</defName>
+    <label>cecropia herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringbone</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringbone</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaParquetBase">
+    <defName>KS_WoodEWCecropiaHerringboneMixed</defName>
+    <label>cecropia herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaParquetBase">
+    <defName>KS_WoodEWCecropiaHerringboneDouble</defName>
+    <label>cecropia double Herringbone Parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaParquetBase">
+    <defName>KS_WoodEWCecropiaHerringboneDoubleMixed</defName>
+    <label>cecropia double herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDoubleMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDoubleMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaParquetBase">
+    <defName>KS_WoodEWCecropiaBasketWeave</defName>
+    <label>cecropia basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeave</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeave</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaParquetBase">
+    <defName>KS_WoodEWCecropiaBasketWeaveDouble</defName>
+    <label>cecropia double basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeaveDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeaveDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaParquetBase">
+    <defName>KS_WoodEWCecropiaChateau</defName>
+    <label>cecropia chateau parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChateau</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChateau</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaParquetBase">
+    <defName>KS_WoodEWCecropiaChocolateBar</defName>
+    <label>cecropia chocolat parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChocolate</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChocolate</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaParquetBase">
+    <defName>KS_WoodEWCecropiaCrosshatch</defName>
+    <label>cecropia crosshatch parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodCrosshatch</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodCrosshatch</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaParquetBase">
+    <defName>KS_WoodEWCecropiaDiamond</defName>
+    <label>cecropia diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodDiamond</uiIconPath>
+      <statBases>
+          <WorkToBuild>1800</WorkToBuild>
+          <Beauty>4</Beauty>
+      </statBases>
+      <costList>
+          <WoodLog_Cecropia>15</WoodLog_Cecropia>
+      </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaParquetBase">
+    <defName>KS_WoodEWCecropiaInterlockedDiamond</defName>
+    <label>cecropia interlocked diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodInterlockedDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodInterlockedDiamond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaParquetBase">
+    <defName>KS_WoodEWCecropiaEvora</defName>
+    <label>cecropia evora parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodEvora</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodEvora</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaParquetBase">
+    <defName>KS_WoodEWCecropiaMonticello</defName>
+    <label>cecropia monticello parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodMonticello</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodMonticello</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCecropiaParquetBase">
+    <defName>KS_WoodEWCecropiaVersailles</defName>
+    <label>cecropia versailles parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodVersailles</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodVersailles</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= cypress plank floor ================= -->     
+
+  <TerrainDef Name="ksWoodEWCypressPlankBase" ParentName="ksWoodBase" Abstract="True" >
+    <description>Cypress plank flooring. A bit slower to lay than a regular wooden floor but is also prettier.</description>
+    <color>(239, 217, 184)</color>
+    <uiIconColor>(239, 217, 184)</uiIconColor>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+      <Flammability>0.22</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <designatorDropdown>ksFloor_WoodPlank</designatorDropdown>
+    <costList>
+      <WoodLog_Cypress>6</WoodLog_Cypress>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressPlankH</defName>
+    <label>H cypress plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressThinPlankH</defName>
+    <label>H cypress plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressPlankMixedH</defName>
+    <label>H cypress plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressThinPlankMixedH</defName>
+    <label>H cypress plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressStripH</defName>
+    <label>H cypress strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressThinStripH</defName>
+    <label>H cypress strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressThinplankRoughH</defName>
+    <label>H cypress strip floor thin rough</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankRough</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankRough</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressStripMixedH</defName>
+    <label>H cypress strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressThinStripMixedH</defName>
+    <label>H cypress strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressBrickBondH</defName>
+    <label>H cypress brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressThinBrickBondH</defName>
+    <label>H cypress brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressBrickBondMixedH</defName>
+    <label>H cypress brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressThinBrickBondMixedH</defName>
+    <label>H cypress brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressPlankV</defName>
+    <label>V cypress plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressThinPlankV</defName>
+    <label>V cypress plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressPlankMixedV</defName>
+    <label>V cypress plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressThinPlankMixedV</defName>
+    <label>V cypress plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressStripV</defName>
+    <label>V cypress strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressThinStripV</defName>
+    <label>V cypress strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressStripMixedV</defName>
+    <label>V cypress strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressThinStripMixedV</defName>
+    <label>V cypress strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressBrickBondV</defName>
+    <label>V cypress brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressThinBrickBondV</defName>
+    <label>V cypress brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressBrickBondMixedV</defName>
+    <label>V cypress brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressPlankBase">
+    <defName>KS_WoodEWCypressThinBrickBondMixedV</defName>
+    <label>V cypress brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= cypress Parquet Floor ================= -->      
+
+  <TerrainDef Name="ksWoodEWCypressParquetBase" ParentName="ksWoodEWCypressPlankBase" Abstract="True" >
+    <description>Cypress parquet floor laid in a stylish pattern, for expressing economic status.</description>
+    <designatorDropdown>ksFloor_WoodParquet</designatorDropdown>
+    <statBases>
+        <WorkToBuild>1100</WorkToBuild>
+        <Beauty>2</Beauty>
+    </statBases>
+    <costList>
+        <WoodLog_Cypress>12</WoodLog_Cypress>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>	
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressParquetBase">
+    <defName>KS_WoodEWCypressChevron</defName>
+    <label>cypress chevron parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevron</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevron</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressParquetBase">
+    <defName>KS_WoodEWCypressChevronMixed</defName>
+    <label>cypress chevron parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevronMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevronMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressParquetBase">
+    <defName>KS_WoodEWCypressHerringbone</defName>
+    <label>cypress herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringbone</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringbone</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressParquetBase">
+    <defName>KS_WoodEWCypressHerringboneMixed</defName>
+    <label>cypress herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressParquetBase">
+    <defName>KS_WoodEWCypressHerringboneDouble</defName>
+    <label>cypress double herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressParquetBase">
+    <defName>KS_WoodEWCypressHerringboneDoubleMixed</defName>
+    <label>cypress double herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDoubleMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDoubleMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressParquetBase">
+    <defName>KS_WoodEWCypressBasketWeave</defName>
+    <label>cypress basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeave</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeave</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressParquetBase">
+    <defName>KS_WoodEWCypressBasketWeaveDouble</defName>
+    <label>cypress double basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeaveDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeaveDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressParquetBase">
+    <defName>KS_WoodEWCypressChateau</defName>
+    <label>cypress chateau parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChateau</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChateau</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressParquetBase">
+    <defName>KS_WoodEWCypressChocolateBar</defName>
+    <label>cypress chocolat parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChocolate</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChocolate</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressParquetBase">
+    <defName>KS_WoodEWCypressCrosshatch</defName>
+    <label>cypress crosshatch parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodCrosshatch</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodCrosshatch</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressParquetBase">
+    <defName>KS_WoodEWCypressDiamond</defName>
+    <label>cypress diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodDiamond</uiIconPath>
+      <statBases>
+          <WorkToBuild>1800</WorkToBuild>
+          <Beauty>4</Beauty>
+      </statBases>
+      <costList>
+          <WoodLog_Cypress>15</WoodLog_Cypress>
+      </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressParquetBase">
+    <defName>KS_WoodEWCypressInterlockedDiamond</defName>
+    <label>cypress interlocked diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodInterlockedDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodInterlockedDiamond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressParquetBase">
+    <defName>KS_WoodEWCypressEvora</defName>
+    <label>cypress evora parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodEvora</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodEvora</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressParquetBase">
+    <defName>KS_WoodEWCypressMonticello</defName>
+    <label>cypress monticello parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodMonticello</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodMonticello</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWCypressParquetBase">
+    <defName>KS_WoodEWCypressVersailles</defName>
+    <label>cypress versailles parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodVersailles</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodVersailles</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= drago plank floor ================= -->     
+
+  <TerrainDef Name="ksWoodEWDragoPlankBase" ParentName="ksWoodBase" Abstract="True" >
+    <description>Drago plank flooring. A bit slower to lay than a regular wooden floor but is also prettier.</description>
+    <color>(171, 159, 142)</color>
+    <uiIconColor>(171, 159, 142)</uiIconColor>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+      <Flammability>0.22</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <designatorDropdown>ksFloor_WoodPlank</designatorDropdown>
+    <costList>
+      <WoodLog_Drago>6</WoodLog_Drago>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoPlankH</defName>
+    <label>H drago plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoThinPlankH</defName>
+    <label>H drago plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoPlankMixedH</defName>
+    <label>H drago plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoThinPlankMixedH</defName>
+    <label>H drago plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoStripH</defName>
+    <label>H drago strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoThinStripH</defName>
+    <label>H drago strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoThinplankRoughH</defName>
+    <label>H drago strip floor thin rough</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankRough</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankRough</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoStripMixedH</defName>
+    <label>H drago strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoThinStripMixedH</defName>
+    <label>H drago strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoBrickBondH</defName>
+    <label>H drago brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoThinBrickBondH</defName>
+    <label>H drago brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoBrickBondMixedH</defName>
+    <label>H drago brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoThinBrickBondMixedH</defName>
+    <label>H drago brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoPlankV</defName>
+    <label>V drago plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoThinPlankV</defName>
+    <label>V drago plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoPlankMixedV</defName>
+    <label>V drago plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoThinPlankMixedV</defName>
+    <label>V drago plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoStripV</defName>
+    <label>V drago strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoThinStripV</defName>
+    <label>V drago strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoStripMixedV</defName>
+    <label>V drago strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoThinStripMixedV</defName>
+    <label>V drago strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoBrickBondV</defName>
+    <label>V drago brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoThinBrickBondV</defName>
+    <label>V drago brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoBrickBondMixedV</defName>
+    <label>V drago brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoPlankBase">
+    <defName>KS_WoodEWDragoThinBrickBondMixedV</defName>
+    <label>V drago brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= Drago Parquet Floor ================= -->   
+
+  <TerrainDef Name="ksWoodEWDragoParquetBase" ParentName="ksWoodEWDragoPlankBase" Abstract="True" >
+    <description>Drago parquet floor laid in a stylish pattern, for expressing economic status.</description>
+    <designatorDropdown>ksFloor_WoodParquet</designatorDropdown>
+    <statBases>
+        <WorkToBuild>1100</WorkToBuild>
+        <Beauty>2</Beauty>
+    </statBases>
+    <costList>
+        <WoodLog_Drago>12</WoodLog_Drago>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>	
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoParquetBase">
+    <defName>KS_WoodEWDragoChevron</defName>
+    <label>drago chevron parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevron</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevron</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoParquetBase">
+    <defName>KS_WoodEWDragoChevronMixed</defName>
+    <label>drago chevron parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevronMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevronMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoParquetBase">
+    <defName>KS_WoodEWDragoHerringbone</defName>
+    <label>drago herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringbone</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringbone</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoParquetBase">
+    <defName>KS_WoodEWDragoHerringboneMixed</defName>
+    <label>drago herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoParquetBase">
+    <defName>KS_WoodEWDragoHerringboneDouble</defName>
+    <label>drago double herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoParquetBase">
+    <defName>KS_WoodEWDragoHerringboneDoubleMixed</defName>
+    <label>drago double herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDoubleMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDoubleMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoParquetBase">
+    <defName>KS_WoodEWDragoBasketWeave</defName>
+    <label>drago basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeave</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeave</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoParquetBase">
+    <defName>KS_WoodEWDragoBasketWeaveDouble</defName>
+    <label>drago double basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeaveDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeaveDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoParquetBase">
+    <defName>KS_WoodEWDragoChateau</defName>
+    <label>drago chateau parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChateau</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChateau</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoParquetBase">
+    <defName>KS_WoodEWDragoChocolateBar</defName>
+    <label>drago chocolat parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChocolate</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChocolate</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoParquetBase">
+    <defName>KS_WoodEWDragoCrosshatch</defName>
+    <label>drago crosshatch parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodCrosshatch</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodCrosshatch</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoParquetBase">
+    <defName>KS_WoodEWDragoDiamond</defName>
+    <label>drago diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodDiamond</uiIconPath>
+      <statBases>
+          <WorkToBuild>1800</WorkToBuild>
+          <Beauty>4</Beauty>
+      </statBases>
+      <costList>
+          <WoodLog_Drago>15</WoodLog_Drago>
+      </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoParquetBase">
+    <defName>KS_WoodEWDragoInterlockedDiamond</defName>
+    <label>drago interlocked diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodInterlockedDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodInterlockedDiamond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoParquetBase">
+    <defName>KS_WoodEWDragoEvora</defName>
+    <label>drago evora parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodEvora</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodEvora</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoParquetBase">
+    <defName>KS_WoodEWDragoMonticello</defName>
+    <label>drago monticello parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodMonticello</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodMonticello</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWDragoParquetBase">
+    <defName>KS_WoodEWDragoVersailles</defName>
+    <label>drago versailles parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodVersailles</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodVersailles</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= Maple plank floor ================= -->     
+
+  <TerrainDef Name="ksWoodEWMaplePlankBase" ParentName="ksWoodBase" Abstract="True" >
+    <description>Maple plank flooring. A bit slower to lay than a regular wooden floor but is also prettier.</description>
+    <color>(236, 201, 163)</color>
+    <uiIconColor>(236, 201, 163)</uiIconColor>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+      <Flammability>0.22</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <designatorDropdown>ksFloor_WoodPlank</designatorDropdown>
+    <costList>
+      <WoodLog_Maple>6</WoodLog_Maple>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMaplePlankH</defName>
+    <label>H maple plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMapleThinPlankH</defName>
+    <label>H maple plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMaplePlankMixedH</defName>
+    <label>H maple plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMapleThinPlankMixedH</defName>
+    <label>H maple plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMapleStripH</defName>
+    <label>H maple strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMapleThinStripH</defName>
+    <label>H maple strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMapleThinplankRoughH</defName>
+    <label>H maple strip floor thin rough</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankRough</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankRough</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMapleStripMixedH</defName>
+    <label>H maple strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMapleThinStripMixedH</defName>
+    <label>H maple strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMapleBrickBondH</defName>
+    <label>H maple brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMapleThinBrickBondH</defName>
+    <label>H maple brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMapleBrickBondMixedH</defName>
+    <label>H maple brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMapleThinBrickBondMixedH</defName>
+    <label>H maple brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMaplePlankV</defName>
+    <label>V maple plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMapleThinPlankV</defName>
+    <label>V maple plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMaplePlankMixedV</defName>
+    <label>V maple plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMapleThinPlankMixedV</defName>
+    <label>V maple plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMapleStripV</defName>
+    <label>V maple strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMapleThinStripV</defName>
+    <label>V maple strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMapleStripMixedV</defName>
+    <label>V maple strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMapleThinStripMixedV</defName>
+    <label>V maple strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMapleBrickBondV</defName>
+    <label>V maple brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMapleThinBrickBondV</defName>
+    <label>V maple brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMapleBrickBondMixedV</defName>
+    <label>V maple brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMaplePlankBase">
+    <defName>KS_WoodEWMapleThinBrickBondMixedV</defName>
+    <label>V maple brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+    <!-- ================= Maple Parquet Floor ================= -->      
+
+  <TerrainDef Name="ksWoodEWMapleParquetBase" ParentName="ksWoodEWMaplePlankBase" Abstract="True" >
+    <description>Maple parquet floor laid in a stylish pattern, for expressing economic status.</description>
+    <designatorDropdown>ksFloor_WoodParquet</designatorDropdown>
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>2</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog_Maple>12</WoodLog_Maple>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>	
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMapleParquetBase">
+    <defName>KS_WoodEWMapleChevron</defName>
+    <label>maple chevron parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevron</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevron</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMapleParquetBase">
+    <defName>KS_WoodEWMapleChevronMixed</defName>
+    <label>maple chevron parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevronMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevronMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMapleParquetBase">
+    <defName>KS_WoodEWMapleHerringbone</defName>
+    <label>maple herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringbone</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringbone</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMapleParquetBase">
+    <defName>KS_WoodEWMapleHerringboneMixed</defName>
+    <label>maple herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMapleParquetBase">
+    <defName>KS_WoodEWMapleHerringboneDouble</defName>
+    <label>maple double Herringbone Parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMapleParquetBase">
+    <defName>KS_WoodEWMapleHerringboneDoubleMixed</defName>
+    <label>maple double herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDoubleMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDoubleMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMapleParquetBase">
+    <defName>KS_WoodEWMapleBasketWeave</defName>
+    <label>maple basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeave</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeave</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMapleParquetBase">
+    <defName>KS_WoodEWMapleBasketWeaveDouble</defName>
+    <label>maple double basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeaveDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeaveDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMapleParquetBase">
+    <defName>KS_WoodEWMapleChateau</defName>
+    <label>maple chateau parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChateau</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChateau</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMapleParquetBase">
+    <defName>KS_WoodEWMapleChocolateBar</defName>
+    <label>maple chocolat parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChocolate</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChocolate</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMapleParquetBase">
+    <defName>KS_WoodEWMapleCrosshatch</defName>
+    <label>maple crosshatch parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodCrosshatch</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodCrosshatch</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMapleParquetBase">
+    <defName>KS_WoodEWMapleDiamond</defName>
+    <label>maple diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodDiamond</uiIconPath>
+      <statBases>
+          <WorkToBuild>1800</WorkToBuild>
+          <Beauty>4</Beauty>
+      </statBases>
+      <costList>
+          <WoodLog_Maple>15</WoodLog_Maple>
+      </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMapleParquetBase">
+    <defName>KS_WoodEWMapleInterlockedDiamond</defName>
+    <label>maple interlocked diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodInterlockedDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodInterlockedDiamond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMapleParquetBase">
+    <defName>KS_WoodEWMapleEvora</defName>
+    <label>maple evora parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodEvora</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodEvora</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMapleParquetBase">
+    <defName>KS_WoodEWMapleMonticello</defName>
+    <label>maple monticello parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodMonticello</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodMonticello</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWMapleParquetBase">
+    <defName>KS_WoodEWMapleVersailles</defName>
+    <label>maple versailles parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodVersailles</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodVersailles</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= oak plank floor ================= -->     
+
+  <TerrainDef Name="ksWoodEWOakPlankBase" ParentName="ksWoodBase" Abstract="True" >
+    <description>Oak plank flooring. A bit slower to lay than a regular wooden floor but is also prettier.</description>
+    <color>(185,142,96)</color>
+    <uiIconColor>(185,142,96)</uiIconColor>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+      <Flammability>0.22</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <designatorDropdown>ksFloor_WoodPlank</designatorDropdown>
+    <costList>
+      <WoodLog_Oak>6</WoodLog_Oak>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakPlankH</defName>
+    <label>H oak plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakThinPlankH</defName>
+    <label>H oak plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakPlankMixedH</defName>
+    <label>H oak plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakThinPlankMixedH</defName>
+    <label>H oak plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakStripH</defName>
+    <label>H oak strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakThinStripH</defName>
+    <label>H oak strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakThinplankRoughH</defName>
+    <label>H oak strip floor thin rough</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankRough</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankRough</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakStripMixedH</defName>
+    <label>H oak strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakThinStripMixedH</defName>
+    <label>H oak strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakBrickBondH</defName>
+    <label>H oak brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakThinBrickBondH</defName>
+    <label>H oak brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakBrickBondMixedH</defName>
+    <label>H oak brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakThinBrickBondMixedH</defName>
+    <label>H oak brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakPlankV</defName>
+    <label>V oak plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakThinPlankV</defName>
+    <label>V oak plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakPlankMixedV</defName>
+    <label>V oak plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakThinPlankMixedV</defName>
+    <label>V oak plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakStripV</defName>
+    <label>V oak strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakThinStripV</defName>
+    <label>V oak strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakStripMixedV</defName>
+    <label>V oak strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakThinStripMixedV</defName>
+    <label>V oak strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakBrickBondV</defName>
+    <label>V oak brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakThinBrickBondV</defName>
+    <label>V oak brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakBrickBondMixedV</defName>
+    <label>V oak brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakPlankBase">
+    <defName>KS_WoodEWOakThinBrickBondMixedV</defName>
+    <label>V oak brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+    <!-- ================= oak Parquet Floor ================= -->      
+
+  <TerrainDef Name="ksWoodEWOakParquetBase" ParentName="ksWoodEWOakPlankBase" Abstract="True" >
+    <description>Oak parquet floor laid in a stylish pattern, for expressing economic status.</description>
+    <designatorDropdown>ksFloor_WoodParquet</designatorDropdown>
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>2</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog_Oak>12</WoodLog_Oak>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>	
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakParquetBase">
+    <defName>KS_WoodEWOakChevron</defName>
+    <label>oak chevron parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevron</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevron</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakParquetBase">
+    <defName>KS_WoodEWOakChevronMixed</defName>
+    <label>oak chevron parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevronMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevronMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakParquetBase">
+    <defName>KS_WoodEWOakHerringbone</defName>
+    <label>oak herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringbone</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringbone</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakParquetBase">
+    <defName>KS_WoodEWOakHerringboneMixed</defName>
+    <label>oak herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakParquetBase">
+    <defName>KS_WoodEWOakHerringboneDouble</defName>
+    <label>oak double Herringbone Parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakParquetBase">
+    <defName>KS_WoodEWOakHerringboneDoubleMixed</defName>
+    <label>oak double herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDoubleMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDoubleMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakParquetBase">
+    <defName>KS_WoodEWOakBasketWeave</defName>
+    <label>oak basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeave</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeave</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakParquetBase">
+    <defName>KS_WoodEWOakBasketWeaveDouble</defName>
+    <label>oak double basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeaveDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeaveDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakParquetBase">
+    <defName>KS_WoodEWOakChateau</defName>
+    <label>oak chateau parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChateau</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChateau</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakParquetBase">
+    <defName>KS_WoodEWOakChocolateBar</defName>
+    <label>oak chocolat parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChocolate</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChocolate</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakParquetBase">
+    <defName>KS_WoodEWOakCrosshatch</defName>
+    <label>oak crosshatch parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodCrosshatch</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodCrosshatch</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakParquetBase">
+    <defName>KS_WoodEWOakDiamond</defName>
+    <label>oak diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodDiamond</uiIconPath>
+      <statBases>
+          <WorkToBuild>1800</WorkToBuild>
+          <Beauty>4</Beauty>
+      </statBases>
+      <costList>
+          <WoodLog_Oak>15</WoodLog_Oak>
+      </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakParquetBase">
+    <defName>KS_WoodEWOakInterlockedDiamond</defName>
+    <label>oak interlocked diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodInterlockedDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodInterlockedDiamond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakParquetBase">
+    <defName>KS_WoodEWOakEvora</defName>
+    <label>oak evora parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodEvora</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodEvora</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakParquetBase">
+    <defName>KS_WoodEWOakMonticello</defName>
+    <label>oak monticello parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodMonticello</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodMonticello</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWOakParquetBase">
+    <defName>KS_WoodEWOakVersailles</defName>
+    <label>oak versailles parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodVersailles</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodVersailles</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= palm plank floor ================= -->     
+
+  <TerrainDef Name="ksWoodEWPalmPlankBase" ParentName="ksWoodBase" Abstract="True" >
+    <description>Palm plank flooring. A bit slower to lay than a regular wooden floor but is also prettier.</description>
+    <color>(224, 150, 87)</color>
+    <uiIconColor>(224, 150, 87)</uiIconColor>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+      <Flammability>0.22</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <designatorDropdown>ksFloor_WoodPlank</designatorDropdown>
+    <costList>
+      <WoodLog_Palm>6</WoodLog_Palm>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmPlankH</defName>
+    <label>H palm plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmThinPlankH</defName>
+    <label>H palm plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmPlankMixedH</defName>
+    <label>H palm plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmThinPlankMixedH</defName>
+    <label>H palm plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmStripH</defName>
+    <label>H palm strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmThinStripH</defName>
+    <label>H palm strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmThinplankRoughH</defName>
+    <label>H palm strip floor thin rough</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankRough</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankRough</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmStripMixedH</defName>
+    <label>H palm strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmThinStripMixedH</defName>
+    <label>H palm strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmBrickBondH</defName>
+    <label>H palm brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmThinBrickBondH</defName>
+    <label>H palm brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmBrickBondMixedH</defName>
+    <label>H palm brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmThinBrickBondMixedH</defName>
+    <label>H palm brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmPlankV</defName>
+    <label>V palm plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmThinPlankV</defName>
+    <label>V palm plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmPlankMixedV</defName>
+    <label>V palm plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmThinPlankMixedV</defName>
+    <label>V palm plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmStripV</defName>
+    <label>V palm strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmThinStripV</defName>
+    <label>V palm strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmStripMixedV</defName>
+    <label>V palm strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmThinStripMixedV</defName>
+    <label>V palm strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmBrickBondV</defName>
+    <label>V palm brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmThinBrickBondV</defName>
+    <label>V palm brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmBrickBondMixedV</defName>
+    <label>V palm brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmPlankBase">
+    <defName>KS_WoodEWPalmThinBrickBondMixedV</defName>
+    <label>V palm brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= Palm Parquet Floor ================= -->   
+
+  <TerrainDef Name="ksWoodEWPalmParquetBase" ParentName="ksWoodEWPalmPlankBase" Abstract="True" >
+    <description>Palm parquet floor laid in a stylish pattern, for expressing economic status.</description>
+    <designatorDropdown>ksFloor_WoodParquet</designatorDropdown>
+    <statBases>
+        <WorkToBuild>1100</WorkToBuild>
+        <Beauty>2</Beauty>
+    </statBases>
+    <costList>
+        <WoodLog_Palm>12</WoodLog_Palm>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>	
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmParquetBase">
+    <defName>KS_WoodEWPalmChevron</defName>
+    <label>palm chevron parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevron</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevron</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmParquetBase">
+    <defName>KS_WoodEWPalmChevronMixed</defName>
+    <label>palm chevron parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevronMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevronMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmParquetBase">
+    <defName>KS_WoodEWPalmHerringbone</defName>
+    <label>palm herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringbone</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringbone</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmParquetBase">
+    <defName>KS_WoodEWPalmHerringboneMixed</defName>
+    <label>palm herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmParquetBase">
+    <defName>KS_WoodEWPalmHerringboneDouble</defName>
+    <label>palm double herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmParquetBase">
+    <defName>KS_WoodEWPalmHerringboneDoubleMixed</defName>
+    <label>palm double herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDoubleMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDoubleMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmParquetBase">
+    <defName>KS_WoodEWPalmBasketWeave</defName>
+    <label>palm basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeave</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeave</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmParquetBase">
+    <defName>KS_WoodEWPalmBasketWeaveDouble</defName>
+    <label>palm double basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeaveDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeaveDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmParquetBase">
+    <defName>KS_WoodEWPalmChateau</defName>
+    <label>palm chateau parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChateau</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChateau</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmParquetBase">
+    <defName>KS_WoodEWPalmChocolateBar</defName>
+    <label>palm chocolat parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChocolate</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChocolate</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmParquetBase">
+    <defName>KS_WoodEWPalmCrosshatch</defName>
+    <label>palm crosshatch parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodCrosshatch</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodCrosshatch</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmParquetBase">
+    <defName>KS_WoodEWPalmDiamond</defName>
+    <label>palm diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodDiamond</uiIconPath>
+      <statBases>
+          <WorkToBuild>1800</WorkToBuild>
+          <Beauty>4</Beauty>
+      </statBases>
+      <costList>
+          <WoodLog_Palm>15</WoodLog_Palm>
+      </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmParquetBase">
+    <defName>KS_WoodEWPalmInterlockedDiamond</defName>
+    <label>palm interlocked diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodInterlockedDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodInterlockedDiamond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmParquetBase">
+    <defName>KS_WoodEWPalmEvora</defName>
+    <label>palm evora parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodEvora</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodEvora</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmParquetBase">
+    <defName>KS_WoodEWPalmMonticello</defName>
+    <label>palm monticello parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodMonticello</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodMonticello</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPalmParquetBase">
+    <defName>KS_WoodEWPalmVersailles</defName>
+    <label>palm versailles parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodVersailles</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodVersailles</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= Pine plank floor ================= -->     
+
+  <TerrainDef Name="ksWoodEWPinePlankBase" ParentName="ksWoodBase" Abstract="True" >
+    <description>Pine plank flooring. A bit slower to lay than a regular wooden floor but is also prettier.</description>
+    <color>(198,146,68)</color>
+    <uiIconColor>(198,146,68)</uiIconColor>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+      <Flammability>0.22</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <designatorDropdown>ksFloor_WoodPlank</designatorDropdown>
+    <costList>
+      <WoodLog_Pine>6</WoodLog_Pine>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPinePlankH</defName>
+    <label>H pine plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPineThinPlankH</defName>
+    <label>H pine plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPinePlankMixedH</defName>
+    <label>H pine plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPineThinPlankMixedH</defName>
+    <label>H pine plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPineStripH</defName>
+    <label>H pine strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPineThinStripH</defName>
+    <label>H pine strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPineThinplankRoughH</defName>
+    <label>H pine strip floor thin rough</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankRough</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankRough</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPineStripMixedH</defName>
+    <label>H pine strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPineThinStripMixedH</defName>
+    <label>H pine strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPineBrickBondH</defName>
+    <label>H pine brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPineThinBrickBondH</defName>
+    <label>H pine brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPineBrickBondMixedH</defName>
+    <label>H pine brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPineThinBrickBondMixedH</defName>
+    <label>H pine brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPinePlankV</defName>
+    <label>V pine plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPineThinPlankV</defName>
+    <label>V pine plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPinePlankMixedV</defName>
+    <label>V pine plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPineThinPlankMixedV</defName>
+    <label>V pine plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPineStripV</defName>
+    <label>V pine strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPineThinStripV</defName>
+    <label>V pine strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPineStripMixedV</defName>
+    <label>V pine strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPineThinStripMixedV</defName>
+    <label>V pine strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPineBrickBondV</defName>
+    <label>V pine brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPineThinBrickBondV</defName>
+    <label>V pine brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPineBrickBondMixedV</defName>
+    <label>V pine brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPinePlankBase">
+    <defName>KS_WoodEWPineThinBrickBondMixedV</defName>
+    <label>V pine brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= Pine Parquet Floor ================= -->      
+
+  <TerrainDef Name="ksWoodEWPineParquetBase" ParentName="ksWoodEWPinePlankBase" Abstract="True" >
+    <description>Pine parquet floor laid in a stylish pattern, for expressing economic status.</description>
+    <designatorDropdown>ksFloor_WoodParquet</designatorDropdown>
+    <statBases>
+        <WorkToBuild>1100</WorkToBuild>
+        <Beauty>2</Beauty>
+    </statBases>
+    <costList>
+        <WoodLog_Pine>12</WoodLog_Pine>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>	
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPineParquetBase">
+    <defName>KS_WoodEWPineChevron</defName>
+    <label>pine chevron parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevron</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevron</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPineParquetBase">
+    <defName>KS_WoodEWPineChevronMixed</defName>
+    <label>pine chevron parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevronMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevronMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPineParquetBase">
+    <defName>KS_WoodEWPineHerringbone</defName>
+    <label>pine herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringbone</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringbone</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPineParquetBase">
+    <defName>KS_WoodEWPineHerringboneMixed</defName>
+    <label>pine herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPineParquetBase">
+    <defName>KS_WoodEWPineHerringboneDouble</defName>
+    <label>pine double herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPineParquetBase">
+    <defName>KS_WoodEWPineHerringboneDoubleMixed</defName>
+    <label>pine double herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDoubleMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDoubleMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPineParquetBase">
+    <defName>KS_WoodEWPineBasketWeave</defName>
+    <label>pine basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeave</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeave</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPineParquetBase">
+    <defName>KS_WoodEWPineBasketWeaveDouble</defName>
+    <label>pine double basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeaveDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeaveDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPineParquetBase">
+    <defName>KS_WoodEWPineChateau</defName>
+    <label>pine chateau parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChateau</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChateau</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPineParquetBase">
+    <defName>KS_WoodEWPineChocolateBar</defName>
+    <label>pine chocolat parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChocolate</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChocolate</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPineParquetBase">
+    <defName>KS_WoodEWPineCrosshatch</defName>
+    <label>pine crosshatch parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodCrosshatch</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodCrosshatch</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPineParquetBase">
+    <defName>KS_WoodEWPineDiamond</defName>
+    <label>pine diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodDiamond</uiIconPath>
+      <statBases>
+          <WorkToBuild>1800</WorkToBuild>
+          <Beauty>6</Beauty>
+      </statBases>
+      <costList>
+          <WoodLog_Pine>15</WoodLog_Pine>
+      </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPineParquetBase">
+    <defName>KS_WoodEWPineInterlockedDiamond</defName>
+    <label>pine interlocked diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodInterlockedDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodInterlockedDiamond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPineParquetBase">
+    <defName>KS_WoodEWPineEvora</defName>
+    <label>pine evora parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodEvora</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodEvora</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPineParquetBase">
+    <defName>KS_WoodEWPineMonticello</defName>
+    <label>pine monticello parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodMonticello</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodMonticello</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPineParquetBase">
+    <defName>KS_WoodEWPineVersailles</defName>
+    <label>pine versailles parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodVersailles</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodVersailles</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= Poplar plank floor ================= -->     
+
+  <TerrainDef Name="ksWoodEWPoplarPlankBase" ParentName="ksWoodBase" Abstract="True" >
+    <description>Poplar plank flooring. A bit slower to lay than a regular wooden floor but is also prettier.</description>
+    <color>(184,156,108)</color>
+    <uiIconColor>(184,156,108)</uiIconColor>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+      <Flammability>0.22</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <designatorDropdown>ksFloor_WoodPlank</designatorDropdown>
+    <costList>
+      <WoodLog_Poplar>6</WoodLog_Poplar>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarPlankH</defName>
+    <label>H poplar plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarThinPlankH</defName>
+    <label>H poplar plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarPlankMixedH</defName>
+    <label>H poplar plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarThinPlankMixedH</defName>
+    <label>H poplar plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarStripH</defName>
+    <label>H poplar strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarThinStripH</defName>
+    <label>H poplar strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarThinplankRoughH</defName>
+    <label>H poplar strip floor thin rough</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankRough</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankRough</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarStripMixedH</defName>
+    <label>H poplar strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarThinStripMixedH</defName>
+    <label>H poplar strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarBrickBondH</defName>
+    <label>H poplar brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarThinBrickBondH</defName>
+    <label>H poplar brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarBrickBondMixedH</defName>
+    <label>H poplar brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarThinBrickBondMixedH</defName>
+    <label>H poplar brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarPlankV</defName>
+    <label>V poplar plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarThinPlankV</defName>
+    <label>V poplar plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarPlankMixedV</defName>
+    <label>V poplar plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarThinPlankMixedV</defName>
+    <label>V poplar plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarStripV</defName>
+    <label>V poplar strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarThinStripV</defName>
+    <label>V poplar strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarStripMixedV</defName>
+    <label>V poplar strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarThinStripMixedV</defName>
+    <label>V poplar strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarBrickBondV</defName>
+    <label>V poplar brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarThinBrickBondV</defName>
+    <label>V poplar brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarBrickBondMixedV</defName>
+    <label>V poplar brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarPlankBase">
+    <defName>KS_WoodEWPoplarThinBrickBondMixedV</defName>
+    <label>V poplar brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= Poplar Parquet Floor ================= -->   
+
+  <TerrainDef Name="ksWoodEWPoplarParquetBase" ParentName="ksWoodEWPoplarPlankBase" Abstract="True" >
+    <description>Poplar parquet floor laid in a stylish pattern, for expressing economic status.</description>
+    <designatorDropdown>ksFloor_WoodParquet</designatorDropdown>
+    <statBases>
+        <WorkToBuild>1100</WorkToBuild>
+        <Beauty>2</Beauty>
+    </statBases>
+    <costList>
+        <WoodLog_Poplar>12</WoodLog_Poplar>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>	
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarParquetBase">
+    <defName>KS_WoodEWPoplarChevron</defName>
+    <label>poplar chevron parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevron</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevron</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarParquetBase">
+    <defName>KS_WoodEWPoplarChevronMixed</defName>
+    <label>poplar chevron parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevronMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevronMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarParquetBase">
+    <defName>KS_WoodEWPoplarHerringbone</defName>
+    <label>poplar herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringbone</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringbone</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarParquetBase">
+    <defName>KS_WoodEWPoplarHerringboneMixed</defName>
+    <label>poplar herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarParquetBase">
+    <defName>KS_WoodEWPoplarHerringboneDouble</defName>
+    <label>poplar double herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarParquetBase">
+    <defName>KS_WoodEWPoplarHerringboneDoubleMixed</defName>
+    <label>poplar double herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDoubleMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDoubleMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarParquetBase">
+    <defName>KS_WoodEWPoplarBasketWeave</defName>
+    <label>poplar basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeave</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeave</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarParquetBase">
+    <defName>KS_WoodEWPoplarBasketWeaveDouble</defName>
+    <label>poplar double basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeaveDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeaveDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarParquetBase">
+    <defName>KS_WoodEWPoplarChateau</defName>
+    <label>poplar chateau parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChateau</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChateau</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarParquetBase">
+    <defName>KS_WoodEWPoplarChocolateBar</defName>
+    <label>poplar chocolat parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChocolate</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChocolate</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarParquetBase">
+    <defName>KS_WoodEWPoplarCrosshatch</defName>
+    <label>poplar crosshatch parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodCrosshatch</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodCrosshatch</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarParquetBase">
+    <defName>KS_WoodEWPoplarDiamond</defName>
+    <label>poplar diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodDiamond</uiIconPath>
+      <statBases>
+          <WorkToBuild>1800</WorkToBuild>
+          <Beauty>5</Beauty>
+      </statBases>
+      <costList>
+          <WoodLog_Poplar>15</WoodLog_Poplar>
+      </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarParquetBase">
+    <defName>KS_WoodEWPoplarInterlockedDiamond</defName>
+    <label>poplar interlocked diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodInterlockedDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodInterlockedDiamond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarParquetBase">
+    <defName>KS_WoodEWPoplarEvora</defName>
+    <label>poplar evora parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodEvora</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodEvora</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarParquetBase">
+    <defName>KS_WoodEWPoplarMonticello</defName>
+    <label>poplar monticello parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodMonticello</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodMonticello</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWPoplarParquetBase">
+    <defName>KS_WoodEWPoplarVersailles</defName>
+    <label>poplar versailles parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodVersailles</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodVersailles</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= Teak plank floor ================= -->     
+
+  <TerrainDef Name="ksWoodEWTeakPlankBase" ParentName="ksWoodBase" Abstract="True" >
+    <description>Teak plank flooring. A bit slower to lay than a regular wooden floor but is also prettier.</description>
+    <color>(154,102,59)</color>
+    <uiIconColor>(154,102,59)</uiIconColor>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+      <Flammability>0.22</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <designatorDropdown>ksFloor_WoodPlank</designatorDropdown>
+    <costList>
+      <WoodLog_Teak>6</WoodLog_Teak>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakPlankH</defName>
+    <label>H teak plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakThinPlankH</defName>
+    <label>H teak plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakPlankMixedH</defName>
+    <label>H teak plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakThinPlankMixedH</defName>
+    <label>H teak plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakStripH</defName>
+    <label>H teak strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakThinStripH</defName>
+    <label>H teak strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakThinplankRoughH</defName>
+    <label>H teak strip floor thin rough</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankRough</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankRough</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakStripMixedH</defName>
+    <label>H teak strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakThinStripMixedH</defName>
+    <label>H teak strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakBrickBondH</defName>
+    <label>H teak brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakThinBrickBondH</defName>
+    <label>H teak brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakBrickBondMixedH</defName>
+    <label>H teak brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakThinBrickBondMixedH</defName>
+    <label>H teak brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakPlankV</defName>
+    <label>V teak plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakThinPlankV</defName>
+    <label>V teak plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakPlankMixedV</defName>
+    <label>V teak plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakThinPlankMixedV</defName>
+    <label>V teak plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakStripV</defName>
+    <label>V teak strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakThinStripV</defName>
+    <label>V teak strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakStripMixedV</defName>
+    <label>V teak strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakThinStripMixedV</defName>
+    <label>V teak strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakBrickBondV</defName>
+    <label>V teak brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakThinBrickBondV</defName>
+    <label>V teak brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakBrickBondMixedV</defName>
+    <label>V teak brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakPlankBase">
+    <defName>KS_WoodEWTeakThinBrickBondMixedV</defName>
+    <label>V teak brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+    <!-- ================= teak Parquet Floor ================= -->      
+
+  <TerrainDef Name="ksWoodEWTeakParquetBase" ParentName="ksWoodEWTeakPlankBase" Abstract="True" >
+    <description>Teak parquet floor laid in a stylish pattern, for expressing economic status.</description>
+    <designatorDropdown>ksFloor_WoodParquet</designatorDropdown>
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>2</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog_Teak>12</WoodLog_Teak>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>	
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakParquetBase">
+    <defName>KS_WoodEWTeakChevron</defName>
+    <label>teak chevron parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevron</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevron</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakParquetBase">
+    <defName>KS_WoodEWTeakChevronMixed</defName>
+    <label>teak chevron parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevronMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevronMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakParquetBase">
+    <defName>KS_WoodEWTeakHerringbone</defName>
+    <label>teak herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringbone</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringbone</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakParquetBase">
+    <defName>KS_WoodEWTeakHerringboneMixed</defName>
+    <label>teak herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakParquetBase">
+    <defName>KS_WoodEWTeakHerringboneDouble</defName>
+    <label>teak double Herringbone Parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakParquetBase">
+    <defName>KS_WoodEWTeakHerringboneDoubleMixed</defName>
+    <label>teak double herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDoubleMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDoubleMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakParquetBase">
+    <defName>KS_WoodEWTeakBasketWeave</defName>
+    <label>teak basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeave</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeave</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakParquetBase">
+    <defName>KS_WoodEWTeakBasketWeaveDouble</defName>
+    <label>teak double basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeaveDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeaveDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakParquetBase">
+    <defName>KS_WoodEWTeakChateau</defName>
+    <label>teak chateau parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChateau</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChateau</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakParquetBase">
+    <defName>KS_WoodEWTeakChocolateBar</defName>
+    <label>teak chocolat parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChocolate</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChocolate</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakParquetBase">
+    <defName>KS_WoodEWTeakCrosshatch</defName>
+    <label>teak crosshatch parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodCrosshatch</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodCrosshatch</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakParquetBase">
+    <defName>KS_WoodEWTeakDiamond</defName>
+    <label>teak diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodDiamond</uiIconPath>
+      <statBases>
+          <WorkToBuild>1800</WorkToBuild>
+          <Beauty>4</Beauty>
+      </statBases>
+      <costList>
+          <WoodLog_Teak>15</WoodLog_Teak>
+      </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakParquetBase">
+    <defName>KS_WoodEWTeakInterlockedDiamond</defName>
+    <label>teak interlocked diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodInterlockedDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodInterlockedDiamond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakParquetBase">
+    <defName>KS_WoodEWTeakEvora</defName>
+    <label>teak evora parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodEvora</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodEvora</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakParquetBase">
+    <defName>KS_WoodEWTeakMonticello</defName>
+    <label>teak monticello parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodMonticello</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodMonticello</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWTeakParquetBase">
+    <defName>KS_WoodEWTeakVersailles</defName>
+    <label>teak versailles parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodVersailles</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodVersailles</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= willow plank floor ================= -->     
+
+  <TerrainDef Name="ksWoodEWWillowPlankBase" ParentName="ksWoodBase" Abstract="True" >
+    <description>Willow plank flooring. A bit slower to lay than a regular wooden floor but is also prettier.</description>
+    <color>(221, 186, 141)</color>
+    <uiIconColor>(221, 186, 141)</uiIconColor>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+      <Flammability>0.22</Flammability>
+      <Beauty>1</Beauty>
+    </statBases>
+    <designatorDropdown>ksFloor_WoodPlank</designatorDropdown>
+    <costList>
+      <WoodLog_Willow>6</WoodLog_Willow>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowPlankH</defName>
+    <label>H willow plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowThinPlankH</defName>
+    <label>H willow plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlank</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowPlankMixedH</defName>
+    <label>H willow plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowThinPlankMixedH</defName>
+    <label>H willow plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowStripH</defName>
+    <label>H willow strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowThinStripH</defName>
+    <label>H willow strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStrip</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowThinplankRoughH</defName>
+    <label>H willow strip floor thin rough</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankRough</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankRough</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowStripMixedH</defName>
+    <label>H willow strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowThinStripMixedH</defName>
+    <label>H willow strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowBrickBondH</defName>
+    <label>H willow brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowThinBrickBondH</defName>
+    <label>H willow brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowBrickBondMixedH</defName>
+    <label>H willow brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowThinBrickBondMixedH</defName>
+    <label>H willow brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowPlankV</defName>
+    <label>V willow plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowThinPlankV</defName>
+    <label>V willow plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowPlankMixedV</defName>
+    <label>V willow plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowThinPlankMixedV</defName>
+    <label>V willow plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowStripV</defName>
+    <label>V willow strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowThinStripV</defName>
+    <label>V willow strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowStripMixedV</defName>
+    <label>V willow strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowThinStripMixedV</defName>
+    <label>V willow strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowBrickBondV</defName>
+    <label>V willow brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowThinBrickBondV</defName>
+    <label>V willow brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowBrickBondMixedV</defName>
+    <label>V willow brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowPlankBase">
+    <defName>KS_WoodEWWillowThinBrickBondMixedV</defName>
+    <label>V willow brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixedV</uiIconPath>
+  </TerrainDef>
+
+    <!-- ================= willow Parquet Floor ================= -->      
+
+  <TerrainDef Name="ksWoodEWWillowParquetBase" ParentName="ksWoodEWWillowPlankBase" Abstract="True" >
+    <description>Willow parquet floor laid in a stylish pattern, for expressing economic status.</description>
+    <designatorDropdown>ksFloor_WoodParquet</designatorDropdown>
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>2</Beauty>
+    </statBases>
+    <costList>
+      <WoodLog_Willow>12</WoodLog_Willow>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>	
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowParquetBase">
+    <defName>KS_WoodEWWillowChevron</defName>
+    <label>willow chevron parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevron</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevron</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowParquetBase">
+    <defName>KS_WoodEWWillowChevronMixed</defName>
+    <label>willow chevron parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevronMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevronMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowParquetBase">
+    <defName>KS_WoodEWWillowHerringbone</defName>
+    <label>willow herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringbone</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringbone</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowParquetBase">
+    <defName>KS_WoodEWWillowHerringboneMixed</defName>
+    <label>willow herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowParquetBase">
+    <defName>KS_WoodEWWillowHerringboneDouble</defName>
+    <label>willow double Herringbone Parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowParquetBase">
+    <defName>KS_WoodEWWillowHerringboneDoubleMixed</defName>
+    <label>willow double herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDoubleMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDoubleMixed</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowParquetBase">
+    <defName>KS_WoodEWWillowBasketWeave</defName>
+    <label>willow basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeave</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeave</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowParquetBase">
+    <defName>KS_WoodEWWillowBasketWeaveDouble</defName>
+    <label>willow double basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeaveDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeaveDouble</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowParquetBase">
+    <defName>KS_WoodEWWillowChateau</defName>
+    <label>willow chateau parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChateau</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChateau</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowParquetBase">
+    <defName>KS_WoodEWWillowChocolateBar</defName>
+    <label>willow chocolat parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChocolate</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChocolate</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowParquetBase">
+    <defName>KS_WoodEWWillowCrosshatch</defName>
+    <label>willow crosshatch parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodCrosshatch</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodCrosshatch</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowParquetBase">
+    <defName>KS_WoodEWWillowDiamond</defName>
+    <label>willow diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodDiamond</uiIconPath>
+      <statBases>
+          <WorkToBuild>1800</WorkToBuild>
+          <Beauty>4</Beauty>
+      </statBases>
+      <costList>
+          <WoodLog_Willow>15</WoodLog_Willow>
+      </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowParquetBase">
+    <defName>KS_WoodEWWillowInterlockedDiamond</defName>
+    <label>willow interlocked diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodInterlockedDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodInterlockedDiamond</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowParquetBase">
+    <defName>KS_WoodEWWillowEvora</defName>
+    <label>willow evora parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodEvora</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodEvora</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowParquetBase">
+    <defName>KS_WoodEWWillowMonticello</defName>
+    <label>willow monticello parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodMonticello</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodMonticello</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodEWWillowParquetBase">
+    <defName>KS_WoodEWWillowVersailles</defName>
+    <label>willow versailles parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodVersailles</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodVersailles</uiIconPath>
+  </TerrainDef>
+
+    </value>
+  </match>
+  </Operation>
+
+</Patch>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <XmlExtensions.SettingsMenuDef>
+        <defName>KSFlooringFloors</defName>
+        <modId>ks.flooringfloors</modId>
+        <label>Flooring Floors</label>
+        <settings>
+            <li Class="XmlExtensions.Setting.SetColor">
+                <color>(255,255,0)</color>
+            </li>
+            <li Class="XmlExtensions.Setting.Text">
+                <text>All changes require a restart to take effect!</text>
+                <tKey>ks_flooringfloors_requirement</tKey>
+                <anchor>Middle</anchor>
+            </li>
+            <li Class="XmlExtensions.Setting.SetColor"/>
+            <li Class="XmlExtensions.Setting.Gap"/>
+    <!-- ============================ Groups ========================== -->
+    <!-- ============================ Carpets ========================= -->
+                <li Class="XmlExtensions.Setting.Text">
+                    <text>Groups</text>
+                    <tKey>ks_flooringfloors_groups</tKey>
+                    <font>Medium</font>
+                    <anchor>Middle</anchor>
+                </li>
+                <li Class="XmlExtensions.Setting.GapLine"/>
+                <li Class="XmlExtensions.Setting.SetColor">
+                <color>(255,255,0)</color>
+                </li>
+                <li Class="XmlExtensions.Setting.Text">
+                    <text>Attention! Changing this setting will remove all carpets from your map upon restart!</text>
+                    <tKey>ks_flooringfloors_carpetattention</tKey>
+                    <anchor>Left</anchor>
+                </li>
+                <li Class="XmlExtensions.Setting.SetColor"/>
+                <li Class="XmlExtensions.Setting.Checkbox">
+                    <key>GroupCarpet</key>
+                    <label>Group carpets</label>
+                    <tKey>ks_flooringfloors_groupcarpet</tKey>
+                    <tooltip>Groups or ungroups all carpets.</tooltip>
+                    <tKeyTip>ks_flooringfloors_groupcarpettip</tKeyTip>
+                    <defaultValue>false</defaultValue>
+                </li>
+                <li Class="XmlExtensions.Setting.SetColor">
+                <color>(255,255,0)</color>
+                </li>
+                <li Class="XmlExtensions.Setting.Text">
+                    <text>Only ungrouped carpets can have a color pallete</text>
+                    <tKey>ks_flooringfloors_carpetattentiontwo</tKey>
+                    <anchor>Left</anchor>
+                </li>
+                <li Class="XmlExtensions.Setting.SetColor"/>
+    <!-- ============================ stone =========================== -->
+                <li Class="XmlExtensions.Setting.Text">
+                    <text>Stone Groups</text>
+                    <tKey>ks_flooringfloors_groupstone</tKey>
+                    <font>Medium</font>
+                    <anchor>Middle</anchor>
+                </li>
+                <li Class="XmlExtensions.Setting.GapLine"/>
+                <li Class="XmlExtensions.Setting.Checkbox">
+                    <key>GroupStoneSlabs</key>
+                    <label>Group stone slabs</label>
+                    <tKey>ks_flooringfloors_groupstoneslabs</tKey>
+                    <tooltip>Groups or ungroups Stone slabs variations.</tooltip>
+                    <tKeyTip>ks_flooringfloors_groupstoneslabstip</tKeyTip>
+                    <defaultValue>true</defaultValue>
+                </li>
+                <li Class="XmlExtensions.Setting.Checkbox">
+                    <key>GroupStoneRandom</key>
+                    <label>Group stone Random tiles</label>
+                    <tKey>ks_flooringfloors_groupstonerandom</tKey>
+                    <tooltip>Groups or ungroups stone Random tiles variations.</tooltip>
+                    <tKeyTip>ks_flooringfloors_groupstonerandomtip</tKeyTip>
+                    <defaultValue>true</defaultValue>
+                </li>
+                <li Class="XmlExtensions.Setting.Checkbox">
+                    <key>GroupStoneRandomLengths</key>
+                    <label>Group stone Random Lengths tiles</label>
+                    <tKey>ks_flooringfloors_groupstonerandomlengths</tKey>
+                    <tooltip>Groups or ungroups stone Random Lengths tiles variations.</tooltip>
+                    <tKeyTip>ks_flooringfloors_groupstonerandomlengthstip</tKeyTip>
+                    <defaultValue>true</defaultValue>
+                </li>
+                <li Class="XmlExtensions.Setting.Checkbox">
+                    <key>GroupStoneHexagon</key>
+                    <label>Group stone Hexagon tiles</label>
+                    <tKey>ks_flooringfloors_groupstonehexagon</tKey>
+                    <tooltip>Groups or ungroups stone Hexagon tiles variations.</tooltip>
+                    <tKeyTip>ks_flooringfloors_groupstonehexagontip</tKeyTip>
+                    <defaultValue>true</defaultValue>
+                </li>
+                <li Class="XmlExtensions.Setting.Checkbox">
+                    <key>GroupStoneGrid</key>
+                    <label>Group stone Grid tiles</label>
+                    <tooltip>Groups or ungroups stone Grid tiles variations.</tooltip>
+                    <tKeyTip>ks_flooringfloors_groupstonegridtip</tKeyTip>
+                    <defaultValue>true</defaultValue>
+                </li>
+                <li Class="XmlExtensions.Setting.Checkbox">
+                    <key>GroupStoneCrosshatch</key>
+                    <label>Group stone Crosshatch tiles</label>
+                    <tKey>ks_flooringfloors_groupstonecrosshatch</tKey>
+                    <tooltip>Groups or ungroups stone Crosshatch tiles variations.</tooltip>
+                    <tKeyTip>ks_flooringfloors_groupstonecrosshatchtip</tKeyTip>
+                    <defaultValue>true</defaultValue>
+                </li>
+                <li Class="XmlExtensions.Setting.Checkbox">
+                    <key>GroupStoneStaggered</key>
+                    <label>Group stone Staggered tiles</label>
+                    <tKey>ks_flooringfloors_groupstonestaggered</tKey>
+                    <tooltip>Groups or ungroups stone Staggered tiles variations.</tooltip>
+                    <tKeyTip>ks_flooringfloors_groupstonestaggeredtip</tKeyTip>
+                    <defaultValue>true</defaultValue>
+                </li>
+        </settings>
+    </XmlExtensions.SettingsMenuDef>
+</Defs>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- ================= Precious floor Bases ================= -->  
+
+  <TerrainDef Name="ksPrecBase" ParentName="FloorBase" Abstract="True" >
+    <renderPrecedence>240</renderPrecedence>
+    <description>Luxurious flooring made out of the finest, most precious materials. Clean, beautiful, but very slow to build and very expensive.</description>
+    <isPaintable>true</isPaintable>
+    <statBases>
+      <WorkToBuild>2800</WorkToBuild>
+      <Cleanliness>0.2</Cleanliness>
+      <CleaningTimeFactor>0.6</CleaningTimeFactor>
+      <Beauty>10</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <constructionSkillPrerequisite>10</constructionSkillPrerequisite>
+    <designatorDropdown>ksFloor_Precious</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef Name="ksPrecJadeBase" ParentName="ksPrecBase" Abstract="True" >
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>100</Jade>
+    </costList>
+    <researchPrerequisites>
+      <li>Stonecutting</li>
+    </researchPrerequisites>
+  </TerrainDef>
+
+  <TerrainDef Name="ksPrecSilverBase" ParentName="ksPrecBase" Abstract="True" >
+    <color>(164,164,164)</color>
+    <uiIconColor>(164,164,164)</uiIconColor>
+    <costList>
+      <Silver>200</Silver>
+    </costList>
+    <researchPrerequisites>
+      <li>Smithing</li>
+    </researchPrerequisites>	
+    <constructEffect>ConstructMetal</constructEffect>
+  </TerrainDef>
+
+  <TerrainDef Name="ksPrecGoldBase" ParentName="ksPrecBase" Abstract="True" >
+    <color>(187,175,86)</color>
+    <uiIconColor>(187,175,86)</uiIconColor>
+    <costList>
+      <Gold>200</Gold>
+    </costList>
+    <researchPrerequisites>
+      <li>Smithing</li>
+    </researchPrerequisites>	
+    <constructEffect>ConstructMetal</constructEffect>
+  </TerrainDef>
+
+  <!-- ================= Akri ================= -->      
+
+  <TerrainDef ParentName="ksPrecJadeBase">
+    <defName>KS_PreciousAkriJade</defName>
+    <label>jade akri tile</label>
+    <texturePath>Terrain/Surfaces/Precious/ksPrecAkri</texturePath>
+    <uiIconPath>Icons/Precious/ksPrecAkri</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksPrecSilverBase">
+    <defName>KS_PreciousAkriSilver</defName>
+    <label>silver akri tile</label>
+    <texturePath>Terrain/Surfaces/Precious/ksPrecAkri</texturePath>
+    <uiIconPath>Icons/Precious/ksPrecAkri</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksPrecGoldBase">
+    <defName>KS_PreciousAkriGold</defName>
+    <label>gold akri tile</label>
+    <texturePath>Terrain/Surfaces/Precious/ksPrecAkri</texturePath>
+    <uiIconPath>Icons/Precious/ksPrecAkri</uiIconPath>
+  </TerrainDef>
+  
+</Defs>

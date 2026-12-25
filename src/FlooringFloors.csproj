@@ -1,0 +1,14 @@
+<Project Sdk="SlavRim.ModSdk">
+
+	<PropertyGroup>
+		<ModName>FlooringFloors</ModName>
+		<RootNamespace>FlooringFloors</RootNamespace>
+		<PackageId>Sl4vP0weR.FlooringFloors</PackageId>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<!-- Provided at runtime by the Harmony mod (brrainz.harmony), so it is not shipped. -->
+		<PackageReference Include="Lib.Harmony" Version="2.3.3" ExcludeAssets="runtime" PrivateAssets="all" />
+	</ItemGroup>
+
+</Project>

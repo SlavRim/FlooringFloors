@@ -1,0 +1,533 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Epochs - Pottery</li>
+    </mods>
+
+  <match Class="PatchOperationAdd">
+    <xpath>/Defs</xpath>
+    <value>
+  
+  <!-- ==================== Stony ==================== -->  
+  <!-- ================= Stone Slabs ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSlabsBase">
+       <defName>KS_StoneSlabsFTclay</defName>
+       <label>clay M slab</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>4</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= Rough Slabs ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSlabsRoughBase">
+       <defName>KS_StoneSlabsRoughFTclay</defName>
+       <label>clay R slab</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>2</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= textured Slabs ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSlabsTexBase">
+       <defName>KS_StoneSlabsTexFTclay</defName>
+       <label>clay T slab</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>20</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomBase">
+       <defName>KS_StoneRandomFTclay</defName>
+       <label>clay random tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>4</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomMixedBase">
+       <defName>KS_StoneRandomMixedFTclay</defName>
+       <label>clay random M tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>4</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomRoughBase">
+       <defName>KS_StoneRandomRoughFTclay</defName>
+       <label>clay random R tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>2</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomRoughMixedBase">
+       <defName>KS_StoneRandomRoughMixedFTclay</defName>
+       <label>clay random R M tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>2</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random lengths tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsBase">
+       <defName>KS_StoneRandomLengthsFTclay</defName>
+       <label>clay random lengths tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>4</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random lengths Mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsMixedBase">
+       <defName>KS_StoneRandomLengthsMixedFTclay</defName>
+       <label>clay random lengths M tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>4</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= random lengths Rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsRoughBase">
+       <defName>KS_StoneRandomLengthsRoughFTclay</defName>
+       <label>clay random lengths R tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>2</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- =============== random lengths Rough Mixed tile =============== -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsRoughMixedBase">
+       <defName>KS_StoneRandomLengthsRoughMixedFTclay</defName>
+       <label>clay random lengths R M tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>2</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= herringbone tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHerringboneBase">
+       <defName>KS_StoneHerringboneFTclay</defName>
+       <label>clay herringbone tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>4</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= pinwheel tile ================= -->  
+
+	    <TerrainDef ParentName="ksStonePinwheelBase">
+       <defName>KS_StonePinwheelFTclay</defName>
+       <label>clay pinwheel tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>4</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= hexagon tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonBase">
+       <defName>KS_StoneHexagonFTclay</defName>
+       <label>clay hexagon tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>4</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= hexagon mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonMixedBase">
+       <defName>KS_StoneHexagonMixedFTclay</defName>
+       <label>clay hexagon M tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>4</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= hexagon rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonRoughBase">
+       <defName>KS_StoneHexagonRoughFTclay</defName>
+       <label>clay hexagon R tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>2</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= hexagon rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonRoughMixedBase">
+       <defName>KS_StoneHexagonRoughMixedFTclay</defName>
+       <label>clay hexagon R M tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>2</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= braided octagon tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneBraidedOctagonBase">
+       <defName>KS_StoneBraidedOctagonFTclay</defName>
+       <label>clay braided octagon tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>15</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= braided tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_CStoneBraidedFTclay</defName>
+       <label>clay C braided tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>10</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_IStoneBraidedFTclay</defName>
+       <label>clay I braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidI</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidI</uiIconPath>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>10</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_HStoneBraidedFTclay</defName>
+       <label>clay H braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidH</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidH</uiIconPath>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>10</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_VStoneBraidedFTclay</defName>
+       <label>clay V braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidV</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidV</uiIconPath>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>10</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= basket weave tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneBasketWeaveBase">
+       <defName>KS_StoneBasketWeaveFTclay</defName>
+       <label>clay basket weave tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>4</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= ribbon paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRibbonBase">
+       <defName>KS_StoneRibbonFTclay</defName>
+       <label>clay ribbon paving</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>4</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= octasquare tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneOctasquareBase">
+       <defName>KS_StoneOctasquareFTclay</defName>
+       <label>clay octasquare tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>4</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= windowpane tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneWindowpaneBase">
+       <defName>KS_StoneWindowpaneFTclay</defName>
+       <label>clay windowpane tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>20</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+  
+  <!-- ================= grid tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneGridSimpleBase">
+       <defName>KS_StoneGridSimpleFTclay</defName>
+       <label>clay grid tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>4</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= grid mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSimpleMosaicBase">
+       <defName>KS_StoneSimpleMosaicFTclay</defName>
+       <label>clay grid M tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>4</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= tiny grid mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneTinySimpleMosaicBase">
+       <defName>KS_StoneTinySimpleMosaicFTclay</defName>
+       <label>clay tiny grid M tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>4</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= rough grid tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneGridRoughBase">
+       <defName>KS_StoneGridRoughFTclay</defName>
+       <label>clay grid R tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>2</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchBase">
+       <defName>KS_StoneCrosshatchFTclay</defName>
+       <label>clay crosshatch tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>4</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchMixedBase">
+       <defName>KS_StoneCrosshatchMixedFTclay</defName>
+       <label>clay crosshatch M tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>4</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchRoughBase">
+       <defName>KS_StoneCrosshatchRoughFTclay</defName>
+       <label>clay crosshatch R tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>2</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchRoughMixedBase">
+       <defName>KS_StoneCrosshatchRoughMixedFTclay</defName>
+       <label>clay crosshatch R M tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>2</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= staggered tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredBase">
+       <defName>KS_StoneStaggeredFTclay</defName>
+       <label>clay staggered tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>4</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= staggered mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredMixedBase">
+       <defName>KS_StoneStaggeredMixedFTclay</defName>
+       <label>clay staggered M tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>4</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= staggered Rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredRoughBase">
+       <defName>KS_StoneStaggeredRoughFTclay</defName>
+       <label>clay staggered R tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>2</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= staggered Rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredRoughMixedBase">
+       <defName>KS_StoneStaggeredRoughMixedFTclay</defName>
+       <label>clay staggered R M tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>2</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= double diamond tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneDoubleDiamondBase">
+       <defName>KS_StoneDoubleDiamondFTclay</defName>
+       <label>clay double diamond tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>20</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= fishscale paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneFishScaleBase">
+       <defName>KS_StoneFishScaleFTclay</defName>
+       <label>clay fishscale paving</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>4</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= circular paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCircularRoughBase">
+       <defName>KS_StoneCircularRoughFTclay</defName>
+       <label>clay circular paving</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>4</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= gravel paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneGravelBase">
+       <defName>KS_StoneGravelFTclay</defName>
+       <label>clay gravel paving</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>2</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+
+  <!-- ================= checkered tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneChequeredBase">
+       <defName>KS_StoneChequeredFTclay</defName>
+       <label>clay checkered tile</label>
+       <color>(130, 89, 67)</color>
+       <uiIconColor>(130, 89, 67)</uiIconColor>
+       <costList>
+         <DV_ClayBricks>20</DV_ClayBricks>
+       </costList>
+	    </TerrainDef>
+	</value>
+  </match>
+  </Operation>
+
+</Patch>

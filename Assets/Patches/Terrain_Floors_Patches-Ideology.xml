@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <!-- ================= Add style ================= -->   
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Ideology</li>
+    </mods>
+
+    <match Class="PatchOperationSequence">
+    <operations>
+
+    <li Class="PatchOperationAdd">
+      <xpath>Defs/TerrainDef[@Name="ksStoneHexagonBase"]</xpath>
+      <value>
+       <dominantStyleCategory>Techist</dominantStyleCategory>
+      </value>
+    </li>
+    <li Class="PatchOperationAdd">
+      <xpath>Defs/TerrainDef[@Name="ksStoneHexagonBase"]/statBases</xpath>
+      <value>
+       <StyleDominance>1</StyleDominance>
+      </value>
+    </li>
+
+    <li Class="PatchOperationAdd">
+      <xpath>Defs/TerrainDef[@Name="ksMetalSpacerBase"]</xpath>
+      <value>
+       <dominantStyleCategory>Techist</dominantStyleCategory>
+      </value>
+    </li>
+    <li Class="PatchOperationAdd">
+      <xpath>Defs/TerrainDef[@Name="ksMetalSpacerBase"]/statBases</xpath>
+      <value>
+       <StyleDominance>1</StyleDominance>
+      </value>
+    </li>
+
+    </operations>
+    </match>
+    </Operation>
+
+</Patch>

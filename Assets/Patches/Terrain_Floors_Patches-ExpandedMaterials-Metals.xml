@@ -1,0 +1,925 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch> 
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Expanded Materials - Metals</li>
+    </mods>
+  <match Class="PatchOperationAdd">
+    <xpath>/Defs</xpath>
+    <value>
+
+  <!-- ================= Metallic ================= -->  
+
+  <TerrainDef Name="ksMetalIndEMCopperBase" ParentName="ksMetalIndBase" Abstract="True" >
+    <description>For a distinctive, vintage and enigmatic look, copper plates look quite good. They are quick to clean and get a bonus to cleanliness.</description>
+    <color>(0.65, 0.38, 0.25)</color>
+    <uiIconColor>(0.65, 0.38, 0.25)</uiIconColor>
+    <statBases>
+      <Beauty>1</Beauty>
+      <Cleanliness>0.2</Cleanliness>
+      <CleaningTimeFactor>0.6</CleaningTimeFactor>
+    </statBases>
+    <costList>
+      <EM_Copper>70</EM_Copper>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef Name="ksMetalIndEMBronzeBase" ParentName="ksMetalIndBase" Abstract="True" >
+    <description>For a neat, elegant and royal look, bronze plates are beautiful and made from a not so expensive material. They are quick to clean and get a bonus to cleanliness.</description>
+    <color>(0.69, 0.54, 0.39)</color>
+    <uiIconColor>(0.69, 0.54, 0.39)</uiIconColor>
+    <statBases>
+      <Beauty>2</Beauty>
+      <Cleanliness>0.2</Cleanliness>
+      <CleaningTimeFactor>0.6</CleaningTimeFactor>
+    </statBases>
+    <costList>
+      <EM_Bronze>7</EM_Bronze>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <TerrainDef Name="ksMetalIndEMIronBase" ParentName="ksMetalIndBase" Abstract="True" >
+    <description>For a medieval, classic and vintage look, iron plates look average but made from a common material. They are quick to clean and get a bonus to cleanliness.</description>
+    <color>(143, 123, 109)</color>
+    <uiIconColor>(143, 123, 109)</uiIconColor>
+    <statBases>
+      <Beauty>0</Beauty>	 
+    </statBases>
+    <costList>
+      <EM_Iron>7</EM_Iron>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef Name="ksMetalIndEMStainlessSteelBase" ParentName="ksMetalIndBase" Abstract="True" >
+    <description>For a futuristic, spacer and clean look, stainless steel plates look quite good. They are quick to clean and get a bonus to cleanliness.</description>
+    <color>(111,124,145)</color>
+    <uiIconColor>(111,124,145)</uiIconColor>
+    <statBases>
+      <Beauty>1</Beauty>
+      <Cleanliness>0.8</Cleanliness>
+      <CleaningTimeFactor>0.5</CleaningTimeFactor>
+    </statBases>
+    <costList>
+      <EM_StainlessSteel>7</EM_StainlessSteel>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <TerrainDef Name="ksMetalIndEMTitaniumBase" ParentName="ksMetalIndBase" Abstract="True" >
+    <description>For a griddy, industrial and dark look, titanium plates look quite good. They are quick to clean and get a bonus to cleanliness.</description>
+    <color>(58,58,58)</color>
+    <uiIconColor>(58,58,58)</uiIconColor>
+    <statBases>
+      <Beauty>1</Beauty>	 
+    </statBases>
+    <costList>
+      <EM_Titanium>7</EM_Titanium>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef Name="ksMetalSpacerEMCopperBase" ParentName="ksMetalSpacerBase" Abstract="True" >
+    <description>For a distinctive, vintage and enigmatic look, copper tiles look quite good. They are quick to clean and get a bonus to cleanliness.</description>
+    <color>(0.65, 0.38, 0.25)</color>
+    <uiIconColor>(0.65, 0.38, 0.25)</uiIconColor>
+    <statBases>
+      <Beauty>1</Beauty>
+      <Cleanliness>0.2</Cleanliness>
+      <CleaningTimeFactor>0.6</CleaningTimeFactor>
+    </statBases>
+    <costList>
+      <EM_Copper>100</EM_Copper>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef Name="ksMetalSpacerEMBronzeBase" ParentName="ksMetalSpacerBase" Abstract="True" >
+    <description>For a neat, elegant and royal look, bronze tiles are beautiful and made from a not so expensive material. They are quick to clean and get a bonus to cleanliness.</description>
+    <color>(0.69, 0.54, 0.39)</color>
+    <uiIconColor>(0.69, 0.54, 0.39)</uiIconColor>
+    <statBases>
+      <Beauty>2</Beauty>
+      <Cleanliness>0.2</Cleanliness>
+      <CleaningTimeFactor>0.6</CleaningTimeFactor>
+    </statBases>
+    <costList>
+      <EM_Bronze>10</EM_Bronze>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <TerrainDef Name="ksMetalSpacerEMIronBase" ParentName="ksMetalSpacerBase" Abstract="True" >
+    <description>For a medieval, classic and vintage look, iron tiles look average but made from a common material. They are quick to clean and get a bonus to cleanliness.</description>
+    <color>(143, 123, 109)</color>
+    <uiIconColor>(143, 123, 109)</uiIconColor>
+    <statBases>
+      <Beauty>0</Beauty>	 
+    </statBases>
+    <costList>
+      <EM_Iron>10</EM_Iron>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef Name="ksMetalSpacerEMStainlessSteelBase" ParentName="ksMetalSpacerBase" Abstract="True" >
+    <description>For a futuristic, spacer and clean look, stainless steel tiles look quite good. They are quick to clean and get a bonus to cleanliness.</description>
+    <color>(111,124,145)</color>
+    <uiIconColor>(111,124,145)</uiIconColor>
+    <statBases>
+      <Beauty>1</Beauty>
+      <Cleanliness>0.8</Cleanliness>
+      <CleaningTimeFactor>0.5</CleaningTimeFactor>
+    </statBases>
+    <costList>
+      <EM_StainlessSteel>10</EM_StainlessSteel>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <TerrainDef Name="ksMetalSpacerEMTitaniumBase" ParentName="ksMetalSpacerBase" Abstract="True" >
+    <description>For a griddy, industrial and dark look, titanium tiles look quite good. They are quick to clean and get a bonus to cleanliness.</description>
+    <color>(58,58,58)</color>
+    <uiIconColor>(58,58,58)</uiIconColor>
+    <statBases>
+      <Beauty>1</Beauty>	 
+    </statBases>
+    <costList>
+      <EM_Titanium>10</EM_Titanium>
+    </costList>
+  </TerrainDef>
+
+  <!-- ==================== Industrial ==================== -->
+  <!-- ================= metal plate ================= -->   
+
+  <TerrainDef ParentName="ksMetalIndEMCopperBase">
+    <defName>KS_MetalIndustrialEMCopper</defName>
+    <label>copper plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile2</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile2</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMBronzeBase">
+    <defName>KS_MetalIndustrialEMBronze</defName>
+    <label>bronze plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile2</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile2</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMIronBase">
+    <defName>KS_MetalIndustrialEMIron</defName>
+    <label>iron plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile2</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile2</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMStainlessSteelBase">
+    <defName>KS_MetalIndustrialEMStainlessSteel</defName>
+    <label>stainless steel plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile2</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile2</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMTitaniumBase">
+    <defName>KS_MetalIndustrialEMTitanium</defName>
+    <label>titanium plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile2</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile2</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= polished plate ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndEMCopperBase">
+    <defName>KS_MetalPolishedEMCopper</defName>
+    <label>copper polished plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile13</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile13</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMBronzeBase">
+    <defName>KS_MetalPolishedEMBronze</defName>
+    <label>bronze polished plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile13</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile13</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMIronBase">
+    <defName>KS_MetalPolishedEMIron</defName>
+    <label>iron polished plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile13</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile13</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMStainlessSteelBase">
+    <defName>KS_MetalPolishedEMStainlessSteel</defName>
+    <label>stainless steel polished plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile13</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile13</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMTitaniumBase">
+    <defName>KS_MetalPolishedEMTitanium</defName>
+    <label>titanium polished plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile13</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile13</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= grate ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndEMCopperBase">
+    <defName>KS_MetalGrateEMCopper</defName>
+    <label>copper grate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile11</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile11</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMBronzeBase">
+    <defName>KS_MetalGrateEMBronze</defName>
+    <label>bronze grate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile11</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile11</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMIronBase">
+    <defName>KS_MetalGrateEMIron</defName>
+    <label>iron grate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile11</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile11</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMStainlessSteelBase">
+    <defName>KS_MetalGrateEMStainlessSteel</defName>
+    <label>stainless steel grate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile11</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile11</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMTitaniumBase">
+    <defName>KS_MetalGrateEMTitanium</defName>
+    <label>titanium grate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile11</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile11</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= grate plate ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndEMCopperBase">
+    <defName>KS_MetalGratePlateEMCopper</defName>
+    <label>copper grate plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile12</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile12</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMBronzeBase">
+    <defName>KS_MetalGratePlateEMBronze</defName>
+    <label>bronze grate plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile12</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile12</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMIronBase">
+    <defName>KS_MetalGratePanelEMIron</defName>
+    <label>iron grate plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile12</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile12</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMStainlessSteelBase">
+    <defName>KS_MetalGratePlateEMStainlessSteel</defName>
+    <label>stainless steel grate plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile12</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile12</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMTitaniumBase">
+    <defName>KS_MetalGratePlateEMTitanium</defName>
+    <label>titanium grate plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile12</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile12</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= hexa grate plate ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndEMCopperBase">
+    <defName>KS_MetalHexaGrateEMCopper</defName>
+    <label>copper hexa grate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile3</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile3</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMBronzeBase">
+    <defName>KS_MetalHexaGrateEMBronze</defName>
+    <label>bronze hexa grate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile3</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile3</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMIronBase">
+    <defName>KS_MetalHexaGrateEMIron</defName>
+    <label>iron hexa grate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile3</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile3</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMStainlessSteelBase">
+    <defName>KS_MetalHexaGrateEMStainlessSteel</defName>
+    <label>stainless steel hexa grate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile3</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile3</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMTitaniumBase">
+    <defName>KS_MetalHexaGrateEMTitanium</defName>
+    <label>titanium hexa grate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile3</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile3</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= vent plate ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndEMCopperBase">
+    <defName>KS_MetalVentEMCopper</defName>
+    <label>copper vent plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile14</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile14</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMBronzeBase">
+    <defName>KS_MetalVentEMBronze</defName>
+    <label>bronze vent plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile14</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile14</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMIronBase">
+    <defName>KS_MetalVentEMIron</defName>
+    <label>iron vent plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile14</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile14</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMStainlessSteelBase">
+    <defName>KS_MetalVentEMStainlessSteel</defName>
+    <label>stainless steel vent plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile14</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile14</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMCopperBase">
+    <defName>KS_MetalVentEMCopper</defName>
+    <label>copper vent plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile14</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile14</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMBronzeBase">
+    <defName>KS_MetalVentEMBronze</defName>
+    <label>bronze vent plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile14</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile14</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMIronBase">
+    <defName>KS_MetalVentEMIron</defName>
+    <label>iron vent plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile14</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile14</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMTitaniumBase">
+    <defName>KS_MetalVentEMTitanium</defName>
+    <label>titanium vent plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile14</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile14</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= tread sheet ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndEMCopperBase">
+    <defName>KS_MetalTreadEMCopper</defName>
+    <label>copper tread sheet</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile5</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile5</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMBronzeBase">
+    <defName>KS_MetalTreadEMBronze</defName>
+    <label>bronze tread sheet</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile5</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile5</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMIronBase">
+    <defName>KS_MetalTreadEMIron</defName>
+    <label>iron tread sheet</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile5</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile5</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMStainlessSteelBase">
+    <defName>KS_MetalTreadEMStainlessSteel</defName>
+    <label>stainless steel tread sheet</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile5</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile5</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMTitaniumBase">
+    <defName>KS_MetalTreadEMTitanium</defName>
+    <label>titanium tread sheet</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile5</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile5</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= cross tread plate ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndEMCopperBase">
+    <defName>KS_MetalCrossTreadEMCopper</defName>
+    <label>copper cross tread plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile4</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile4</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMBronzeBase">
+    <defName>KS_MetalCrossTreadEMBronze</defName>
+    <label>bronze cross tread plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile4</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile4</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMIronBase">
+    <defName>KS_MetalCrossTreadEMIron</defName>
+    <label>iron cross tread plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile4</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile4</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMStainlessSteelBase">
+    <defName>KS_MetalCrossTreadEMStainlessSteel</defName>
+    <label>stainless steel cross tread plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile4</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile4</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMTitaniumBase">
+    <defName>KS_MetalCrossTreadEMTitanium</defName>
+    <label>titanium cross tread plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile4</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile4</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= pad plate ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndEMCopperBase">
+    <defName>KS_MetalPadEMCopper</defName>
+    <label>copper pad plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile20</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile20</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMBronzeBase">
+    <defName>KS_MetalPadEMBronze</defName>
+    <label>bronze pad plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile20</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile20</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMIronBase">
+    <defName>KS_MetalPadEMIron</defName>
+    <label>iron pad plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile20</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile20</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMStainlessSteelBase">
+    <defName>KS_MetalPadEMStainlessSteel</defName>
+    <label>stainless steel pad plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile20</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile20</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMTitaniumBase">
+    <defName>KS_MetalPadEMTitanium</defName>
+    <label>titanium pad plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile20</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile20</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= framed pad plate ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndEMCopperBase">
+    <defName>KS_MetalFramedPadEMCopper</defName>
+    <label>copper framed pad plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile8</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile8</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMBronzeBase">
+    <defName>KS_MetalFramedPadEMBronze</defName>
+    <label>bronze framed pad plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile8</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile8</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMIronBase">
+    <defName>KS_MetalFramedPadEMIron</defName>
+    <label>iron framed pad plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile8</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile8</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMStainlessSteelBase">
+    <defName>KS_MetalFramedPadEMStainlessSteel</defName>
+    <label>stainless steel framed pad plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile8</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile8</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalIndEMTitaniumBase">
+    <defName>KS_MetalFramedPadEMTitanium</defName>
+    <label>titanium framed pad plate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile8</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile8</uiIconPath>
+  </TerrainDef>
+
+  <!-- ======================= Spacer ======================= -->  
+  <!-- ================= metal framed tile ================= -->   
+
+  <TerrainDef ParentName="ksMetalSpacerEMCopperBase">
+    <defName>KS_MetalFramedEMCopper</defName>
+    <label>copper framed tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMBronzeBase">
+    <defName>KS_MetalFramedEMBronze</defName>
+    <label>bronze framed tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMIronBase">
+    <defName>KS_MetalFramedEMIron</defName>
+    <label>iron framed tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMStainlessSteelBase">
+    <defName>KS_MetalFramedEMStainlessSteel</defName>
+    <label>stainless steel framed tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMTitaniumBase">
+    <defName>KS_MetalFramedEMTitanium</defName>
+    <label>titanium framed tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= arx tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalSpacerEMCopperBase">
+    <defName>KS_MetalArxEMCopper</defName>
+    <label>copper arx tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile19</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile19</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMBronzeBase">
+    <defName>KS_MetalArxEMBronze</defName>
+    <label>bronze arx tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile19</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile19</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMIronBase">
+    <defName>KS_MetalArxEMIron</defName>
+    <label>iron arx tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile19</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile19</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMStainlessSteelBase">
+    <defName>KS_MetalArxEMStainlessSteel</defName>
+    <label>stainless steel arx tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile19</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile19</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMTitaniumBase">
+    <defName>KS_MetalArxEMTitanium</defName>
+    <label>titanium arx tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile19</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile19</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= durus tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalSpacerEMCopperBase">
+    <defName>KS_MetalDurusEMCopper</defName>
+    <label>copper durus tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile7</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile7</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMBronzeBase">
+    <defName>KS_MetalDurusEMBronze</defName>
+    <label>bronze durus tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile7</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile7</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMIronBase">
+    <defName>KS_MetalDovaEMIron</defName>
+    <label>iron durus tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile7</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile7</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMStainlessSteelBase">
+    <defName>KS_MetalDurusEMStainlessSteel</defName>
+    <label>stainless steel durus tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile7</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile7</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMTitaniumBase">
+    <defName>KS_MetalDurusEMTitanium</defName>
+    <label>titanium durus tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile7</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile7</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= digital tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalSpacerEMCopperBase">
+    <defName>KS_MetalDigitalEMCopper</defName>
+    <label>copper digital tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile16</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile16</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMBronzeBase">
+    <defName>KS_MetalDigitalEMBronze</defName>
+    <label>bronze digital tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile16</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile16</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMIronBase">
+    <defName>KS_MetalDigitalEMIron</defName>
+    <label>iron digital tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile16</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile16</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMStainlessSteelBase">
+    <defName>KS_MetalDigitalEMStainlessSteel</defName>
+    <label>stainless steel digital tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile16</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile16</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMTitaniumBase">
+    <defName>KS_MetalDigitalEMTitanium</defName>
+    <label>titanium digital tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile16</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile16</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= exo tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalSpacerEMCopperBase">
+    <defName>KS_MetalExoEMCopper</defName>
+    <label>copper exo tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile10</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile10</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMBronzeBase">
+    <defName>KS_MetalExoEMBronze</defName>
+    <label>bronze exo tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile10</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile10</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMIronBase">
+    <defName>KS_MetalExoEMIron</defName>
+    <label>iron exo tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile10</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile10</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMStainlessSteelBase">
+    <defName>KS_MetalExoEMStainlessSteel</defName>
+    <label>stainless steel exo tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile10</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile10</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMTitaniumBase">
+    <defName>KS_MetalExoEMTitanium</defName>
+    <label>titanium exo tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile10</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile10</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= modular tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalSpacerEMCopperBase">
+    <defName>KS_MetalModularEMCopper</defName>
+    <label>copper modular tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile6</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile6</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMBronzeBase">
+    <defName>KS_MetalModularEMBronze</defName>
+    <label>bronze modular tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile6</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile6</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMIronBase">
+    <defName>KS_MetalModularEMIron</defName>
+    <label>iron modular tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile6</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile6</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMStainlessSteelBase">
+    <defName>KS_MetalModularEMStainlessSteel</defName>
+    <label>stainless steel modular tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile6</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile6</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMTitaniumBase">
+    <defName>KS_MetalModularEMTitanium</defName>
+    <label>titanium modular tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile6</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile6</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= novis tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalSpacerEMCopperBase">
+    <defName>KS_MetalNovisEMCopper</defName>
+    <label>copper novis tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile9</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile9</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMBronzeBase">
+    <defName>KS_MetalNovisEMBronze</defName>
+    <label>bronze novis tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile9</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile9</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMIronBase">
+    <defName>KS_MetalNovisEMIron</defName>
+    <label>iron novis tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile9</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile9</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMStainlessSteelBase">
+    <defName>KS_MetalNovisEMStainlessSteel</defName>
+    <label>stainless steel novis tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile9</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile9</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMTitaniumBase">
+    <defName>KS_MetalNovisEMTitanium</defName>
+    <label>titanium novis tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile9</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile9</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= trigon tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalSpacerEMCopperBase">
+    <defName>KS_MetalTrigonEMCopper</defName>
+    <label>copper trigon tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile15</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile15</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMBronzeBase">
+    <defName>KS_MetalTrigonEMBronze</defName>
+    <label>bronze trigon tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile15</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile15</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMIronBase">
+    <defName>KS_MetalTrigonEMIron</defName>
+    <label>iron trigon tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile15</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile15</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMStainlessSteelBase">
+    <defName>KS_MetalTrigonEMStainlessSteel</defName>
+    <label>stainless steel trigon tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile15</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile15</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMTitaniumBase">
+    <defName>KS_MetalTrigonEMTitanium</defName>
+    <label>titanium trigon tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile15</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile15</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= spatium tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalSpacerEMCopperBase">
+    <defName>KS_MetalSpatiumEMCopper</defName>
+    <label>copper spatium tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile17</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile17</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMBronzeBase">
+    <defName>KS_MetalSpatiumEMBronze</defName>
+    <label>bronze spatium tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile17</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile17</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMIronBase">
+    <defName>KS_MetalSpatiumEMIron</defName>
+    <label>iron spatium tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile17</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile17</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMStainlessSteelBase">
+    <defName>KS_MetalSpatiumEMStainlessSteel</defName>
+    <label>stainless steel spatium tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile17</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile17</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMTitaniumBase">
+    <defName>KS_MetalSpatiumEMTitanium</defName>
+    <label>titanium spatium tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile17</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile17</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= locus tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalSpacerEMCopperBase">
+    <defName>KS_MetalLocusEMCopper</defName>
+    <label>copper locus tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile18</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile18</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMBronzeBase">
+    <defName>KS_MetalLocusEMBronze</defName>
+    <label>bronze locus tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile18</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile18</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMIronBase">
+    <defName>KS_MetalLocusEMIron</defName>
+    <label>iron locus tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile18</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile18</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMStainlessSteelBase">
+    <defName>KS_MetalLocusEMStainlessSteel</defName>
+    <label>stainless steel locus tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile18</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile18</uiIconPath>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksMetalSpacerEMTitaniumBase">
+    <defName>KS_MetalLocusEMTitanium</defName>
+    <label>titanium locus tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile18</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile18</uiIconPath>
+  </TerrainDef>
+
+    </value>
+  </match>
+  </Operation>
+
+</Patch>

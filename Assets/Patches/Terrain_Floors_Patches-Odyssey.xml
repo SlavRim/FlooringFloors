@@ -1,0 +1,1235 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <!-- ================= Stony ================= -->   
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Odyssey</li>
+    </mods>
+  <match Class="PatchOperationAdd">
+    <xpath>/Defs</xpath>
+    <value>
+
+  <!-- ================= Stone Slabs ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSlabsBase">
+       <defName>KS_StoneSlabsVacstone</defName>
+       <label>vacstone slab</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>4</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneSlabsBase">
+    <defName>KS_StoneSlabsObsidian</defName>
+    <label>obsidian slab</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>  
+
+  <!-- ================= Rough Slabs ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSlabsRoughBase">
+       <defName>KS_StoneSlabsRoughVacstone</defName>
+       <label>vacstone R slab</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>2</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneSlabsRoughBase">
+    <defName>KS_StoneSlabsRoughObsidian</defName>
+    <label>obsidian R slab</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>8</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>2</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= textured Slabs ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSlabsTexBase">
+       <defName>KS_StoneSlabsTexVacstone</defName>
+       <label>vacstone T slab</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>20</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneSlabsTexBase">
+    <defName>KS_StoneSlabsTexObsidian</defName>
+    <label>obsidian T slab</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>30</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>  
+
+  <!-- ================= random tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomBase">
+       <defName>KS_StoneRandomVacstone</defName>
+       <label>vacstone random tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>4</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneRandomBase">
+    <defName>KS_StoneRandomObsidian</defName>
+    <label>obsidian random tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+      </TerrainDef>
+
+  <!-- ================= random mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomMixedBase">
+       <defName>KS_StoneRandomMixedVacstone</defName>
+       <label>vacstone random M tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>4</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneRandomMixedBase">
+    <defName>KS_StoneRandomMixedObsidian</defName>
+    <label>obsidian random M tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+      </TerrainDef>
+
+  <!-- ================= random rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomRoughBase">
+       <defName>KS_StoneRandomRoughVacstone</defName>
+       <label>vacstone random R tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>2</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneRandomRoughBase">
+    <defName>KS_StoneRandomRoughObsidian</defName>
+    <label>obsidian random R tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>6</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>2</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+      </TerrainDef>
+
+  <!-- ================= random rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomRoughMixedBase">
+       <defName>KS_StoneRandomRoughMixedVacstone</defName>
+       <label>vacstone random R M tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>2</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneRandomRoughMixedBase">
+    <defName>KS_StoneRandomRoughMixedObsidian</defName>
+    <label>obsidian random R M tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>6</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>2</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+      </TerrainDef>
+
+  <!-- ================= random lengths tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsBase">
+       <defName>KS_StoneRandomLengthsVacstone</defName>
+       <label>vacstone random lengths tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>4</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneRandomLengthsBase">
+    <defName>KS_StoneRandomLengthsObsidian</defName>
+    <label>obsidian random lengths tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= random lengths mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsMixedBase">
+       <defName>KS_StoneRandomLengthsMixedVacstone</defName>
+       <label>vacstone random lengths M tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>4</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneRandomLengthsBase">
+    <defName>KS_StoneRandomLengthsObsidian</defName>
+    <label>obsidian random lengths M tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= random lengths rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsRoughBase">
+       <defName>KS_StoneRandomLengthsRoughVacstone</defName>
+       <label>vacstone random lengths R tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>2</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneRandomLengthsRoughBase">
+    <defName>KS_StoneRandomLengthsRoughObsidian</defName>
+    <label>obsidian random lengths R tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>6</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>2</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= random lengths rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsRoughMixedBase">
+       <defName>KS_StoneRandomLengthsRoughMixedVacstone</defName>
+       <label>vacstone random lengths R M tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>2</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneRandomLengthsRoughMixedBase">
+    <defName>KS_StoneRandomLengthsRoughMixedObsidian</defName>
+    <label>obsidian random lengths R M tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>6</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>2</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= herringbone tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHerringboneBase">
+       <defName>KS_StoneHerringboneVacstone</defName>
+       <label>vacstone herringbone tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>4</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneHerringboneBase">
+    <defName>KS_StoneHerringboneObsidian</defName>
+    <label>obsidian herringbone tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= pinwheel tile ================= -->  
+
+	    <TerrainDef ParentName="ksStonePinwheelBase">
+       <defName>KS_StonePinwheelVacstone</defName>
+       <label>vacstone pinwheel tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>4</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStonePinwheelBase">
+    <defName>KS_StonePinwheelObsidian</defName>
+    <label>obsidian pinwheel tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= hexagon tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonBase">
+       <defName>KS_StoneHexagonVacstone</defName>
+       <label>vacstone hexagon tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>4</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneHexagonBase">
+    <defName>KS_StoneHexagonObsidian</defName>
+    <label>obsidian hexagon tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= hexagon mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonMixedBase">
+       <defName>KS_StoneHexagonMixedVacstone</defName>
+       <label>vacstone hexagon M tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>4</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneHexagonMixedBase">
+    <defName>KS_StoneHexagonMixedObsidian</defName>
+    <label>obsidian hexagon M tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= hexagon rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonRoughBase">
+       <defName>KS_StoneHexagonRoughVacstone</defName>
+       <label>vacstone hexagon R tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>2</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneHexagonRoughBase">
+    <defName>KS_StoneHexagonRoughObsidian</defName>
+    <label>obsidian hexagon R tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>6</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>2</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= hexagon rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonRoughMixedBase">
+       <defName>KS_StoneHexagonRoughMixedVacstone</defName>
+       <label>vacstone hexagon R M tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>2</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneHexagonRoughMixedBase">
+    <defName>KS_StoneHexagonRoughMixedObsidian</defName>
+    <label>obsidian hexagon R M tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>6</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>2</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= braided octagon tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneBraidedOctagonBase">
+       <defName>KS_StoneBraidedOctagonVacstone</defName>
+       <label>vacstone braided octagon tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>15</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneBraidedOctagonBase">
+    <defName>KS_StoneBraidedOctagonObsidian</defName>
+    <label>obsidian braided octagon tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+  </TerrainDef>
+
+  <!-- ================= braided tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_CStoneBraidedVacstone</defName>
+       <label>vacstone C braided tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>10</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_IStoneBraidedVacstone</defName>
+       <label>vacstone I braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidI</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidI</uiIconPath>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>10</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_HStoneBraidedVacstone</defName>
+       <label>vacstone H braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidH</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidH</uiIconPath>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>10</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_VStoneBraidedVacstone</defName>
+       <label>vacstone V braided tile</label>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidV</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidV</uiIconPath>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>10</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_CStoneBraidedObsidian</defName>
+    <label>obsidian C braided tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_IStoneBraidedObsidian</defName>
+    <label>obsidian I braided tile</label>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidI</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidI</uiIconPath>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_HStoneBraidedObsidian</defName>
+    <label>obsidian H braided tile</label>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidH</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidH</uiIconPath>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_VStoneBraidedObsidian</defName>
+    <label>obsidian V braided tile</label>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidV</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidV</uiIconPath>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+  </TerrainDef>
+
+  <!-- ================= basket weave tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneBasketWeaveBase">
+       <defName>KS_StoneBasketWeaveVacstone</defName>
+       <label>vacstone basket weave tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>4</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneBasketWeaveBase">
+    <defName>KS_StoneBasketWeaveObsidian</defName>
+    <label>obsidian basket weave tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= ribbon paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRibbonBase">
+       <defName>KS_StoneRibbonVacstone</defName>
+       <label>vacstone ribbon paving</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>4</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneRibbonBase">
+    <defName>KS_StoneRibbonObsidian</defName>
+    <label>obsidian ribbon paving</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= octasquare tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneOctasquareBase">
+       <defName>KS_StoneOctasquareVacstone</defName>
+       <label>vacstone octasquare tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>4</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneOctasquareBase">
+    <defName>KS_StoneOctasquareObsidian</defName>
+    <label>obsidian octasquare tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= windowpane tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneWindowpaneBase">
+       <defName>KS_StoneWindowpaneVacstone</defName>
+       <label>vacstone windowpane tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>20</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneWindowpaneBase">
+    <defName>KS_StoneWindowpaneObsidian</defName>
+    <label>obsidian windowpane tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>30</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+  
+  <!-- ================= grid tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneGridSimpleBase">
+       <defName>KS_StoneGridSimpleVacstone</defName>
+       <label>vacstone grid tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>4</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneGridSimpleBase">
+    <defName>KS_StoneGridSimpleObsidian</defName>
+    <label>obsidian grid tile tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= grid mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSimpleMosaicBase">
+       <defName>KS_StoneSimpleMosaicVacstone</defName>
+       <label>vacstone grid M tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>4</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneSimpleMosaicBase">
+    <defName>KS_StoneSimpleMosaicObsidian</defName>
+    <label>obsidian grid M tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= tiny grid mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneTinySimpleMosaicBase">
+       <defName>KS_StoneTinySimpleMosaicVacstone</defName>
+       <label>vacstone tiny grid M tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>4</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneTinySimpleMosaicBase">
+    <defName>KS_StoneTinySimpleMosaicObsidian</defName>
+    <label>obsidian tiny grid M tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= rough grid tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneGridRoughBase">
+       <defName>KS_StoneGridRoughVacstone</defName>
+       <label>vacstone grid R tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>2</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneGridRoughBase">
+    <defName>KS_StoneGridRoughObsidian</defName>
+    <label>obsidian grid R tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= crosshatch tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchBase">
+       <defName>KS_StoneCrosshatchVacstone</defName>
+       <label>vacstone crosshatch tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>4</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneCrosshatchBase">
+    <defName>KS_StoneCrosshatchObsidian</defName>
+    <label>obsidian crosshatch tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= crosshatch mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchMixedBase">
+       <defName>KS_StoneCrosshatchMixedVacstone</defName>
+       <label>vacstone crosshatch M tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>4</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneCrosshatchMixedBase">
+    <defName>KS_StoneCrosshatchMixedObsidian</defName>
+    <label>obsidian crosshatch M tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= crosshatch rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchRoughBase">
+       <defName>KS_StoneCrosshatchRoughVacstone</defName>
+       <label>vacstone crosshatch R tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>2</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneCrosshatchRoughBase">
+    <defName>KS_StoneCrosshatchRoughObsidian</defName>
+    <label>obsidian crosshatch R tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>6</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>2</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= crosshatch rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchRoughMixedBase">
+       <defName>KS_StoneCrosshatchRoughMixedVacstone</defName>
+       <label>vacstone crosshatch R M tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>2</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneCrosshatchRoughMixedBase">
+    <defName>KS_StoneCrosshatchRoughMixedObsidian</defName>
+    <label>obsidian crosshatch R M tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>6</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>2</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= staggered tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredBase">
+       <defName>KS_StoneStaggeredVacstone</defName>
+       <label>vacstone staggered tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>4</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneStaggeredBase">
+    <defName>KS_StoneStaggeredObsidian</defName>
+    <label>obsidian staggered tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= staggered mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredMixedBase">
+       <defName>KS_StoneStaggeredMixedVacstone</defName>
+       <label>vacstone staggered M tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>4</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneStaggeredMixedBase">
+    <defName>KS_StoneStaggeredMixedObsidian</defName>
+    <label>obsidian staggered M tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= staggered rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredRoughBase">
+       <defName>KS_StoneStaggeredRoughVacstone</defName>
+       <label>vacstone staggered R tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>2</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneStaggeredRoughBase">
+    <defName>KS_StoneStaggeredRoughObsidian</defName>
+    <label>obsidian staggered R tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>6</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>2</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= staggered rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredRoughMixedBase">
+       <defName>KS_StoneStaggeredRoughMixedVacstone</defName>
+       <label>vacstone staggered R M tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>2</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneStaggeredRoughMixedBase">
+    <defName>KS_StoneStaggeredRoughMixedObsidian</defName>
+    <label>obsidian staggered R M tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>6</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>2</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= double diamond tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneDoubleDiamondBase">
+       <defName>KS_StoneDoubleDiamondVacstone</defName>
+       <label>vacstone double diamond tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>20</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneDoubleDiamondBase">
+    <defName>KS_StoneDoubleDiamondObsidian</defName>
+    <label>obsidian double diamond tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>25</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>8</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= fishscale paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneFishScaleBase">
+       <defName>KS_StoneFishScaleVacstone</defName>
+       <label>vacstone fishscale paving</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>4</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneFishScaleBase">
+    <defName>KS_StoneFishScaleObsidian</defName>
+    <label>obsidian fishscale paving</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= circular paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCircularRoughBase">
+       <defName>KS_StoneCircularRoughVacstone</defName>
+       <label>vacstone circular paving</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>4</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneCircularRoughBase">
+    <defName>KS_StoneCircularRoughObsidian</defName>
+    <label>obsidian circular paving</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>10</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>4</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= gravel paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneGravelBase">
+       <defName>KS_StoneGravelVacstone</defName>
+       <label>vacstone gravel paving</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>2</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneGravelBase">
+       <defName>KS_StoneGravelObsidian</defName>
+       <label>obsidian gravel paving</label>
+       <color>(50,50,50)</color>
+       <uiIconColor>(50,50,50)</uiIconColor>
+       <costList>
+         <Obsidian>8</Obsidian>
+       </costList>
+       <statBases>
+       <Beauty>2</Beauty>	  
+         </statBases>
+       <tags>
+         <li>FineFloor</li>
+       </tags>
+      </TerrainDef>
+
+  <!-- ================= checkered tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneChequeredBase">
+       <defName>KS_StoneChequeredVacstone</defName>
+       <label>vacstone checkered tile</label>
+       <color>(115,106,98)</color>
+       <uiIconColor>(115,106,98)</uiIconColor>
+       <costList>
+         <BlocksVacstone>20</BlocksVacstone>
+       </costList>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneChequeredBase">
+    <defName>KS_StoneChequeredObsidian</defName>
+    <label>obsidian checkered tile</label>
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>26</Obsidian>
+    </costList>
+    <statBases>
+      <Beauty>8</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+	    </TerrainDef>
+
+  <!-- ================= Precious ================= -->
+
+  <TerrainDef Name="ksPrecObsidianBase" ParentName="ksPrecBase" Abstract="True" >
+    <color>(50,50,50)</color>
+    <uiIconColor>(50,50,50)</uiIconColor>
+    <costList>
+      <Obsidian>100</Obsidian>
+    </costList>
+    <researchPrerequisites>
+      <li>Stonecutting</li>
+    </researchPrerequisites>
+  </TerrainDef>
+
+  <!-- ================= Akri ================= -->      
+
+  <TerrainDef ParentName="ksPrecObsidianBase">
+    <defName>KS_PreciousAkriObsidian</defName>
+    <label>obsidian akri tile</label>
+    <texturePath>Terrain/Surfaces/Precious/ksPrecAkri</texturePath>
+    <uiIconPath>Icons/Precious/ksPrecAkri</uiIconPath>
+  </TerrainDef>
+
+    </value>
+  </match>
+  </Operation>
+
+</Patch>

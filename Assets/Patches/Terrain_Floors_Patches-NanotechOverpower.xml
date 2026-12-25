@@ -1,0 +1,1557 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>[HYE] Nanotech Overpower</li>
+    </mods>
+  <match Class="PatchOperationAdd">
+    <xpath>/Defs</xpath>
+    <value>
+
+  <!-- ==================== Stony ==================== -->
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_HYENanostone</defName>
+    <label>Nanostone tiles</label>
+  </DesignatorDropdownGroupDef>
+
+  <!-- ================= Stone Slabs ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSlabsBase">
+       <defName>KS_StoneSlabsNanostone</defName>
+       <label>nanostone slab</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= Rough Slabs ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSlabsRoughBase">
+       <defName>KS_StoneSlabsRoughNanostone</defName>
+       <label>nanostone R slab</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>2</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= textured Slabs ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSlabsTexBase">
+       <defName>KS_StoneSlabsTexNanostone</defName>
+       <label>nanostone T slab</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= random tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomBase">
+       <defName>KS_StoneRandomNanostone</defName>
+       <label>nanostone random tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= random mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomMixedBase">
+       <defName>KS_StoneRandomMIxedNanostone</defName>
+       <label>nanostone random M tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= random rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomRoughBase">
+       <defName>KS_StoneRandomRoughNanostone</defName>
+       <label>nanostone random R tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>2</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= random rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomRoughMixedBase">
+       <defName>KS_StoneRandomRoughMixedNanostone</defName>
+       <label>nanostone random R M tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>2</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= random lengths tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsBase">
+       <defName>KS_StoneRandomLengthsNanostone</defName>
+       <label>nanostone random lengths tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= random lengths mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsMixedBase">
+       <defName>KS_StoneRandomLengthsMixedNanostone</defName>
+       <label>nanostone random lengths M tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= random lengths rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsRoughBase">
+       <defName>KS_StoneRandomLengthsRoughNanostone</defName>
+       <label>nanostone random lengths R tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>2</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= random lengths rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRandomLengthsRoughMixedBase">
+       <defName>KS_StoneRandomLengthsRoughMixedNanostone</defName>
+       <label>nanostone random lengths R M tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>2</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= herringbone tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHerringboneBase">
+       <defName>KS_StoneHerringboneNanostone</defName>
+       <label>nanostone herringbone tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= pinwheel tile ================= -->  
+
+	    <TerrainDef ParentName="ksStonePinwheelBase">
+       <defName>KS_StonePinwheelNanostone</defName>
+       <label>nanostone pinwheel tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= hexagon tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonBase">
+       <defName>KS_StoneHexagonNanostone</defName>
+       <label>nanostone hexagon tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= hexagon mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonMixedBase">
+       <defName>KS_StoneHexagonMixedNanostone</defName>
+       <label>nanostone hexagon M tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= hexagon rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonRoughBase">
+       <defName>KS_StoneHexagonRoughNanostone</defName>
+       <label>nanostone hexagon R tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>2</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= hexagon rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneHexagonRoughMixedBase">
+       <defName>KS_StoneHexagonRoughMixedNanostone</defName>
+       <label>nanostone hexagon R M tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>2</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= braided octagon tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneBraidedOctagonBase">
+       <defName>KS_StoneBraidedOctagonNanostone</defName>
+       <label>nanostone braided octagon tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>8</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= braided tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_CStoneBraidedNanostone</defName>
+       <label>nanostone C braided tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>8</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_IStoneBraidedNanostone</defName>
+       <label>nanostone I braided tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidI</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidI</uiIconPath>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>8</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+	    <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_HStoneBraidedNanostone</defName>
+       <label>nanostone H braided tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidH</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidH</uiIconPath>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>8</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+      <TerrainDef ParentName="ksStoneBraidedBase">
+       <defName>KS_VStoneBraidedNanostone</defName>
+       <label>nanostone V braided tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <texturePath>Terrain/Surfaces/Stone/ksStoneBraidV</texturePath>
+       <uiIconPath>Icons/Stone/ksStoneBraidV</uiIconPath>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>8</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= basket weave tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneBasketWeaveBase">
+       <defName>KS_StoneBasketWeaveNanostone</defName>
+       <label>nanostone basket weave tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= ribbon paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneRibbonBase">
+       <defName>KS_StoneRibbonNanostone</defName>
+       <label>nanostone ribbon paving</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= octasquare tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneOctasquareBase">
+       <defName>KS_StoneOctasquareNanostone</defName>
+       <label>nanostone octasquare tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= windowpane tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneWindowpaneBase">
+       <defName>KS_StoneWindowpaneNanostone</defName>
+       <label>nanostone windowpane tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= grid tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneGridSimpleBase">
+       <defName>KS_StoneGridSimpleNanostone</defName>
+       <label>nanostone grid tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= grid mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneSimpleMosaicBase">
+       <defName>KS_StoneSimpleMosaicNanostone</defName>
+       <label>nanostone grid M tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= tiny grid mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneTinySimpleMosaicBase">
+       <defName>KS_StoneTinySimpleMosaicNanostone</defName>
+       <label>nanostone tiny grid M tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= rough grid tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneGridRoughBase">
+       <defName>KS_StoneGridRoughNanostone</defName>
+       <label>nanostone grid R tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>2</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchBase">
+       <defName>KS_StoneCrosshatchNanostone</defName>
+       <label>nanostone crosshatch tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchMixedBase">
+       <defName>KS_StoneCrosshatchMixedNanostone</defName>
+       <label>nanostone crosshatch M tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchRoughBase">
+       <defName>KS_StoneCrosshatchRoughNanostone</defName>
+       <label>nanostone crosshatch R tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>2</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= crosshatch rough mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCrosshatchRoughMixedBase">
+       <defName>KS_StoneCrosshatchRoughMixedNanostone</defName>
+       <label>nanostone crosshatch R M tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>2</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= staggered tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredBase">
+       <defName>KS_StoneStaggeredNanostone</defName>
+       <label>nanostone staggered tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= staggered mixed tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredMixedBase">
+       <defName>KS_StoneStaggeredMixedNanostone</defName>
+       <label>nanostone staggered M tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= staggered rough tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredRoughBase">
+       <defName>KS_StoneStaggeredRoughNanostone</defName>
+       <label>nanostone staggered R tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>2</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= staggered rough mxied tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneStaggeredRoughMixedBase">
+       <defName>KS_StoneStaggeredRoughMixedNanostone</defName>
+       <label>nanostone staggered R M tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>2</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= double diamond tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneDoubleDiamondBase">
+       <defName>KS_StoneDoubleDiamondNanostone</defName>
+       <label>nanostone double diamond tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>8</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= fishscale paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneFishScaleBase">
+       <defName>KS_StoneFishScaleNanostone</defName>
+       <label>nanostone fishscale paving</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= circular paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneCircularRoughBase">
+       <defName>KS_StoneCircularRoughNanostone</defName>
+       <label>nanostone circular paving</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>4</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <resourcesFractionWhenDeconstructed>1</resourcesFractionWhenDeconstructed>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= gravel paving ================= -->  
+
+	    <TerrainDef ParentName="ksStoneGravelBase">
+       <defName>KS_StoneGravelNanostone</defName>
+       <label>nanostone gravel paving</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>2</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <resourcesFractionWhenDeconstructed>1</resourcesFractionWhenDeconstructed>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+  <!-- ================= checkered tile ================= -->  
+
+	    <TerrainDef ParentName="ksStoneChequeredBase">
+       <defName>KS_StoneChequeredNanostone</defName>
+       <label>nanostone checkered tile</label>
+       <description>Walking tiles made of nanobots. Extremely beautiful and pristine.</description>
+       <color>(40,40,40)</color>
+       <uiIconColor>(40,40,40)</uiIconColor>
+       <costList>
+         <NT_Nanobots>20</NT_Nanobots>
+       </costList>
+       <statBases>
+            <WorkToBuild>10</WorkToBuild>
+            <Beauty>500</Beauty>
+            <Cleanliness>5</Cleanliness>
+            <CleaningTimeFactor>0.2</CleaningTimeFactor>
+            <FilthMultiplier>0</FilthMultiplier>
+        </statBases>
+        <designatorDropdown>ksFloor_HYENanostone</designatorDropdown>
+	    </TerrainDef>
+
+   <!-- ==================== Woody ==================== -->  
+
+   <DesignatorDropdownGroupDef>
+    <defName>ksFloor_HYENanoplank</defName>
+    <label>Nanoplanks</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_HYENanoparquet</defName>
+    <label>Nanoparquet</label>
+  </DesignatorDropdownGroupDef>
+
+   <!-- ============== nano plank floor ============== -->     
+
+  <TerrainDef Name="ksWoodNTNanoPlankBase" ParentName="ksWoodBase" Abstract="True" >
+    <description>A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine.</description>
+    <color>(40,40,40)</color>
+    <uiIconColor>(40,40,40)</uiIconColor>
+    <statBases>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0.0</Flammability>
+      <Cleanliness>5</Cleanliness>
+      <CleaningTimeFactor>0.2</CleaningTimeFactor>
+      <Beauty>500</Beauty>
+      <FilthMultiplier>0</FilthMultiplier>
+    </statBases>
+    <designatorDropdown>ksFloor_WoodPlank</designatorDropdown>
+    <costList>
+      <NT_Nanobots>6</NT_Nanobots>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoPlankH</defName>
+    <label>H nanowood plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlank</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoThinPlankH</defName>
+    <label>H nanowood plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlank</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlank</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoPlankMixedH</defName>
+    <label>H nanowood plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixed</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoThinPlankMixedH</defName>
+    <label>H nanowood plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixed</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoStripH</defName>
+    <label>H nanowood strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStrip</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoThinStripH</defName>
+    <label>H nanowood strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStrip</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStrip</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoThinplankRoughH</defName>
+    <label>H nanowood strip floor thin rough</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankRough</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankRough</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoStripMixedH</defName>
+    <label>H nanowood strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixed</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoThinStripMixedH</defName>
+    <label>H nanowood strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixed</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoBrickBondH</defName>
+    <label>H nanowood brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBond</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoThinBrickBondH</defName>
+    <label>H nanowood brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBond</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoBrickBondMixedH</defName>
+    <label>H nanowood brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixed</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoThinBrickBondMixedH</defName>
+    <label>H nanowood brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixed</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoPlankV</defName>
+    <label>V nanowood plank floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankV</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoThinPlankV</defName>
+    <label>V nanowood plank floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankV</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoPlankMixedV</defName>
+    <label>V nanowood plank floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodPlankMixedV</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoThinPlankMixedV</defName>
+    <label>V nanowood plank floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinPlankMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinPlankMixedV</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoStripV</defName>
+    <label>V nanowood strip floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripV</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoThinStripV</defName>
+    <label>V nanowood strip floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripV</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoStripMixedV</defName>
+    <label>V nanowood strip floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodStripMixedV</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoThinStripMixedV</defName>
+    <label>V nanowood strip floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinStripMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinStripMixedV</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoBrickBondV</defName>
+    <label>V nanowood brick bond floor</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondV</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoThinBrickBondV</defName>
+    <label>V nanowood brick bond floor thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondV</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoBrickBondMixedV</defName>
+    <label>V nanowood brick bond floor mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBrickBondMixedV</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoPlankBase">
+    <defName>KS_WoodNTNanoThinBrickBondMixedV</defName>
+    <label>V nanowood brick bond floor mixed thin</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodThinBrickBondMixedV</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodThinBrickBondMixedV</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoplank</designatorDropdown>
+  </TerrainDef>
+
+  <!-- ================= Nanowood Parquet Floor ================= -->      
+
+  <TerrainDef Name="ksWoodNTNanoParquetBase" ParentName="ksWoodNTNanoPlankBase" Abstract="True" >
+    <description>A pseudo-wooden floor made out of nanobots laid in a stylish pattern, for expressing economic status.</description>
+    <designatorDropdown>ksFloor_WoodParquet</designatorDropdown>
+    <statBases>
+      <WorkToBuild>10</WorkToBuild>
+      <Flammability>0.0</Flammability>
+      <Cleanliness>5</Cleanliness>
+      <CleaningTimeFactor>0.2</CleaningTimeFactor>
+      <Beauty>500</Beauty>
+      <FilthMultiplier>0</FilthMultiplier>
+    </statBases>
+    <costList>
+        <NT_Nanobots>8</NT_Nanobots>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+    <designatorDropdown>ksFloor_HYENanoparquet</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoParquetBase">
+    <defName>KS_WoodNTNanoChevron</defName>
+    <label>nanowood chevron parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevron</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevron</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoparquet</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoParquetBase">
+    <defName>KS_WoodNTNanoChevronMixed</defName>
+    <label>nanowood chevron parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChevronMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChevronMixed</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoparquet</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoParquetBase">
+    <defName>KS_WoodNTNanoHerringbone</defName>
+    <label>nanowood herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringbone</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringbone</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoparquet</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoParquetBase">
+    <defName>KS_WoodNTNanoHerringboneMixed</defName>
+    <label>nanowood herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneMixed</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoparquet</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoParquetBase">
+    <defName>KS_WoodNTNanoHerringboneDouble</defName>
+    <label>nanowood double herringbone parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDouble</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoparquet</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoParquetBase">
+    <defName>KS_WoodNTNanoHerringboneDoubleMixed</defName>
+    <label>nanowood double herringbone parquet mixed</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodHerringboneDoubleMixed</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodHerringboneDoubleMixed</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoparquet</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoParquetBase">
+    <defName>KS_WoodNTNanoBasketWeave</defName>
+    <label>nanowood basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeave</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeave</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoparquet</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoParquetBase">
+    <defName>KS_WoodNTNanoBasketWeaveDouble</defName>
+    <label>nanowood double basket weave parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodBasketWeaveDouble</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodBasketWeaveDouble</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoparquet</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoParquetBase">
+    <defName>KS_WoodNTNanoChateau</defName>
+    <label>nanowood chateau parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChateau</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChateau</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoparquet</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoParquetBase">
+    <defName>KS_WoodNTNanoChocolateBar</defName>
+    <label>nanowood chocolat parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodChocolate</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodChocolate</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoparquet</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoParquetBase">
+    <defName>KS_WoodNTNanoCrosshatch</defName>
+    <label>nanowood crosshatch parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodCrosshatch</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodCrosshatch</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoparquet</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoParquetBase">
+    <defName>KS_WoodNTNanoDiamond</defName>
+    <label>nanowood diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodDiamond</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoparquet</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoParquetBase">
+    <defName>KS_WoodNTNanoInterlockedDiamond</defName>
+    <label>nanowood interlocked diamond parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodInterlockedDiamond</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodInterlockedDiamond</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoparquet</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoParquetBase">
+    <defName>KS_WoodNTNanoEvora</defName>
+    <label>nanowood evora parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodEvora</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodEvora</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoparquet</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoParquetBase">
+    <defName>KS_WoodNTNanoMonticello</defName>
+    <label>nanowood monticello parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodMonticello</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodMonticello</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoparquet</designatorDropdown>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksWoodNTNanoParquetBase">
+    <defName>KS_WoodNTNanoVersailles</defName>
+    <label>nanowood versailles parquet</label>
+    <texturePath>Terrain/Surfaces/Wood/ksWoodVersailles</texturePath>
+    <uiIconPath>Icons/Wood/ksWoodVersailles</uiIconPath>
+    <designatorDropdown>ksFloor_HYENanoparquet</designatorDropdown>
+  </TerrainDef>
+
+  <!-- ================= Metallic ================= -->
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_HYENanometal</defName>
+    <label>Nanometal</label>
+  </DesignatorDropdownGroupDef>
+
+  <TerrainDef Name="ksMetalIndNanometalBase" ParentName="ksMetalIndBase" Abstract="True" >
+    <color>(40,40,40)</color>
+    <uiIconColor>(40,40,40)</uiIconColor>
+    <statBases>
+      <WorkToBuild>10</WorkToBuild>
+      <Beauty>500</Beauty>
+      <Cleanliness>5</Cleanliness>
+      <CleaningTimeFactor>0.2</CleaningTimeFactor>
+      <FilthMultiplier>0</FilthMultiplier> 
+    </statBases>
+    <costList>
+      <NT_Nanobots>7</NT_Nanobots>
+    </costList>
+    <designatorDropdown>ksFloor_HYENanometal</designatorDropdown>
+  </TerrainDef>
+
+   <!-- ================== Industrial ================== -->
+  <!-- ================ metal plate ================ -->  
+
+  <TerrainDef ParentName="ksMetalIndNanometalBase">
+    <defName>KS_MetalIndustrialNTNano</defName>
+    <label>nanometal tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile2</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile2</uiIconPath>
+  </TerrainDef>
+
+  <!-- ============== polished plate ============== --> 
+
+  <TerrainDef ParentName="ksMetalIndNanometalBase">
+    <defName>KS_MetalPolishedNTNano</defName>
+    <label>nanometal polished tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile13</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile13</uiIconPath>
+  </TerrainDef>
+
+  <!-- =================== grate =================== --> 
+
+  <TerrainDef ParentName="ksMetalIndNanometalBase">
+    <defName>KS_MetalGrateNTNano</defName>
+    <label>nanometal grate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile11</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile11</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================ grate plate ================ --> 
+
+  <TerrainDef ParentName="ksMetalIndNanometalBase">
+    <defName>KS_MetalGratePlateNTNano</defName>
+    <label>nanometal grate tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile12</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile12</uiIconPath>
+  </TerrainDef>
+
+  <!-- ============= hexa grate plate ============= --> 
+
+  <TerrainDef ParentName="ksMetalIndNanometalBase">
+    <defName>KS_MetalHexaGrateNTNano</defName>
+    <label>nanometal hexa grate</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile3</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile3</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================ vent plate ================ --> 
+
+  <TerrainDef ParentName="ksMetalIndNanometalBase">
+    <defName>KS_MetalVentNTNano</defName>
+    <label>nanometal vent tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile14</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile14</uiIconPath>
+  </TerrainDef>
+
+  <!-- =============== tread sheet =============== --> 
+
+  <TerrainDef ParentName="ksMetalIndNanometalBase">
+    <defName>KS_MetalTreadNTNano</defName>
+    <label>nanometal tread sheet</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile5</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile5</uiIconPath>
+  </TerrainDef>
+
+  <!-- ============ cross tread plate ============ --> 
+
+  <TerrainDef ParentName="ksMetalIndNanometalBase">
+    <defName>KS_MetalCrossTreadNTNano</defName>
+    <label>nanometal cross tread tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile4</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile4</uiIconPath>
+  </TerrainDef>
+
+  <!-- =============== pad plate =============== --> 
+
+  <TerrainDef ParentName="ksMetalIndNanometalBase">
+    <defName>KS_MetalPadNTNano</defName>
+    <label>nanometal pad tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile20</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile20</uiIconPath>
+  </TerrainDef>
+
+  <!-- ============ framed pad plate ============ --> 
+
+  <TerrainDef ParentName="ksMetalIndNanometalBase">
+    <defName>KS_MetalFramedPadNTNano</defName>
+    <label>nanometal framed pad tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile8</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile8</uiIconPath>
+  </TerrainDef>
+
+  <!-- ==================== Spacer ==================== -->
+  <!-- ============== metal framed tile ============== -->   
+
+  <TerrainDef ParentName="ksMetalIndNanometalBase">
+    <defName>KS_MetalFramedNTNano</defName>
+    <label>nanometal framed tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= arx tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndNanometalBase">
+    <defName>KS_MetalArxNTNano</defName>
+    <label>nanometal arx tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile19</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile19</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= durus tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndNanometalBase">
+    <defName>KS_MetalDurusNTNano</defName>
+    <label>nanometal durus tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile7</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile7</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================ digital tile ================ --> 
+
+  <TerrainDef ParentName="ksMetalIndNanometalBase">
+    <defName>KS_MetalDigitalNTNano</defName>
+    <label>nanometal digital tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile16</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile16</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= exo tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndNanometalBase">
+    <defName>KS_MetalExoNTNano</defName>
+    <label>nanometal exo tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile10</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile10</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= modular tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndNanometalBase">
+    <defName>KS_MetalModularNTNano</defName>
+    <label>nanometal modular tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile6</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile6</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= novis tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndNanometalBase">
+    <defName>KS_MetalNovisNTNano</defName>
+    <label>nanometal novis tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile9</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile9</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= trigon tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndNanometalBase">
+    <defName>KS_MetalTrigonNTNano</defName>
+    <label>nanometal trigon tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile15</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile15</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= spatium tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndNanometalBase">
+    <defName>KS_MetalSpatiumNTNano</defName>
+    <label>nanometal spatium tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile17</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile17</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= locus tile ================= --> 
+
+  <TerrainDef ParentName="ksMetalIndNanometalBase">
+    <defName>KS_MetalLocusNTNano</defName>
+    <label>nanometal locus tile</label>
+    <texturePath>Terrain/Surfaces/Metal/ksMetalTile18</texturePath>
+    <uiIconPath>Icons/Metal/ksMetalTile18</uiIconPath>
+  </TerrainDef>
+
+  <!-- ================= Precious ================= -->
+
+  <DesignatorDropdownGroupDef>
+    <defName>ksFloor_HYENanogem</defName>
+    <label>Nanogem</label>
+  </DesignatorDropdownGroupDef>
+
+  <TerrainDef Name="ksPrecNanoBase" ParentName="ksPrecBase" Abstract="True" >
+    <description>Luxurious flooring made made of nanobots. Exceedingly beautiful and pristine, but costly.</description>
+    <color>(40,40,40)</color>
+    <uiIconColor>(40,40,40)</uiIconColor>
+    <statBases>
+      <WorkToBuild>10</WorkToBuild>
+      <Beauty>1000</Beauty>
+      <Cleanliness>8</Cleanliness>
+      <CleaningTimeFactor>0.2</CleaningTimeFactor>
+      <FilthMultiplier>0</FilthMultiplier> 
+    </statBases>
+    <costList>
+      <NT_Nanobots>100</NT_Nanobots>
+    </costList>
+    <researchPrerequisites>
+      <li>Smithing</li>
+    </researchPrerequisites>	
+    <constructEffect>ConstructMetal</constructEffect>
+    <designatorDropdown>ksFloor_HYENanogem</designatorDropdown>
+  </TerrainDef>
+
+  <!-- ================= Akri ================= -->      
+
+  <TerrainDef ParentName="ksPrecNanoBase">
+    <defName>KS_PreciousAkriNano</defName>
+    <label>nanotech akri tile</label>
+    <texturePath>Terrain/Surfaces/Precious/ksPrecAkri</texturePath>
+    <uiIconPath>Icons/Precious/ksPrecAkri</uiIconPath>
+  </TerrainDef>
+
+    </value>
+  </match>
+  </Operation>
+
+</Patch>

@@ -1,0 +1,3473 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- ================= Stone floors ================= -->  
+
+  <TerrainDef Name="ksStoneBase" ParentName="FloorBase" Abstract="True" >
+    <renderPrecedence>220</renderPrecedence>
+    <pollutionShaderType MayRequire="Ludeon.RimWorld.Biotech">TerrainFadeRoughLinearBurn</pollutionShaderType>
+    <pollutionOverlayTexturePath>Terrain/Surfaces/PollutionFloorSmooth</pollutionOverlayTexturePath>
+    <pollutionColor>(1, 1, 1, 1)</pollutionColor>
+    <isPaintable>true</isPaintable>
+    <researchPrerequisites>
+      <li>Stonecutting</li>
+    </researchPrerequisites>
+  </TerrainDef>
+
+  <!-- ================= Stone Slabs ================= -->      
+  
+  <TerrainDef Name="ksStoneSlabsBase" ParentName="ksStoneBase" Abstract="True" >
+    <description>Simple flooring made with stone slabs. Pretty but takes some time to lay.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneSlabs</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneSlabs</uiIconPath>
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>1</Beauty>
+      <CleaningTimeFactor>0.8</CleaningTimeFactor>	  
+    </statBases>
+    <designatorDropdown>ksFloor_StoneSlabs</designatorDropdown>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>	
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneSlabsBase">
+    <defName>KS_StoneSlabsSandstone</defName>
+    <label>sandstone slab</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>4</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneSlabsBase">
+    <defName>KS_StoneSlabsGranite</defName>
+    <label>granite slab</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>4</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneSlabsBase">
+    <defName>KS_StoneSlabsLimestone</defName>
+    <label>limestone slab</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>4</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneSlabsBase">
+    <defName>KS_StoneSlabsSlate</defName>
+    <label>slate slab</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>4</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneSlabsBase">
+    <defName>KS_StoneSlabsMarble</defName>
+    <label>marble slab</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>4</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneSlabsBase">
+    <defName>KS_StoneSlabsJade</defName>
+    <label>jade slab</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>10</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>  
+
+  <!-- ================= Rough Slabs ================= -->      
+  
+  <TerrainDef Name="ksStoneSlabsRoughBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Roughly-cut stone slabs. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneSlabsRough</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneSlabsRough</uiIconPath>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <statBases>
+      <WorkToBuild>500</WorkToBuild>
+      <Beauty>0</Beauty>	 
+      <CleaningTimeFactor>0.8</CleaningTimeFactor>	  
+    </statBases>
+    <designatorDropdown>ksFloor_StoneSlabs</designatorDropdown>
+    <constructionSkillPrerequisite>1</constructionSkillPrerequisite>	
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneSlabsRoughBase">
+    <defName>KS_StoneSlabsRoughSandstone</defName>
+    <label>sandstone R slab</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>2</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneSlabsRoughBase">
+    <defName>KS_StoneSlabsRoughGranite</defName>
+    <label>granite R slab</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>2</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneSlabsRoughBase">
+    <defName>KS_StoneSlabsRoughLimestone</defName>
+    <label>limestone R slab</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>2</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneSlabsRoughBase">
+    <defName>KS_StoneSlabsRoughSlate</defName>
+    <label>slate R slab</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>2</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneSlabsRoughBase">
+    <defName>KS_StoneSlabsRoughMarble</defName>
+    <label>marble R slab</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>2</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneSlabsRoughBase">
+    <defName>KS_StoneSlabsRoughJade</defName>
+    <label>jade R slab</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>6</Jade>
+    </costList>
+    <statBases>
+      <Beauty>3</Beauty>  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>  
+
+  <!-- ============= Textured Slabs ============= -->
+
+  <TerrainDef Name="ksStoneSlabsTexBase" ParentName="ksStoneBase" Abstract="True" >
+    <description>Simple flooring made with textured stone slabs. Pretty but takes significantly more time to lay. Fit for royalty.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneSlabsTextured</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneSlabsTextured</uiIconPath>
+    <statBases>
+      <WorkToBuild>2100</WorkToBuild>
+      <Beauty>3</Beauty>	 
+      <CleaningTimeFactor>0.8</CleaningTimeFactor>	  
+    </statBases>
+    <designatorDropdown>ksFloor_StoneSlabs</designatorDropdown>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneSlabsTexBase">
+    <defName>KS_StoneSlabsTexturedSandstone</defName>
+    <label>sandstone T slab</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>20</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneSlabsTexBase">
+    <defName>KS_StoneSlabsTexturedGranite</defName>
+    <label>granite T slab</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>20</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneSlabsTexBase">
+    <defName>KS_StoneSlabsTexturedLimestone</defName>
+    <label>limestone T slab</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>20</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneSlabsTexBase">
+    <defName>KS_StoneSlabsTexturedSlate</defName>
+    <label>slate T slab</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>20</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneSlabsTexBase">
+    <defName>KS_StoneSlabsTexturedMarble</defName>
+    <label>marble T slab</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>20</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneSlabsTexBase">
+    <defName>KS_StoneSlabsTexturedJade</defName>
+    <label>jade T slab</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>30</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>  
+
+  <!-- ================= random tile ================= -->      
+  
+  <TerrainDef Name="ksStoneRandomBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Stone flooring laid in a random pattern. Pretty but takes some time to lay.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneRandom</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneRandom</uiIconPath>
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>1</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneRandom</designatorDropdown>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>	
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneRandomBase">
+    <defName>KS_StoneRandomSandstone</defName>
+    <label>sandstone random tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>4</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneRandomBase">
+    <defName>KS_StoneRandomGranite</defName>
+    <label>granite random tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>4</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneRandomBase">
+    <defName>KS_StoneRandomLimestone</defName>
+    <label>limestone random tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>4</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneRandomBase">
+    <defName>KS_StoneRandomSlate</defName>
+    <label>slate random tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>4</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneRandomBase">
+    <defName>KS_StoneRandomMarble</defName>
+    <label>marble random tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>4</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneRandomBase">
+    <defName>KS_StoneRandomJade</defName>
+    <label>jade random tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>10</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>  
+
+  <!-- ================= random mixed tile ================= -->      
+  
+  <TerrainDef Name="ksStoneRandomMixedBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Stone flooring laid in a random mixed pattern. Pretty but takes some time to lay.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneRandomMixed</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneRandomMixed</uiIconPath>
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>1</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneRandom</designatorDropdown>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>	
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneRandomMixedBase">
+    <defName>KS_StoneRandomMixedSandstone</defName>
+    <label>sandstone random M tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>4</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneRandomMixedBase">
+    <defName>KS_StoneRandomMixedGranite</defName>
+    <label>granite random M tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>4</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneRandomMixedBase">
+    <defName>KS_StoneRandomMixedLimestone</defName>
+    <label>limestone random M tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>4</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneRandomMixedBase">
+    <defName>KS_StoneRandomMixedSlate</defName>
+    <label>slate random M tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>4</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneRandomMixedBase">
+    <defName>KS_StoneRandomMixedMarble</defName>
+    <label>marble random M tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>4</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneRandomMixedBase">
+    <defName>KS_StoneRandomMixedJade</defName>
+    <label>jade random M tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>10</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>  
+
+  <!-- ================= random rough tile ================= -->      
+  
+  <TerrainDef Name="ksStoneRandomRoughBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Roughly-cut stone tiles in a random pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneRandomRough</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneRandomRough</uiIconPath>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <statBases>
+      <WorkToBuild>500</WorkToBuild>
+      <Beauty>0</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneRandom</designatorDropdown>
+    <constructionSkillPrerequisite>1</constructionSkillPrerequisite>	
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneRandomRoughBase">
+    <defName>KS_StoneRandomRoughSandstone</defName>
+    <label>sandstone random R tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>2</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneRandomRoughBase">
+    <defName>KS_StoneRandomRoughGranite</defName>
+    <label>granite random R tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>2</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneRandomRoughBase">
+    <defName>KS_StoneRandomRoughLimestone</defName>
+    <label>limestone random R tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>2</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneRandomRoughBase">
+    <defName>KS_StoneRandomRoughSlate</defName>
+    <label>slate random R tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>2</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneRandomRoughBase">
+    <defName>KS_StoneRandomRoughMarble</defName>
+    <label>marble random R tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>2</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneRandomRoughBase">
+    <defName>KS_StoneRandomRoughJade</defName>
+    <label>jade random R tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>6</Jade>
+    </costList>
+    <statBases>
+      <Beauty>3</Beauty>  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>  
+
+  <!-- ================= random rough mixed tile ================= -->      
+  
+  <TerrainDef Name="ksStoneRandomRoughMixedBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Roughly-cut stone tiles in a random mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneRandomRoughMixed</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneRandomRoughMixed</uiIconPath>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <statBases>
+      <WorkToBuild>500</WorkToBuild>
+      <Beauty>0</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneRandom</designatorDropdown>
+    <constructionSkillPrerequisite>1</constructionSkillPrerequisite>	
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneRandomRoughMixedBase">
+    <defName>KS_StoneRandomRoughMixedSandstone</defName>
+    <label>sandstone random R M tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>2</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneRandomRoughMixedBase">
+    <defName>KS_StoneRandomRoughMixedGranite</defName>
+    <label>granite random R M tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>2</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneRandomRoughMixedBase">
+    <defName>KS_StoneRandomRoughMixedLimestone</defName>
+    <label>limestone random R M tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>2</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneRandomRoughMixedBase">
+    <defName>KS_StoneRandomRoughMixedSlate</defName>
+    <label>slate random R M tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>2</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneRandomRoughMixedBase">
+    <defName>KS_StoneRandomRoughMixedMarble</defName>
+    <label>marble random R M tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>2</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneRandomRoughMixedBase">
+    <defName>KS_StoneRandomRoughMixedJade</defName>
+    <label>jade random R M tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>6</Jade>
+    </costList>
+    <statBases>
+      <Beauty>3</Beauty>  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= random lengths tile ================= -->      
+  
+  <TerrainDef Name="ksStoneRandomLengthsBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Stone flooring laid in a random lengths pattern. Pretty but takes some time to lay.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneRandomLengths</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneRandomLengths</uiIconPath>	
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>1</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneRandomLengths</designatorDropdown>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneRandomLengthsBase">
+    <defName>KS_StoneRandomLengthsSandstone</defName>
+    <label>sandstone random lengths tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>4</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneRandomLengthsBase">
+    <defName>KS_StoneRandomLengthsGranite</defName>
+    <label>granite random lengths tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>4</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneRandomLengthsBase">
+    <defName>KS_StoneRandomLengthsLimestone</defName>
+    <label>limestone random lengths tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>4</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneRandomLengthsBase">
+    <defName>KS_StoneRandomLengthsSlate</defName>
+    <label>slate random lengths tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>4</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneRandomLengthsBase">
+    <defName>KS_StoneRandomLengthsMarble</defName>
+    <label>marble random lengths tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>4</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneRandomLengthsBase">
+    <defName>KS_StoneRandomLengthsJade</defName>
+    <label>jade random lengths tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>10</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= random lengths mixed tile ================= -->      
+  
+  <TerrainDef Name="ksStoneRandomLengthsMixedBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Stone flooring laid in a random lengths mixed pattern. Pretty but takes some time to lay.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneRandomLengthsMixed</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneRandomLengthsMixed</uiIconPath>	
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>1</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneRandomLengths</designatorDropdown>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneRandomLengthsMixedBase">
+    <defName>KS_StoneRandomLengthsMixedSandstone</defName>
+    <label>sandstone random lengths M tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>4</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneRandomLengthsMixedBase">
+    <defName>KS_StoneRandomLengthsMixedGranite</defName>
+    <label>granite random lengths M tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>4</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneRandomLengthsMixedBase">
+    <defName>KS_StoneRandomLengthsMixedLimestone</defName>
+    <label>limestone random lengths M tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>4</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneRandomLengthsMixedBase">
+    <defName>KS_StoneRandomLengthsMixedSlate</defName>
+    <label>slate random lengths M tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>4</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneRandomLengthsMixedBase">
+    <defName>KS_StoneRandomLengthsMixedMarble</defName>
+    <label>marble random lengths M tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>4</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneRandomLengthsMixedBase">
+    <defName>KS_StoneRandomLengthsMixedJade</defName>
+    <label>jade random lengths M tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>10</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= random lengths rough tile ================= -->      
+  
+  <TerrainDef Name="ksStoneRandomLengthsRoughBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Roughly-cut stone tiles in a random lengths pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneRandomLengthsRough</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneRandomLengthsRough</uiIconPath>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <statBases>
+      <WorkToBuild>500</WorkToBuild>
+      <Beauty>0</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneRandomLengths</designatorDropdown>
+    <constructionSkillPrerequisite>1</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneRandomLengthsRoughBase">
+    <defName>KS_StoneRandomLengthsRoughSandstone</defName>
+    <label>sandstone random lengths R tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>2</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneRandomLengthsRoughBase">
+    <defName>KS_StoneRandomLengthsRoughGranite</defName>
+    <label>granite random lengths R tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>2</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneRandomLengthsRoughBase">
+    <defName>KS_StoneRandomLengthsRoughLimestone</defName>
+    <label>limestone random lengths R tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>2</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneRandomLengthsRoughBase">
+    <defName>KS_StoneRandomLengthsRoughSlate</defName>
+    <label>slate random lengths R tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>2</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneRandomLengthsRoughBase">
+    <defName>KS_StoneRandomLengthsRoughMarble</defName>
+    <label>marble random lengths R tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>2</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneRandomLengthsRoughBase">
+    <defName>KS_StoneRandomLengthsRoughJade</defName>
+    <label>jade random lengths R tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>6</Jade>
+    </costList>
+    <statBases>
+      <Beauty>3</Beauty>  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= random lengths rough mixed tile ================= -->      
+  
+  <TerrainDef Name="ksStoneRandomLengthsRoughMixedBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Roughly-cut stone tiles in a random lengths mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneRandomLengthsRoughMixed</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneRandomLengthsRoughMixed</uiIconPath>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <statBases>
+      <WorkToBuild>500</WorkToBuild>
+      <Beauty>0</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneRandomLengths</designatorDropdown>
+    <constructionSkillPrerequisite>1</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneRandomLengthsRoughMixedBase">
+    <defName>KS_StoneRandomLengthsRoughMixedSandstone</defName>
+    <label>sandstone random lengths R M tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>2</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneRandomLengthsRoughMixedBase">
+    <defName>KS_StoneRandomLengthsRoughMixedGranite</defName>
+    <label>granite random lengths R M tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>2</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneRandomLengthsRoughMixedBase">
+    <defName>KS_StoneRandomLengthsRoughMixedLimestone</defName>
+    <label>limestone random lengths R M tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>2</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneRandomLengthsRoughMixedBase">
+    <defName>KS_StoneRandomLengthsRoughMixedSlate</defName>
+    <label>slate random lengths R M tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>2</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneRandomLengthsRoughMixedBase">
+    <defName>KS_StoneRandomLengthsRoughMixedMarble</defName>
+    <label>marble random lengths R M tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>2</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneRandomLengthsRoughMixedBase">
+    <defName>KS_StoneRandomLengthsRoughMixedJade</defName>
+    <label>jade random lengths R M tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>6</Jade>
+    </costList>
+    <statBases>
+      <Beauty>3</Beauty>  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= herringbone tile ================= -->      
+  
+  <TerrainDef Name="ksStoneHerringboneBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Stone flooring laid in a herringbone pattern. Pretty but takes some time to lay.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneHerringbone</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneHerringbone</uiIconPath>	
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>1</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneHerringbone</designatorDropdown>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>	
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneHerringboneBase">
+    <defName>KS_StoneHerringboneSandstone</defName>
+    <label>sandstone herringbone tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>4</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneHerringboneBase">
+    <defName>KS_StoneHerringboneGranite</defName>
+    <label>granite herringbone tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>4</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneHerringboneBase">
+    <defName>KS_StoneHerringboneLimestone</defName>
+    <label>limestone herringbone tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>4</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneHerringboneBase">
+    <defName>KS_StoneHerringboneSlate</defName>
+    <label>slate herringbone tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>4</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneHerringboneBase">
+    <defName>KS_StoneHerringboneMarble</defName>
+    <label>marble herringbone tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>4</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneHerringboneBase">
+    <defName>KS_StoneHerringboneJade</defName>
+    <label>jade herringbone tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>10</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= pinwheel tile ================= -->
+  
+  <TerrainDef Name="ksStonePinwheelBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Stone flooring laid in a pinwheel pattern. Pretty but takes some time to lay.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStonePinwheel</texturePath>
+    <uiIconPath>Icons/Stone/ksStonePinwheel</uiIconPath>	
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>1</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StonePinwheel</designatorDropdown>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStonePinwheelBase">
+    <defName>KS_StonePinwheelSandstone</defName>
+    <label>sandstone pinwheel tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>4</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStonePinwheelBase">
+    <defName>KS_StonePinwheelGranite</defName>
+    <label>granite pinwheel tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>4</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStonePinwheelBase">
+    <defName>KS_StonePinwheelLimestone</defName>
+    <label>limestone pinwheel tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>4</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStonePinwheelBase">
+    <defName>KS_StonePinwheelSlate</defName>
+    <label>slate pinwheel tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>4</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStonePinwheelBase">
+    <defName>KS_StonePinwheelMarble</defName>
+    <label>marble pinwheel tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>4</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStonePinwheelBase">
+    <defName>KS_StonePinwheelJade</defName>
+    <label>jade pinwheel tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>10</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= hexagon tile ================= -->
+  
+  <TerrainDef Name="ksStoneHexagonBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Hexagonal-shaped stone flooring. Pretty but takes some time to lay.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneHexagon</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneHexagon</uiIconPath>	
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>1</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneHexagon</designatorDropdown>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneHexagonBase">
+    <defName>KS_StoneHexagonSandstone</defName>
+    <label>sandstone hexagon tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>4</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneHexagonBase">
+    <defName>KS_StoneHexagonGranite</defName>
+    <label>granite hexagon tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>4</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneHexagonBase">
+    <defName>KS_StoneHexagonLimestone</defName>
+    <label>limestone hexagon tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>4</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneHexagonBase">
+    <defName>KS_StoneHexagonSlate</defName>
+    <label>slate hexagon tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>4</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneHexagonBase">
+    <defName>KS_StoneHexagonMarble</defName>
+    <label>marble hexagon tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>4</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneHexagonBase">
+    <defName>KS_StoneHexagonJade</defName>
+    <label>jade hexagon tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>10</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= hexagon mixed tile ================= -->
+  
+  <TerrainDef Name="ksStoneHexagonMixedBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Hexagonal-shaped stone flooring. Pretty but takes some time to lay.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneHexagonMixed</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneHexagonMixed</uiIconPath>	
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>1</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneHexagon</designatorDropdown>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneHexagonMixedBase">
+    <defName>KS_StoneHexagonMixedSandstone</defName>
+    <label>sandstone hexagon M tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>4</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneHexagonMixedBase">
+    <defName>KS_StoneHexagonMixedGranite</defName>
+    <label>granite hexagon M tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>4</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneHexagonMixedBase">
+    <defName>KS_StoneHexagonMixedLimestone</defName>
+    <label>limestone hexagon M tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>4</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneHexagonMixedBase">
+    <defName>KS_StoneHexagonMixedSlate</defName>
+    <label>slate hexagon M tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>4</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneHexagonMixedBase">
+    <defName>KS_StoneHexagonMixedMarble</defName>
+    <label>marble hexagon M tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>4</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneHexagonMixedBase">
+    <defName>KS_StoneHexagonMixedJade</defName>
+    <label>jade hexagon M tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>10</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= hexagon rough tile ================= -->
+  
+  <TerrainDef Name="ksStoneHexagonRoughBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Roughly-cut stone tiles in a hexagonal pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneHexagonRough</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneHexagonRough</uiIconPath>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <statBases>
+      <WorkToBuild>500</WorkToBuild>
+      <Beauty>0</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneHexagon</designatorDropdown>
+    <constructionSkillPrerequisite>1</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneHexagonRoughBase">
+    <defName>KS_StoneHexagonRoughSandstone</defName>
+    <label>sandstone hexagon R tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>2</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneHexagonRoughBase">
+    <defName>KS_StoneHexagonRoughGranite</defName>
+    <label>granite hexagon R tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>2</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneHexagonRoughBase">
+    <defName>KS_StoneHexagonRoughLimestone</defName>
+    <label>limestone hexagon R tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>2</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneHexagonRoughBase">
+    <defName>KS_StoneHexagonRoughSlate</defName>
+    <label>slate hexagon R tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>2</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneHexagonRoughBase">
+    <defName>KS_StoneHexagonRoughMarble</defName>
+    <label>marble hexagon R tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>2</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneHexagonRoughBase">
+    <defName>KS_StoneHexagonRoughJade</defName>
+    <label>jade hexagon R tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>6</Jade>
+    </costList>
+    <statBases>
+      <Beauty>3</Beauty>  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= hexagon rough mixed tile ================= -->
+  
+  <TerrainDef Name="ksStoneHexagonRoughMixedBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Roughly-cut stone tiles in a hexagonal mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneHexagonRoughMixed</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneHexagonRoughMixed</uiIconPath>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <statBases>
+      <WorkToBuild>500</WorkToBuild>
+      <Beauty>0</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneHexagon</designatorDropdown>
+    <constructionSkillPrerequisite>1</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneHexagonRoughMixedBase">
+    <defName>KS_StoneHexagonRoughMixedSandstone</defName>
+    <label>sandstone hexagon R M tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>2</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneHexagonRoughMixedBase">
+    <defName>KS_StoneHexagonRoughMixedGranite</defName>
+    <label>granite hexagon R M tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>2</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneHexagonRoughMixedBase">
+    <defName>KS_StoneHexagonRoughMixedLimestone</defName>
+    <label>limestone hexagon R M tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>2</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneHexagonRoughMixedBase">
+    <defName>KS_StoneHexagonRoughMixedSlate</defName>
+    <label>slate hexagon R M tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>2</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneHexagonRoughMixedBase">
+    <defName>KS_StoneHexagonRoughMixedMarble</defName>
+    <label>marble hexagon R M tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>2</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneHexagonRoughMixedBase">
+    <defName>KS_StoneHexagonRoughMixedJade</defName>
+    <label>jade hexagon R M tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>6</Jade>
+    </costList>
+    <statBases>
+      <Beauty>3</Beauty>  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= braided octagon tile ================= -->
+  
+  <TerrainDef Name="ksStoneBraidedOctagonBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Intricately braided octagonal flooring with diamond-shaped slabs in between. Pretty but takes significantly more time to lay.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidedOctagon</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidedOctagon</uiIconPath>	
+    <statBases>
+      <WorkToBuild>1500</WorkToBuild>
+      <Beauty>2</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneBraidedOctagon</designatorDropdown>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneBraidedOctagonBase">
+    <defName>KS_StoneBraidedOctagonSandstone</defName>
+    <label>sandstone braided octagon tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>15</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneBraidedOctagonBase">
+    <defName>KS_StoneBraidedOctagonGranite</defName>
+    <label>granite braided octagon tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>15</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneBraidedOctagonBase">
+    <defName>KS_StoneBraidedOctagonLimestone</defName>
+    <label>limestone braided octagon tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>15</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneBraidedOctagonBase">
+    <defName>KS_StoneBraidedOctagonSlate</defName>
+    <label>slate braided octagon tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>15</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneBraidedOctagonBase">
+    <defName>KS_StoneBraidedOctagonMarble</defName>
+    <label>marble braided octagon tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>15</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneBraidedOctagonBase">
+    <defName>KS_StoneBraidedOctagonJade</defName>
+    <label>jade braided octagon tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>25</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+  </TerrainDef>
+
+  <!-- ================= braided tile ================= -->
+  
+  <TerrainDef Name="ksStoneBraidedBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidC</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidC</uiIconPath>	
+    <statBases>
+      <WorkToBuild>1500</WorkToBuild>
+      <Beauty>2</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneBraided</designatorDropdown>
+    <constructionSkillPrerequisite>5</constructionSkillPrerequisite>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_CStoneBraidedSandstone</defName>
+    <label>sandstone C braided tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>10</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_IStoneBraidedSandstone</defName>
+    <label>sandstone I braided tile</label>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidI</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidI</uiIconPath>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>10</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_HStoneBraidedSandstone</defName>
+    <label>sandstone H braided tile</label>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidH</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidH</uiIconPath>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>10</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_VStoneBraidedSandstone</defName>
+    <label>sandstone V braided tile</label>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidV</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidV</uiIconPath>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>10</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_CStoneBraidedGranite</defName>
+    <label>granite C braided tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>10</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_IStoneBraidedGranite</defName>
+    <label>granite I braided tile</label>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidI</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidI</uiIconPath>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>10</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+  
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_HStoneBraidedGranite</defName>
+    <label>granite H braided tile</label>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidH</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidH</uiIconPath>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>10</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_VStoneBraidedGranite</defName>
+    <label>granite V braided tile</label>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidV</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidV</uiIconPath>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>10</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_CStoneBraidedLimestone</defName>
+    <label>limestone C braided tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>10</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_IStoneBraidedLimestone</defName>
+    <label>limestone I braided tile</label>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidI</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidI</uiIconPath>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>10</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_HStoneBraidedLimestone</defName>
+    <label>limestone H braided tile</label>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidH</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidH</uiIconPath>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>10</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_VStoneBraidedLimestone</defName>
+    <label>limestone V braided tile</label>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidV</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidV</uiIconPath>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>10</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_CStoneBraidedSlate</defName>
+    <label>slate C braided tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>10</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_IStoneBraidedSlate</defName>
+    <label>slate I braided tile</label>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidI</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidI</uiIconPath>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>10</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_HStoneBraidedSlate</defName>
+    <label>slate H braided tile</label>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidH</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidH</uiIconPath>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>10</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_VStoneBraidedSlate</defName>
+    <label>slate V braided tile</label>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidV</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidV</uiIconPath>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>10</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_CStoneBraidedMarble</defName>
+    <label>marble C braided tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>10</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_IStoneBraidedMarble</defName>
+    <label>marble I braided tile</label>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidI</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidI</uiIconPath>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>10</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+  
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_HStoneBraidedMarble</defName>
+    <label>marble H braided tile</label>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidH</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidH</uiIconPath>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>10</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+  
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_VStoneBraidedMarble</defName>
+    <label>marble V braided tile</label>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidV</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidV</uiIconPath>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>10</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_CStoneBraidedJade</defName>
+    <label>jade C braided tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>20</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_IStoneBraidedJade</defName>
+    <label>jade I braided tile</label>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidI</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidI</uiIconPath>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>20</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_HStoneBraidedJade</defName>
+    <label>jade H braided tile</label>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidH</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidH</uiIconPath>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>20</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksStoneBraidedBase">
+    <defName>KS_VStoneBraidedJade</defName>
+    <label>jade V braided tile</label>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBraidV</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBraidV</uiIconPath>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>20</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+  </TerrainDef>
+
+  <!-- ================= basket weave tile ================= -->
+  
+  <TerrainDef Name="ksStoneBasketWeaveBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Stone flooring laid in a basket weave pattern. Pretty but takes some time to lay.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneBasketWeave</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneBasketWeave</uiIconPath>	
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>1</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneBasketWeave</designatorDropdown>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneBasketWeaveBase">
+    <defName>KS_StoneBasketWeaveSandstone</defName>
+    <label>sandstone basket weave tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>4</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneBasketWeaveBase">
+    <defName>KS_StoneBasketWeaveGranite</defName>
+    <label>granite basket weave tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>4</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneBasketWeaveBase">
+    <defName>KS_StoneBasketWeaveLimestone</defName>
+    <label>limestone basket weave tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>4</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneBasketWeaveBase">
+    <defName>KS_StoneBasketWeaveSlate</defName>
+    <label>slate basket weave tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>4</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneBasketWeaveBase">
+    <defName>KS_StoneBasketWeaveMarble</defName>
+    <label>marble basket weave tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>4</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneBasketWeaveBase">
+    <defName>KS_StoneBasketWeaveJade</defName>
+    <label>jade basket weave tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>10</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= ribbon paving ================= -->
+  
+  <TerrainDef Name="ksStoneRibbonBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Stone paving laid in a ribbon pattern. Pretty but takes some time to lay.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneRibbon</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneRibbon</uiIconPath>	
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>1</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneRibbon</designatorDropdown>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneRibbonBase">
+    <defName>KS_StoneRibbonSandstone</defName>
+    <label>sandstone ribbon paving</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>4</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneRibbonBase">
+    <defName>KS_StoneRibbonGranite</defName>
+    <label>granite ribbon paving</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>4</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneRibbonBase">
+    <defName>KS_StoneRibbonLimestone</defName>
+    <label>limestone ribbon paving</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>4</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneRibbonBase">
+    <defName>KS_StoneRibbonSlate</defName>
+    <label>slate ribbon paving</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>4</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneRibbonBase">
+    <defName>KS_StoneRibbonMarble</defName>
+    <label>marble ribbon paving</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>4</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneRibbonBase">
+    <defName>KS_StoneRibbonJade</defName>
+    <label>jade ribbon paving</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>10</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= octasquare tile ================= -->
+  
+  <TerrainDef Name="ksStoneOctasquareBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Stone flooring laid in an octasquare pattern. Pretty but takes some time to lay.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneOctasquare</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneOctasquare</uiIconPath>	
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>1</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneOctasquare</designatorDropdown>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneOctasquareBase">
+    <defName>KS_StoneOctasquareSandstone</defName>
+    <label>sandstone octasquare tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>4</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneOctasquareBase">
+    <defName>KS_StoneOctasquareGranite</defName>
+    <label>granite octasquare tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>4</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneOctasquareBase">
+    <defName>KS_StoneOctasquareLimestone</defName>
+    <label>limestone octasquare tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>4</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneOctasquareBase">
+    <defName>KS_StoneOctasquareSlate</defName>
+    <label>slate octasquare tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>4</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneOctasquareBase">
+    <defName>KS_StoneOctasquareMarble</defName>
+    <label>marble octasquare tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>4</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneOctasquareBase">
+    <defName>KS_StoneOctasquareJade</defName>
+    <label>jade octasquare tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>10</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= windowpane tile ================= -->
+  
+  <TerrainDef Name="ksStoneWindowpaneBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Stone flooring laid in a windowpane pattern. Pretty but takes significantly more time to lay. Fit for royalty.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneWindowpane</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneWindowpane</uiIconPath>	
+    <statBases>
+      <WorkToBuild>2100</WorkToBuild>
+      <Beauty>3</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneWindowpane</designatorDropdown>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneWindowpaneBase">
+    <defName>KS_StoneWindowpaneSandstone</defName>
+    <label>sandstone windowpane tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>20</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneWindowpaneBase">
+    <defName>KS_StoneWindowpaneGranite</defName>
+    <label>granite windowpane tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>20</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneWindowpaneBase">
+    <defName>KS_StoneWindowpaneLimestone</defName>
+    <label>limestone windowpane tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>20</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneWindowpaneBase">
+    <defName>KS_StoneWindowpaneSlate</defName>
+    <label>slate windowpane tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>20</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneWindowpaneBase">
+    <defName>KS_StoneWindowpaneMarble</defName>
+    <label>marble windowpane tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>20</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneWindowpaneBase">
+    <defName>KS_StoneWindowpaneJade</defName>
+    <label>jade windowpane tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>30</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= grid tile ================= -->
+  
+  <TerrainDef Name="ksStoneGridSimpleBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Stone flooring laid in a simple grid pattern. Pretty but takes some time to lay.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneGridSimple</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneGridSimple</uiIconPath>	
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>1</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneGridSimple</designatorDropdown>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneGridSimpleBase">
+    <defName>KS_StoneGridSimpleSandstone</defName>
+    <label>sandstone grid tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>4</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneGridSimpleBase">
+    <defName>KS_StoneGridSimpleGranite</defName>
+    <label>granite grid tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>4</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneGridSimpleBase">
+    <defName>KS_StoneGridSimpleLimestone</defName>
+    <label>limestone grid tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>4</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneGridSimpleBase">
+    <defName>KS_StoneGridSimpleSlate</defName>
+    <label>slate grid tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>4</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneGridSimpleBase">
+    <defName>KS_StoneGridSimpleMarble</defName>
+    <label>marble grid tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>4</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneGridSimpleBase">
+    <defName>KS_StoneGridSimpleJade</defName>
+    <label>jade grid tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>10</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= grid mixed tile ================= -->      
+  
+  <TerrainDef Name="ksStoneSimpleMosaicBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Stone flooring laid in a simple mixed grid pattern. Pretty but takes significantly more time to lay.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneGridMosaic</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneGridMosaic</uiIconPath>	
+    <statBases>
+      <WorkToBuild>1800</WorkToBuild>
+      <Beauty>2</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneGridSimple</designatorDropdown>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneSimpleMosaicBase">
+    <defName>KS_StoneSimpleMosaicSandstone</defName>
+    <label>sandstone grid M tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>4</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneSimpleMosaicBase">
+    <defName>KS_StoneSimpleMosaicGranite</defName>
+    <label>granite grid M tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>4</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneSimpleMosaicBase">
+    <defName>KS_StoneSimpleMosaicLimestone</defName>
+    <label>limestone grid M tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>4</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneSimpleMosaicBase">
+    <defName>KS_StoneSimpleMosaicSlate</defName>
+    <label>slate grid M tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>4</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneSimpleMosaicBase">
+    <defName>KS_StoneSimpleMosaicMarble</defName>
+    <label>marble grid M tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>4</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneSimpleMosaicBase">
+    <defName>KS_StoneSimpleMosaicJade</defName>
+    <label>jade grid M tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>10</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= Tiny grid mixed tile ================= -->      
+  
+  <TerrainDef Name="ksStoneTinySimpleMosaicBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Stone flooring laid in a tiny simple mixed pattern. Pretty but takes significantly more time to lay.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneGridMosaicTiny</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneGridMosaicTiny</uiIconPath>	
+    <statBases>
+      <WorkToBuild>1800</WorkToBuild>
+      <Beauty>1</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneGridSimple</designatorDropdown>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneTinySimpleMosaicBase">
+    <defName>KS_StoneTinySimpleMosaicSandstone</defName>
+    <label>sandstone tiny grid M tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>4</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneTinySimpleMosaicBase">
+    <defName>KS_StoneTinySimpleMosaicGranite</defName>
+    <label>granite tiny grid M tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>4</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneTinySimpleMosaicBase">
+    <defName>KS_StoneTinySimpleMosaicLimestone</defName>
+    <label>limestone tiny grid M tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>4</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneTinySimpleMosaicBase">
+    <defName>KS_StoneTinySimpleMosaicSlate</defName>
+    <label>slate tiny grid M tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>4</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneTinySimpleMosaicBase">
+    <defName>KS_StoneTinySimpleMosaicMarble</defName>
+    <label>marble tiny grid M tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>4</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneTinySimpleMosaicBase">
+    <defName>KS_StoneTinySimpleMosaicJade</defName>
+    <label>jade tiny grid M tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>10</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= rough grid tile ================= -->      
+  
+  <TerrainDef Name="ksStoneGridRoughBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Roughly-cut stone tiles. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneGridRough</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneGridRough</uiIconPath>	
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <statBases>
+      <WorkToBuild>500</WorkToBuild>
+      <Beauty>0</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneGridSimple</designatorDropdown>
+    <constructionSkillPrerequisite>1</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneGridRoughBase">
+    <defName>KS_StoneGridRoughSandstone</defName>
+    <label>sandstone R grid tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>2</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneGridRoughBase">
+    <defName>KS_StoneGridRoughGranite</defName>
+    <label>granite R grid tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>2</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneGridRoughBase">
+    <defName>KS_StoneGridRoughLimestone</defName>
+    <label>limestone R grid tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>2</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneGridRoughBase">
+    <defName>KS_StoneGridRoughSlate</defName>
+    <label>slate R grid tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>2</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneGridRoughBase">
+    <defName>KS_StoneGridRoughMarble</defName>
+    <label>marble R grid tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>2</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneGridRoughBase">
+    <defName>KS_StoneGridRoughJade</defName>
+    <label>jade R grid tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>6</Jade>
+    </costList>
+    <statBases>
+      <Beauty>3</Beauty>  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= crosshatch tile ================= -->
+  
+  <TerrainDef Name="ksStoneCrosshatchBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Stone flooring laid in a crosshatch pattern. Pretty but takes some time to lay.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStonegridCrosshatch</texturePath>
+    <uiIconPath>Icons/Stone/ksStonegridCrosshatch</uiIconPath>	
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>1</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneCrosshatch</designatorDropdown>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneCrosshatchBase">
+    <defName>KS_StoneCrosshatchSandstone</defName>
+    <label>sandstone crosshatch tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>4</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneCrosshatchBase">
+    <defName>KS_StoneCrosshatchGranite</defName>
+    <label>granite crosshatch tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>4</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneCrosshatchBase">
+    <defName>KS_StoneCrosshatchLimestone</defName>
+    <label>limestone crosshatch tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>4</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneCrosshatchBase">
+    <defName>KS_StoneCrosshatchSlate</defName>
+    <label>slate crosshatch tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>4</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneCrosshatchBase">
+    <defName>KS_StoneCrosshatchMarble</defName>
+    <label>marble crosshatch tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>4</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneCrosshatchBase">
+    <defName>KS_StoneCrosshatchJade</defName>
+    <label>jade crosshatch tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>10</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= crosshatch mixed tile ================= -->      
+  
+  <TerrainDef Name="ksStoneCrosshatchMixedBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Stone flooring laid in a crosshatch mixed pattern. Pretty but takes some time to lay.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStonegridCrosshatchMixed</texturePath>
+    <uiIconPath>Icons/Stone/ksStonegridCrosshatchMixed</uiIconPath>	
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>1</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneCrosshatch</designatorDropdown>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneCrosshatchMixedBase">
+    <defName>KS_StoneCrosshatchMixedSandstone</defName>
+    <label>sandstone crosshatch M tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>4</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneCrosshatchMixedBase">
+    <defName>KS_StoneCrosshatchMixedGranite</defName>
+    <label>granite crosshatch M tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>4</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneCrosshatchMixedBase">
+    <defName>KS_StoneCrosshatchMixedLimestone</defName>
+    <label>limestone crosshatch M tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>4</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneCrosshatchMixedBase">
+    <defName>KS_StoneCrosshatchMixedSlate</defName>
+    <label>slate crosshatch M tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>4</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneCrosshatchMixedBase">
+    <defName>KS_StoneCrosshatchMixedMarble</defName>
+    <label>marble crosshatch M tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>4</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneCrosshatchMixedBase">
+    <defName>KS_StoneCrosshatchMixedJade</defName>
+    <label>jade crosshatch M tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>10</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= crosshatch rough tile ================= -->      
+  
+  <TerrainDef Name="ksStoneCrosshatchRoughBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Roughly-cut stone tiles in a crosshatch pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStonegridCrosshatchRough</texturePath>
+    <uiIconPath>Icons/Stone/ksStonegridCrosshatchRough</uiIconPath>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <statBases>
+      <WorkToBuild>500</WorkToBuild>
+      <Beauty>0</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneCrosshatch</designatorDropdown>
+    <constructionSkillPrerequisite>1</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneCrosshatchRoughBase">
+    <defName>KS_StoneCrosshatchRoughSandstone</defName>
+    <label>sandstone crosshatch R tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>2</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneCrosshatchRoughBase">
+    <defName>KS_StoneCrosshatchRoughGranite</defName>
+    <label>granite crosshatch R tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>2</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneCrosshatchRoughBase">
+    <defName>KS_StoneCrosshatchRoughLimestone</defName>
+    <label>limestone crosshatch R tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>2</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneCrosshatchRoughBase">
+    <defName>KS_StoneCrosshatchRoughSlate</defName>
+    <label>slate crosshatch R tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>2</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneCrosshatchRoughBase">
+    <defName>KS_StoneCrosshatchRoughMarble</defName>
+    <label>marble crosshatch R tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>2</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneCrosshatchRoughBase">
+    <defName>KS_StoneCrosshatchRoughJade</defName>
+    <label>jade crosshatch R tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>6</Jade>
+    </costList>
+    <statBases>
+      <Beauty>3</Beauty>  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= crosshatch rough mixed tile ================= -->      
+  
+  <TerrainDef Name="ksStoneCrosshatchRoughMixedBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Roughly-cut stone tiles in a crosshatch mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStonegridCrosshatchRoughMixed</texturePath>
+    <uiIconPath>Icons/Stone/ksStonegridCrosshatchRoughMixed</uiIconPath>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <statBases>
+      <WorkToBuild>500</WorkToBuild>
+      <Beauty>0</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneCrosshatch</designatorDropdown>
+    <constructionSkillPrerequisite>1</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneCrosshatchRoughMixedBase">
+    <defName>KS_StoneCrosshatchRoughMixedSandstone</defName>
+    <label>sandstone crosshatch R M tile</label>
+    <color>(126,104,94)</color>	
+    <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>2</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneCrosshatchRoughMixedBase">
+    <defName>KS_StoneCrosshatchRoughMixedGranite</defName>
+    <label>granite crosshatch R M tile</label>
+    <color>(105,95,97)</color>
+    <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>2</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneCrosshatchRoughMixedBase">
+    <defName>KS_StoneCrosshatchRoughMixedLimestone</defName>
+    <label>limestone crosshatch R M tile</label>
+    <color>(158,153,135)</color>
+    <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>2</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneCrosshatchRoughMixedBase">
+    <defName>KS_StoneCrosshatchRoughMixedSlate</defName>
+    <label>slate crosshatch R M tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>2</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneCrosshatchRoughMixedBase">
+    <defName>KS_StoneCrosshatchRoughMixedMarble</defName>
+    <label>marble crosshatch R M tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>2</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneCrosshatchRoughMixedBase">
+    <defName>KS_StoneCrosshatchRoughMixedJade</defName>
+    <label>jade crosshatch R M tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>6</Jade>
+    </costList>
+    <statBases>
+      <Beauty>3</Beauty>  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= staggered tile ================= -->
+  
+  <TerrainDef Name="ksStoneStaggeredBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Stone flooring laid in a staggered pattern. Pretty but takes some time to lay.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneGridStaggered</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneGridStaggered</uiIconPath>	
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>1</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneStaggered</designatorDropdown>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>	
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneStaggeredBase">
+    <defName>KS_StoneStaggeredSandstone</defName>
+    <label>sandstone staggered tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>4</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneStaggeredBase">
+    <defName>KS_StoneStaggeredGranite</defName>
+    <label>granite staggered tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>4</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneStaggeredBase">
+    <defName>KS_StoneStaggeredLimestone</defName>
+    <label>limestone staggered tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>4</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneStaggeredBase">
+    <defName>KS_StoneStaggeredSlate</defName>
+    <label>slate staggered tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>4</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneStaggeredBase">
+    <defName>KS_StoneStaggeredMarble</defName>
+    <label>marble staggered tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>4</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneStaggeredBase">
+    <defName>KS_StoneStaggeredJade</defName>
+    <label>jade staggered tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>10</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= staggered tile ================= -->      
+  
+  <TerrainDef Name="ksStoneStaggeredMixedBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Stone flooring laid in a staggered mixed pattern. Pretty but takes some time to lay.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneGridStaggeredMixed</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneGridStaggeredMixed</uiIconPath>	
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>1</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneStaggered</designatorDropdown>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>	
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneStaggeredMixedBase">
+    <defName>KS_StoneStaggeredMixedSandstone</defName>
+    <label>sandstone staggered M tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>4</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneStaggeredMixedBase">
+    <defName>KS_StoneStaggeredMixedGranite</defName>
+    <label>granite staggered M tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>4</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneStaggeredMixedBase">
+    <defName>KS_StoneStaggeredMixedLimestone</defName>
+    <label>limestone staggered M tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>4</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneStaggeredMixedBase">
+    <defName>KS_StoneStaggeredMixedSlate</defName>
+    <label>slate staggered M tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>4</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneStaggeredMixedBase">
+    <defName>KS_StoneStaggeredMixedMarble</defName>
+    <label>marble staggered M tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>4</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneStaggeredMixedBase">
+    <defName>KS_StoneStaggeredMixedJade</defName>
+    <label>jade staggered M tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>10</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= staggered rough tile ================= -->      
+  
+  <TerrainDef Name="ksStoneStaggeredRoughBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Roughly-cut stone tiles in a staggered pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneGridStaggeredRough</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneGridStaggeredRough</uiIconPath>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <statBases>
+      <WorkToBuild>500</WorkToBuild>
+      <Beauty>0</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneStaggered</designatorDropdown>
+    <constructionSkillPrerequisite>1</constructionSkillPrerequisite>	
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneStaggeredRoughBase">
+    <defName>KS_StoneStaggeredRoughSandstone</defName>
+    <label>sandstone staggered R tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>2</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneStaggeredRoughBase">
+    <defName>KS_StoneStaggeredRoughGranite</defName>
+    <label>granite staggered R tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>2</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneStaggeredRoughBase">
+    <defName>KS_StoneStaggeredRoughLimestone</defName>
+    <label>limestone staggered R tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>2</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneStaggeredRoughBase">
+    <defName>KS_StoneStaggeredRoughSlate</defName>
+    <label>slate staggered R tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>2</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneStaggeredRoughBase">
+    <defName>KS_StoneStaggeredRoughMarble</defName>
+    <label>marble staggered R tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>2</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneStaggeredRoughBase">
+    <defName>KS_StoneStaggeredRoughJade</defName>
+    <label>jade staggered R tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>6</Jade>
+    </costList>
+    <statBases>
+      <Beauty>3</Beauty>  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= staggered rough mixed tile ================= -->      
+  
+  <TerrainDef Name="ksStoneStaggeredRoughMixedBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Roughly-cut stone tiles in a staggered mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneGridStaggeredRoughMixed</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneGridStaggeredRoughMixed</uiIconPath>
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <statBases>
+      <WorkToBuild>500</WorkToBuild>
+      <Beauty>0</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneStaggered</designatorDropdown>
+    <constructionSkillPrerequisite>1</constructionSkillPrerequisite>	
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneStaggeredRoughMixedBase">
+    <defName>KS_StoneStaggeredRoughMixedSandstone</defName>
+    <label>sandstone staggered R M tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>2</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneStaggeredRoughMixedBase">
+    <defName>KS_StoneStaggeredRoughMixedGranite</defName>
+    <label>granite staggered R M tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>2</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneStaggeredRoughMixedBase">
+    <defName>KS_StoneStaggeredRoughMixedLimestone</defName>
+    <label>limestone staggered R M tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>2</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneStaggeredRoughMixedBase">
+    <defName>KS_StoneStaggeredRoughMixedSlate</defName>
+    <label>slate staggered R M tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>2</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneStaggeredRoughMixedBase">
+    <defName>KS_StoneStaggeredRoughMixedMarble</defName>
+    <label>marble staggered R M tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>2</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneStaggeredRoughMixedBase">
+    <defName>KS_StoneStaggeredRoughMixedJade</defName>
+    <label>jade staggered R M tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>6</Jade>
+    </costList>
+    <statBases>
+      <Beauty>3</Beauty>  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= double diamond tile ================= -->
+  
+  <TerrainDef Name="ksStoneDoubleDiamondBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Stone flooring laid in a double diamond pattern. Pretty but takes significantly more time to lay. Fit for royalty.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneDoubleDiamond</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneDoubleDiamond</uiIconPath>	
+    <statBases>
+      <WorkToBuild>2100</WorkToBuild>
+      <Beauty>3</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneDoubleDiamond</designatorDropdown>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneDoubleDiamondBase">
+    <defName>KS_StoneDoubleDiamondSandstone</defName>
+    <label>sandstone double diamond tile</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>20</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneDoubleDiamondBase">
+    <defName>KS_StoneDoubleDiamondGranite</defName>
+    <label>granite double diamond tile</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>20</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneDoubleDiamondBase">
+    <defName>KS_StoneDoubleDiamondLimestone</defName>
+    <label>limestone double diamond tile</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>20</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneDoubleDiamondBase">
+    <defName>KS_StoneDoubleDiamondSlate</defName>
+    <label>slate double diamond tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>20</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneDoubleDiamondBase">
+    <defName>KS_StoneDoubleDiamondMarble</defName>
+    <label>marble double diamond tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>20</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneDoubleDiamondBase">
+    <defName>KS_StoneDoubleDiamondJade</defName>
+    <label>jade double diamond tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>30</Jade>
+    </costList>
+    <statBases>
+      <Beauty>8</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= fishscale paving ================= -->
+  
+  <TerrainDef Name="ksStoneFishScaleBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Stone paving laid in a fishscale pattern. Pretty but takes some time to lay.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneFishScale</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneFishScale</uiIconPath>	
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>1</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneFishScale</designatorDropdown>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneFishScaleBase">
+    <defName>KS_StoneFishScaleSandstone</defName>
+    <label>sandstone fishscale paving</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>4</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneFishScaleBase">
+    <defName>KS_StoneFishScaleGranite</defName>
+    <label>granite fishscale paving</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>4</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneFishScaleBase">
+    <defName>KS_StoneFishScaleLimestone</defName>
+    <label>limestone fishscale paving</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>4</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneFishScaleBase">
+    <defName>KS_StoneFishScaleSlate</defName>
+    <label>slate fishscale paving</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>4</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneFishScaleBase">
+    <defName>KS_StoneFishScaleMarble</defName>
+    <label>marble fishscale paving</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>4</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneFishScaleBase">
+    <defName>KS_StoneFishScaleJade</defName>
+    <label>jade fishscale paving</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>10</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= circular paving ================= -->
+  
+  <TerrainDef Name="ksStoneCircularRoughBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Stone paving laid in a rough circular pattern. Pretty but takes some time to lay.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneCircularRough</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneCircularRough</uiIconPath>	
+    <statBases>
+      <WorkToBuild>1100</WorkToBuild>
+      <Beauty>1</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneCircularRough</designatorDropdown>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneCircularRoughBase">
+    <defName>KS_StoneCircularRoughSandstone</defName>
+    <label>sandstone circular paving</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>4</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneCircularRoughBase">
+    <defName>KS_StoneCircularRoughGranite</defName>
+    <label>granite circular paving</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>4</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneCircularRoughBase">
+    <defName>KS_StoneCircularRoughLimestone</defName>
+    <label>limestone circular paving</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>4</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneCircularRoughBase">
+    <defName>KS_StoneCircularRoughSlate</defName>
+    <label>slate circular paving</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>4</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneCircularRoughBase">
+    <defName>KS_StoneCircularRoughMarble</defName>
+    <label>marble circular paving</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>4</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneCircularRoughBase">
+    <defName>KS_StoneCircularRoughJade</defName>
+    <label>jade circular paving</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>10</Jade>
+    </costList>
+    <statBases>
+      <Beauty>6</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= Gravel Stone paving ================= -->
+  
+  <TerrainDef Name="ksStoneGravelBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Stone paving made out of gravel. Unremarkable in terms of looks and easy to lay. Yields no resources upon deconstruction.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneGravel</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneGravel</uiIconPath>	
+    <resourcesFractionWhenDeconstructed>0</resourcesFractionWhenDeconstructed>
+    <statBases>
+      <WorkToBuild>400</WorkToBuild>
+      <Beauty>0</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneGravel</designatorDropdown>
+    <constructionSkillPrerequisite>3</constructionSkillPrerequisite>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneGravelBase">
+    <defName>KS_StoneGravelSandstone</defName>
+    <label>sandstone gravel paving</label>
+	<color>(126,104,94)</color>	
+  <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>2</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+  
+  <TerrainDef ParentName="ksStoneGravelBase">
+    <defName>KS_StoneGravelGranite</defName>
+    <label>granite gravel paving</label>
+	<color>(105,95,97)</color>
+  <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>2</BlocksGranite>
+    </costList>
+  </TerrainDef>   
+
+  <TerrainDef ParentName="ksStoneGravelBase">
+    <defName>KS_StoneGravelLimestone</defName>
+    <label>limestone gravel paving</label>
+	<color>(158,153,135)</color>
+  <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>2</BlocksLimestone>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneGravelBase">
+    <defName>KS_StoneGravelSlate</defName>
+    <label>slate gravel paving</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>2</BlocksSlate>
+    </costList>
+  </TerrainDef> 
+  
+  <TerrainDef ParentName="ksStoneGravelBase">
+    <defName>KS_StoneGravelMarble</defName>
+    <label>marble gravel paving</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>2</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+  <TerrainDef ParentName="ksStoneGravelBase">
+    <defName>KS_StoneGravelJade</defName>
+    <label>jade gravel paving</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>6</Jade>
+    </costList>
+    <statBases>
+      <Beauty>3</Beauty>  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+
+  <!-- ================= Chequered Stone Tile ================= --> 
+  
+  <TerrainDef Name="ksStoneChequeredBase" ParentName="ksStoneBase" Abstract="True" > 
+    <description>Checkered smooth stone tiles combining two types of stone. Pretty but takes some time to lay. Nobles love it.</description>
+    <texturePath>Terrain/Surfaces/Stone/ksStoneChequered</texturePath>
+    <uiIconPath>Icons/Stone/ksStoneChequered</uiIconPath>
+   <pollutionShaderType MayRequire="Ludeon.RimWorld.Biotech">TerrainFadeRoughLinearBurn</pollutionShaderType>
+    <pollutionOverlayTexturePath>Terrain/Surfaces/PollutionFloorSmooth</pollutionOverlayTexturePath>
+    <pollutionColor>(1, 1, 1, 1)</pollutionColor>
+    <isPaintable>true</isPaintable>	
+    <statBases>
+      <WorkToBuild>1500</WorkToBuild>
+      <Beauty>3</Beauty>	    
+    </statBases>	
+    <designatorDropdown>ksFloor_StoneChequered</designatorDropdown>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>	
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>   
+  
+  <TerrainDef ParentName="ksStoneChequeredBase">
+    <defName>KS_StoneChequeredSandstone</defName>
+    <label>sandstone checkered tile</label>
+    <color>(126,104,94)</color>
+    <uiIconColor>(126,104,94)</uiIconColor>
+    <costList>
+      <BlocksSandstone>20</BlocksSandstone>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksStoneChequeredBase">
+    <defName>KS_StoneChequeredGranite</defName>
+    <label>granite checkered tile</label>
+    <color>(105,95,97)</color>
+    <uiIconColor>(105,95,97)</uiIconColor>
+    <costList>
+      <BlocksGranite>20</BlocksGranite>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksStoneChequeredBase">
+    <defName>KS_StoneChequeredLimestone</defName>
+    <label>limestone checkered tile</label>
+    <color>(158,153,135)</color>
+    <uiIconColor>(158,153,135)</uiIconColor>
+    <costList>
+      <BlocksLimestone>20</BlocksLimestone>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksStoneChequeredBase">
+    <defName>KS_StoneChequeredSlate</defName>
+    <label>slate checkered tile</label>
+    <color>(100,100,100)</color>
+    <uiIconColor>(100,100,100)</uiIconColor>
+    <costList>
+      <BlocksSlate>20</BlocksSlate>
+    </costList>
+  </TerrainDef>
+
+  <TerrainDef ParentName="ksStoneChequeredBase">
+    <defName>KS_StoneChequeredMarble</defName>
+    <label>marble checkered tile</label>
+    <color>(132,135,132)</color>
+    <uiIconColor>(132,135,132)</uiIconColor>
+    <costList>
+      <BlocksMarble>20</BlocksMarble>
+    </costList>
+  </TerrainDef>  
+
+  <TerrainDef ParentName="ksStoneChequeredBase">
+    <defName>KS_StoneChequeredJade</defName>
+    <label>jade checkered tile</label>
+    <color>(85,118,69)</color>
+    <uiIconColor>(85,118,69)</uiIconColor>
+    <costList>
+      <Jade>30</Jade>
+    </costList>
+    <statBases>
+      <Beauty>8</Beauty>	  
+    </statBases>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+  </TerrainDef>
+  
+</Defs>

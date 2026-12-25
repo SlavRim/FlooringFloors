@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!-- ================= Carpet Bases ================= -->
+
+  <TerrainTemplateDef Name="ksCarpetBase" Abstract="True" >
+    <renderPrecedenceStart>200</renderPrecedenceStart>
+    <description>Soft carpet made from fibers dyed a single color. It's welcoming, cozy, and boosts the beauty of the room it's in. It's also quite flammable, and cleaning it is a laborious process.</description>
+    <statBases>
+      <Beauty>3</Beauty>
+      <Flammability>0.32</Flammability>
+      <WorkToBuild>800</WorkToBuild>
+      <CleaningTimeFactor>2</CleaningTimeFactor>
+    </statBases>
+    <costList>
+      <Cloth>10</Cloth>
+    </costList>
+    <tags>
+      <li>Floor</li>
+    </tags>
+    <burnedDef>BurnedCarpet</burnedDef>
+    <ignoreIllegalLabelCharacterConfigError>true</ignoreIllegalLabelCharacterConfigError>
+    <researchPrerequisites>
+      <li>CarpetMaking</li>
+    </researchPrerequisites>
+  </TerrainTemplateDef>
+
+  <TerrainTemplateDef Name="ksCarpetFineBase" ParentName="ksCarpetBase" Abstract="True" >
+    <description>Luxurious, ornately-patterned carpet made from fibers dyed a single color. Beautiful to look at, but cleaning it is a labor-intensive process.</description>
+    <statBases>
+      <Beauty>4</Beauty>
+      <WorkToBuild>4000</WorkToBuild>
+    </statBases>
+    <costList>
+      <Cloth>20</Cloth>
+    </costList>
+    <tags>
+      <li>FineFloor</li>
+    </tags>
+    <constructionSkillPrerequisite>6</constructionSkillPrerequisite>	
+  </TerrainTemplateDef>
+
+  <!-- ==================== Carpet ==================== -->
+  <!-- ===================== Fine ===================== -->
+
+  <TerrainTemplateDef ParentName="ksCarpetFineBase">
+    <defName>KS_CarpetAlea</defName>
+    <label>alea carpet ({0})</label>
+    <texturePath>Terrain/Surfaces/Carpet/ksCarpetAlea</texturePath>
+    <designatorDropdown>ksFloor_CarpetAlea</designatorDropdown>
+  </TerrainTemplateDef>
+
+  <TerrainTemplateDef ParentName="ksCarpetFineBase">
+    <defName>KS_CarpetAlmos</defName>
+    <label>almos carpet ({0})</label>
+    <texturePath>Terrain/Surfaces/Carpet/ksCarpetAlmos</texturePath>
+    <designatorDropdown>ksFloor_CarpetAlmos</designatorDropdown>
+  </TerrainTemplateDef>
+
+  <TerrainTemplateDef ParentName="ksCarpetFineBase">
+    <defName>KS_CarpetAngyle</defName>
+    <label>angyle carpet ({0})</label>
+    <texturePath>Terrain/Surfaces/Carpet/ksCarpetAngyle</texturePath>
+    <designatorDropdown>ksFloor_CarpetAngyle</designatorDropdown>
+  </TerrainTemplateDef>
+
+  <TerrainTemplateDef ParentName="ksCarpetFineBase">
+    <defName>KS_CarpetAsper</defName>
+    <label>asper carpet ({0})</label>
+    <texturePath>Terrain/Surfaces/Carpet/ksCarpetAsper</texturePath>
+    <designatorDropdown>ksFloor_CarpetAsper</designatorDropdown>
+  </TerrainTemplateDef>
+
+  <TerrainTemplateDef ParentName="ksCarpetFineBase">
+    <defName>KS_CarpetCheqDiamond</defName>
+    <label>check diamond carpet ({0})</label>
+    <texturePath>Terrain/Surfaces/Carpet/ksCarpetCheqDiamond</texturePath>
+    <designatorDropdown>ksFloor_CarpetCheqDiamond</designatorDropdown>
+  </TerrainTemplateDef>
+
+  <TerrainTemplateDef ParentName="ksCarpetFineBase">
+    <defName>KS_CarpetChevron</defName>
+    <label>chevron carpet ({0})</label>
+    <texturePath>Terrain/Surfaces/Carpet/ksCarpetChevron</texturePath>
+    <designatorDropdown>ksFloor_CarpetChevron</designatorDropdown>
+  </TerrainTemplateDef>
+
+  <TerrainTemplateDef ParentName="ksCarpetFineBase">
+    <defName>KS_CarpetDiagonal</defName>
+    <label>diagonal carpet ({0})</label>
+    <texturePath>Terrain/Surfaces/Carpet/ksCarpetDiagonal</texturePath>
+    <designatorDropdown>ksFloor_CarpetDiagonal</designatorDropdown>
+  </TerrainTemplateDef>
+
+  <TerrainTemplateDef ParentName="ksCarpetFineBase">
+    <defName>KS_CarpetDignitas</defName>
+    <label>dignity carpet ({0})</label>
+    <texturePath>Terrain/Surfaces/Carpet/ksCarpetDignity</texturePath>
+    <designatorDropdown>ksFloor_CarpetDignity</designatorDropdown>
+  </TerrainTemplateDef>
+
+  <TerrainTemplateDef ParentName="ksCarpetFineBase">
+    <defName>KS_CarpetFlora</defName>
+    <label>flora carpet ({0})</label>
+    <texturePath>Terrain/Surfaces/Carpet/ksCarpetFlora</texturePath>
+    <designatorDropdown>ksFloor_CarpetFlora</designatorDropdown>
+  </TerrainTemplateDef>
+
+  <TerrainTemplateDef ParentName="ksCarpetFineBase">
+    <defName>KS_CarpetFoli</defName>
+    <label>folius carpet ({0})</label>
+    <texturePath>Terrain/Surfaces/Carpet/ksCarpetLeafy</texturePath>
+    <designatorDropdown>ksFloor_CarpetFolius</designatorDropdown>
+  </TerrainTemplateDef>
+
+  <TerrainTemplateDef ParentName="ksCarpetFineBase">
+    <defName>KS_CarpetFragmented</defName>
+    <label>fragmented carpet ({0})</label>
+    <texturePath>Terrain/Surfaces/Carpet/ksCarpetFragmented</texturePath>
+    <designatorDropdown>ksFloor_CarpetFragmented</designatorDropdown>
+  </TerrainTemplateDef>
+
+  <TerrainTemplateDef ParentName="ksCarpetFineBase">
+    <defName>KS_CarpetHarmony</defName>
+    <label>harmony carpet ({0})</label>
+    <texturePath>Terrain/Surfaces/Carpet/ksCarpetHarmony</texturePath>
+    <designatorDropdown>ksFloor_CarpetHarmony</designatorDropdown>
+  </TerrainTemplateDef>
+
+  <TerrainTemplateDef ParentName="ksCarpetFineBase">
+    <defName>KS_CarpetHexaweave</defName>
+    <label>hexaweave carpet ({0})</label>
+    <texturePath>Terrain/Surfaces/Carpet/ksCarpetHexaweave</texturePath>
+    <designatorDropdown>ksFloor_CarpetHexaweave</designatorDropdown>
+  </TerrainTemplateDef>
+
+  <TerrainTemplateDef ParentName="ksCarpetFineBase">
+    <defName>KS_CarpetHishi</defName>
+    <label>hishi carpet ({0})</label>
+    <texturePath>Terrain/Surfaces/Carpet/ksCarpetHishi</texturePath>
+    <designatorDropdown>ksFloor_CarpetHishi</designatorDropdown>
+  </TerrainTemplateDef>
+
+  <TerrainTemplateDef ParentName="ksCarpetFineBase">
+    <defName>KS_CarpetHoneycomb</defName>
+    <label>honeycomb carpet ({0})</label>
+    <texturePath>Terrain/Surfaces/Carpet/ksCarpetHoneycomb</texturePath>
+    <designatorDropdown>ksFloor_CarpetHoneycomb</designatorDropdown>
+  </TerrainTemplateDef>
+
+  <TerrainTemplateDef ParentName="ksCarpetFineBase">
+    <defName>KS_CarpetPure</defName>
+    <label>pure carpet ({0})</label>
+    <texturePath>Terrain/Surfaces/Carpet/ksCarpetPure</texturePath>
+    <designatorDropdown>ksFloor_CarpetPure</designatorDropdown>
+  </TerrainTemplateDef>
+
+  <TerrainTemplateDef ParentName="ksCarpetFineBase">
+    <defName>KS_CarpetSeigaiha</defName>
+    <label>seigaiha carpet ({0})</label>
+    <texturePath>Terrain/Surfaces/Carpet/ksCarpetSeigaiha</texturePath>
+    <designatorDropdown>ksFloor_CarpetSeigaiha</designatorDropdown>
+  </TerrainTemplateDef>
+
+  <TerrainTemplateDef ParentName="ksCarpetFineBase">
+    <defName>KS_CarpetStarry</defName>
+    <label>starry carpet ({0})</label>
+    <texturePath>Terrain/Surfaces/Carpet/ksCarpetStarry</texturePath>
+    <designatorDropdown>ksFloor_CarpetStarry</designatorDropdown>
+  </TerrainTemplateDef>
+
+  <TerrainTemplateDef ParentName="ksCarpetFineBase">
+    <defName>KS_CarpetSunstar</defName>
+    <label>sunstar carpet ({0})</label>
+    <texturePath>Terrain/Surfaces/Carpet/ksCarpetSunstar</texturePath>
+    <designatorDropdown>ksFloor_CarpetSunstar</designatorDropdown>
+  </TerrainTemplateDef>
+
+  <TerrainTemplateDef ParentName="ksCarpetFineBase">
+    <defName>KS_CarpetWavery</defName>
+    <label>wavery carpet ({0})</label>
+    <texturePath>Terrain/Surfaces/Carpet/ksCarpetWavery</texturePath>
+    <designatorDropdown>ksFloor_CarpetWavery</designatorDropdown>
+  </TerrainTemplateDef>
+
+</Defs>
