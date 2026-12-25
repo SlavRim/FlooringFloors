@@ -20,7 +20,7 @@ Requires [Harmony](https://steamcommunity.com/workshop/filedetails/?id=200946307
 ## Notes:
 
 🞛 Safe to add to or remove from an ongoing playthrough: the mod's floors no longer take over the save IDs of other terrain, rock and ores, and saves remember which ID meant which floor, so mod updates and mod list changes do not swap floors. Saves from earlier versions of the mod are converted the first time they are loaded and saved again (remove the mod only after that); when the mod is removed, its floors are replaced with soil.\
-🞛 Due to the amount of floors~~~~ that this mod adds I highly suggest using  [Better Architect Menu](https://steamcommunity.com/workshop/filedetails/?id=3563882422) to make your Architect Menu nice and decluttered!\
+🞛 Due to the amount of floors that this mod adds I highly suggest using  [Better Architect Menu](https://steamcommunity.com/workshop/filedetails/?id=3563882422) to make your Architect Menu nice and decluttered!\
 🞛 Most wood and metal floorings are under the dropdown menu to avoid clutter.\
 🞛 You can group or ungroup certain types of flooring with XML Extensions.\
 🞛 All parquet floorings are considered fine.\
