@@ -89,8 +89,16 @@ public static class ShortHashAssigner
     /// <summary>Hands the hashes out again in <paramref name="order"/>, if they are not already.</summary>
     public static void Apply(ShortHashOrder order)
     {
-        if (order is ShortHashOrder.Unknown or ShortHashOrder.Saved || order == Current)
+        if (order is ShortHashOrder.Unknown or ShortHashOrder.Saved)
             return;
+        if (order == Current)
+        {
+            // Trust the order only while every def still has the hash it was given, so hashes changed
+            // behind our back (by an error halfway through a switch, or by another mod) are put back.
+            if (order != ShortHashOrder.ModLast || IsModLastIntact())
+                return;
+            Log.Warning($"[{BuildMetadata.ModName}] Some short hashes were changed while the mod's order was active; restoring them.");
+        }
         foreach (var (defType, hashes) in ModLastHashes)
         {
             if (order == ShortHashOrder.ModLast)
@@ -115,12 +123,39 @@ public static class ShortHashAssigner
         Current = order;
     }
 
+    /// <summary>Whether every def still has the hash <see cref="ShortHashOrder.ModLast"/> gave it.</summary>
+    private static bool IsModLastIntact()
+    {
+        foreach (var hashes in ModLastHashes.Values)
+        {
+            foreach (var (def, hash) in hashes)
+            {
+                if (def.shortHash != hash)
+                    return false;
+            }
+        }
+        return true;
+    }
+
     /// <summary>
     /// A save finished loading (or failed to): go back to <see cref="ShortHashOrder.ModLast"/>, in which
     /// saves are written. Most map data holds defs once loaded, but the deep resource grid keeps the
     /// hashes it was saved with and looks them up as it goes, so its cells are moved to the new hashes.
     /// </summary>
     public static void AfterLoadGame()
+    {
+        try
+        {
+            MoveToModLast();
+        }
+        catch (Exception ex)
+        {
+            Log.Error($"[{BuildMetadata.ModName}] Could not move the loaded save to the mod's short hashes: {ex}");
+            Apply(ShortHashOrder.ModLast);
+        }
+    }
+
+    private static void MoveToModLast()
     {
         var loadedOrder = Current;
         var loadedByHash = CurrentThingHashes();

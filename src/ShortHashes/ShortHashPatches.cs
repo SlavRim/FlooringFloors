@@ -45,13 +45,22 @@ public static class ExposeSmallComponentsPatch
 
         if (!terrainHashes.NullOrEmpty() || !thingHashes.NullOrEmpty())
         {
-            var changed = ShortHashAssigner.ApplySaved(new Dictionary<Type, Dictionary<string, ushort>>
+            try
             {
-                [typeof(TerrainDef)] = ToHashes(terrainHashes),
-                [typeof(ThingDef)] = ToHashes(thingHashes),
-            });
-            if (changed > 0)
-                Log.Message($"[{BuildMetadata.ModName}] {changed} defs had other short hashes when this save was written; reading it with those.");
+                var changed = ShortHashAssigner.ApplySaved(new Dictionary<Type, Dictionary<string, ushort>>
+                {
+                    [typeof(TerrainDef)] = ToHashes(terrainHashes),
+                    [typeof(ThingDef)] = ToHashes(thingHashes),
+                });
+                if (changed > 0)
+                    Log.Message($"[{BuildMetadata.ModName}] {changed} defs had other short hashes when this save was written; reading it with those.");
+            }
+            catch (Exception ex)
+            {
+                // Floors are saved by name as well (TerrainNamesPatch), so they are still restored.
+                Log.Error($"[{BuildMetadata.ModName}] Could not read the short hashes saved with this save: {ex}");
+                ShortHashAssigner.Apply(ShortHashOrder.ModLast);
+            }
             return;
         }
 

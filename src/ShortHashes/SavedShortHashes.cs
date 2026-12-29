@@ -10,7 +10,7 @@ namespace FlooringFloors.ShortHashes;
 public static class SavedShortHashes
 {
     /// <summary>The terrain grids of every version (top, under, foundation and temporary terrain).</summary>
-    private static readonly FieldInfo[] TerrainGridFields = typeof(TerrainGrid)
+    internal static readonly FieldInfo[] TerrainGridFields = typeof(TerrainGrid)
         .GetFields(BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic)
         .Where(field => field.FieldType == typeof(TerrainDef[]))
         .ToArray();
